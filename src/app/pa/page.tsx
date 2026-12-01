@@ -47,6 +47,7 @@ export default function PunjabiHomePage() {
         </div>
       </section>
 
+      <section className="container section"><h2>ਨਵੀਂ ਜਾਣਕਾਰੀ</h2><p><Link className="text-link" href="/pa/guides/sanman-rashi-payment-not-received">ਸਨਮਾਨ ਰਾਸ਼ੀ ਦੀ ਕਿਸ਼ਤ ਨਹੀਂ ਆਈ? ਕੀ ਕਰੀਏ →</Link></p><p><Link className="text-link" href="/pa/guides/sanman-rashi-december-2026">ਸਨਮਾਨ ਰਾਸ਼ੀ ਦਸੰਬਰ 2026 ਦੀ ਕਿਸ਼ਤ →</Link></p><p><Link className="text-link" href="/pa/guides/meri-rasoi-scheme-punjab">ਮੇਰੀ ਰਸੋਈ ਸਕੀਮ: ਮੁਫ਼ਤ ਰਾਸ਼ਨ ਕਿੱਟ ਅਤੇ ਯੋਗਤਾ →</Link></p><p><Link className="text-link" href="/pa/guides/punjab-ration-card-status">ਪੰਜਾਬ ਸਮਾਰਟ ਰਾਸ਼ਨ ਕਾਰਡ ਦੀ ਸਥਿਤੀ ਵੇਖੋ →</Link></p></section>
       <section
         className="container section"
         id="punjabi-schemes"
