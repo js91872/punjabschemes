@@ -20,5 +20,6 @@ export default function Page() {
  <li><a href="https://www.babushahi.com/full-news.php?id=229183">Babushahi — November 1 announcement</a></li>
  <li><a href="https://punjab.gov.in/government/departments/social-security-and-women-child-development/">Official Social Security Department</a></li></ul>
  <p className="scheme-note">{"Independent editorial update, dated 1 December 2026. The transfer announcement is corroborated by news coverage; individual bank credits and the January payment are not independently verified."}</p>
+ <p><Link className="text-link" href="/guides/sanman-rashi-payment-not-received">Payment not received? Follow the troubleshooting guide →</Link></p>
  </article>;
 }
