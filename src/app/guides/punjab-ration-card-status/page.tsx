@@ -1,9 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 
 export const metadata: Metadata = {
   title: "Punjab Smart Ration Card 2026: New List and Status Check",
   description: "Check Punjab ration card records, application status and ration distribution using official portals. What to do if your new card is missing.",
+  openGraph: { type: "article", images: [{ url: "/images/guides/punjab-ration-card-status.svg", width: 1200, height: 800, alt: "Illustration of a Punjabi family reviewing ration card documents at home" }] },
+  twitter: { card: "summary_large_image", images: ["/images/guides/punjab-ration-card-status.svg"] },
   alternates: { canonical: "/guides/punjab-ration-card-status", languages: { "en-IN": "/guides/punjab-ration-card-status", "pa-IN": "/pa/guides/punjab-ration-card-status", "x-default": "/guides/punjab-ration-card-status" } },
 };
 
@@ -11,11 +14,12 @@ const additionalSections = [["Understanding the difference between an applicatio
 
 export default function Page() {
   return <article className="container section narrow">
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"Article","headline":"Punjab Smart Ration Card 2026: New List and Status Check","inLanguage":"en-IN","mainEntityOfPage":"https://punjabschemes.com/guides/punjab-ration-card-status","author":{"@type":"Organization","name":"PunjabSchemes Editorial Team"},"publisher":{"@type":"Organization","name":"Punjab Schemes"}}) }} />
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"Article","image":"https://punjabschemes.com/images/guides/punjab-ration-card-status.svg","headline":"Punjab Smart Ration Card 2026: New List and Status Check","inLanguage":"en-IN","mainEntityOfPage":"https://punjabschemes.com/guides/punjab-ration-card-status","author":{"@type":"Organization","name":"PunjabSchemes Editorial Team"},"publisher":{"@type":"Organization","name":"Punjab Schemes"}}) }} />
     <nav className="breadcrumbs"><Link href="/">Home</Link><span>›</span><span>Ration card status</span></nav>
     <Link className="text-link" href="/pa/guides/punjab-ration-card-status" lang="pa">ਪੰਜਾਬੀ ਵਿੱਚ ਪੜ੍ਹੋ →</Link>
     <h1>Punjab Smart Ration Card 2026: New List and Status Check</h1>
     <p className="lead">To check your existing ration card, use Punjab&apos;s official ePoS portal. If you applied for a new card, keep your application reference and contact the food supplies office if the online record is unavailable.</p>
+ <figure className="scheme-featured-image"><Image src="/images/guides/punjab-ration-card-status.svg" alt="Illustration of a Punjabi family reviewing ration card documents at home" width={1200} height={800} priority unoptimized sizes="(max-width: 812px) calc(100vw - 2rem), 780px" /><figcaption>Original editorial illustration for PunjabSchemes.com; not an official government photograph.</figcaption></figure>
     <p>On 17 November 2026, the Chief Minister announced an expansion of food assistance to another 10 lakh beneficiaries, as reported by <a href="https://www.tribuneindia.com/news/punjab/punjab-cm-mann-extends-food-for-all-meri-rasoi-schemes-to-another-10-lakh-beneficiaries/">The Tribune</a>. This announcement does not establish that every applicant has been approved or that all cards have been delivered.</p>
     <h2>Where to check your ration card</h2>
     <ul><li><a href="https://epos.punjab.gov.in/">Punjab ePoS</a>: existing ration card and distribution records.</li><li><a href="https://ercms.punjab.gov.in/">Punjab ERCMS</a>: ration card management and application services, subject to availability.</li><li><a href="https://www.nfsa.gov.in/State/PB">National Food Security Act portal</a>: official Punjab service links.</li></ul>
