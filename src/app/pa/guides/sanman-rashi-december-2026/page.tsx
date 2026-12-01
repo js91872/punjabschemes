@@ -15,7 +15,7 @@ export default function Page() {
  {sections.map(([heading, paragraph]) => <section key={heading}><h2>{heading}</h2><p>{paragraph}</p></section>)}
  <p><Link className="text-link" href="/pa/schemes/mukh-mantri-mawan-dheeyan-satkar-yojana">ਸਕੀਮ ਦੀ ਯੋਗਤਾ ਅਤੇ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਦੀ ਪੂਰੀ ਜਾਣਕਾਰੀ →</Link></p>
  <h2>ਜਾਣਕਾਰੀ ਦੇ ਸਰੋਤ</h2><ul>
- <li><a href="https://www.babushahi.com/full-news.php?id=230679">Babushahi — 1 ਦਸੰਬਰ ਦਾ ਐਲਾਨ</a></li>
+ <li><a href="https://citizenherald.in/punjab-transfers-sanman-rashi-to-11-60-lakh-women/">Citizen Herald — 1 ਦਸੰਬਰ ਦਾ ਐਲਾਨ</a></li>
  <li><a href="https://www.youtube.com/watch?v=M7BGMgwdEbw">News18 — ਦਸੰਬਰ ਦੀ ਕਿਸ਼ਤ</a></li>
  <li><a href="https://www.babushahi.com/full-news.php?id=229183">Babushahi — 1 ਨਵੰਬਰ ਦਾ ਐਲਾਨ</a></li>
  <li><a href="https://punjab.gov.in/government/departments/social-security-and-women-child-development/">ਸਰਕਾਰੀ ਸਮਾਜਿਕ ਸੁਰੱਖਿਆ ਵਿਭਾਗ</a></li></ul>
