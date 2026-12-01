@@ -9,6 +9,7 @@ export const metadata: Metadata = {
 
 export default function Page() {
   return <article className="container section narrow">
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"Article","headline":"Punjab Smart Ration Card 2026: New List and Status Check","inLanguage":"en-IN","mainEntityOfPage":"https://punjabschemes.com/guides/punjab-ration-card-status","author":{"@type":"Organization","name":"PunjabSchemes Editorial Team"},"publisher":{"@type":"Organization","name":"Punjab Schemes"}}) }} />
     <nav className="breadcrumbs"><Link href="/">Home</Link><span>›</span><span>Ration card status</span></nav>
     <Link className="text-link" href="/pa/guides/punjab-ration-card-status" lang="pa">ਪੰਜਾਬੀ ਵਿੱਚ ਪੜ੍ਹੋ →</Link>
     <h1>Punjab Smart Ration Card 2026: New List and Status Check</h1>
@@ -30,5 +31,6 @@ export default function Page() {
     <details><summary>Who decides eligibility?</summary><p>The responsible food supplies department, not PunjabSchemes.com.</p></details>
     <p className="scheme-note">Independent guidance. Government links reviewed on 1 December 2026; individual approval and local delivery dates have not been verified.</p>
     <p><a href="https://punjab.gov.in/department-of-food-civil-supplies-and-consumer-affairs/">Responsible government department</a></p>
+  <p><Link className="text-link" href="/guides/meri-rasoi-scheme-punjab">Meri Rasoi scheme eligibility and collection →</Link></p>
   </article>;
 }
