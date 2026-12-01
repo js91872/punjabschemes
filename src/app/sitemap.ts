@@ -42,6 +42,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       alternates: languageAlternates("/guides/punjab-ration-card-status", "/pa/guides/punjab-ration-card-status"),
     })),
 
+    ...["/guides/meri-rasoi-scheme-punjab", "/pa/guides/meri-rasoi-scheme-punjab"].map((path) => ({
+      url: `${siteConfig.url}${path}`,
+      changeFrequency: "weekly" as const,
+      alternates: languageAlternates("/guides/meri-rasoi-scheme-punjab", "/pa/guides/meri-rasoi-scheme-punjab"),
+    })),
     ...categories.map((slug) => ({
       url: `${siteConfig.url}/categories/${slug}`,
       changeFrequency: "monthly" as const,
