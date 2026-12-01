@@ -47,6 +47,7 @@ export default function PunjabiHomePage() {
         </div>
       </section>
 
+      <section className="container section"><h2>ਨਵੀਂ ਜਾਣਕਾਰੀ</h2><p><Link className="text-link" href="/pa/guides/punjab-ration-card-status">ਪੰਜਾਬ ਸਮਾਰਟ ਰਾਸ਼ਨ ਕਾਰਡ ਦੀ ਸਥਿਤੀ ਵੇਖੋ →</Link></p></section>
       <section
         className="container section"
         id="punjabi-schemes"
