@@ -109,7 +109,7 @@ export default function Home() {
           ))}
         </div>
       </section>
-      <section className="container section"><h2>Latest Punjab scheme guides</h2><p><Link className="text-link" href="/guides/meri-rasoi-scheme-punjab">Meri Rasoi Scheme: free ration kit and eligibility →</Link></p><p><Link className="text-link" href="/guides/punjab-ration-card-status">Punjab Smart Ration Card: new list and status check →</Link></p></section>
+      <section className="container section"><h2>Latest Punjab scheme guides</h2><p><Link className="text-link" href="/guides/sanman-rashi-december-2026">Sanman Rashi December 2026 payment update →</Link></p><p><Link className="text-link" href="/guides/meri-rasoi-scheme-punjab">Meri Rasoi Scheme: free ration kit and eligibility →</Link></p><p><Link className="text-link" href="/guides/punjab-ration-card-status">Punjab Smart Ration Card: new list and status check →</Link></p></section>
       <section className="featured-section"><div className="container section"><div className="section-heading"><div><p className="eyebrow green">Recently verified</p><h2>Start with these guides</h2></div></div><div className="scheme-grid">{schemes.slice(0, 3).map((scheme) => <SchemeCard key={scheme.slug} scheme={scheme} />)}</div></div></section>
       <section className="container section">
         <div className="section-heading"><div><p className="eyebrow green">Popular searches in Punjab</p><h2>Check eligibility, apply online, forms and scheme status</h2></div></div>
