@@ -47,6 +47,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly" as const,
       alternates: languageAlternates("/guides/meri-rasoi-scheme-punjab", "/pa/guides/meri-rasoi-scheme-punjab"),
     })),
+    ...["/guides/sanman-rashi-december-2026", "/pa/guides/sanman-rashi-december-2026"].map((path) => ({
+      url: `${siteConfig.url}${path}`,
+      changeFrequency: "weekly" as const,
+      alternates: languageAlternates("/guides/sanman-rashi-december-2026", "/pa/guides/sanman-rashi-december-2026"),
+    })),
     ...categories.map((slug) => ({
       url: `${siteConfig.url}/categories/${slug}`,
       changeFrequency: "monthly" as const,
