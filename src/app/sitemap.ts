@@ -36,6 +36,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       ...(path === "" ? { alternates: languageAlternates("", "/pa") } : {}),
     })),
 
+    ...["/guides/punjab-ration-card-status", "/pa/guides/punjab-ration-card-status"].map((path) => ({
+      url: `${siteConfig.url}${path}`,
+      changeFrequency: "weekly" as const,
+      alternates: languageAlternates("/guides/punjab-ration-card-status", "/pa/guides/punjab-ration-card-status"),
+    })),
+
     ...categories.map((slug) => ({
       url: `${siteConfig.url}/categories/${slug}`,
       changeFrequency: "monthly" as const,
