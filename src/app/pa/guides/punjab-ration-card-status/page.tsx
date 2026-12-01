@@ -1,9 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 
 export const metadata: Metadata = {
   title: "ਪੰਜਾਬ ਸਮਾਰਟ ਰਾਸ਼ਨ ਕਾਰਡ 2026: ਨਵੀਂ ਸੂਚੀ ਅਤੇ ਸਟੇਟਸ ਚੈੱਕ",
   description: "ਪੰਜਾਬ ਵਿੱਚ ਨਵੇਂ ਰਾਸ਼ਨ ਕਾਰਡ ਦੀ ਅਰਜ਼ੀ, ਰਾਸ਼ਨ ਮਿਲਣ ਦਾ ਰਿਕਾਰਡ ਅਤੇ ਨਾਮ ਨਾ ਮਿਲਣ ਦੀ ਸਥਿਤੀ ਵਿੱਚ ਕੀ ਕਰਨਾ ਹੈ।",
+  openGraph: { type: "article", images: [{ url: "/images/guides/punjab-ration-card-status.svg", width: 1200, height: 800, alt: "ਪੰਜਾਬੀ ਪਰਿਵਾਰ ਘਰ ਵਿੱਚ ਰਾਸ਼ਨ ਕਾਰਡ ਦੇ ਦਸਤਾਵੇਜ਼ ਵੇਖਦਾ ਹੋਇਆ" }] },
+  twitter: { card: "summary_large_image", images: ["/images/guides/punjab-ration-card-status.svg"] },
   alternates: { canonical: "/pa/guides/punjab-ration-card-status", languages: { "en-IN": "/guides/punjab-ration-card-status", "pa-IN": "/pa/guides/punjab-ration-card-status", "x-default": "/guides/punjab-ration-card-status" } },
 };
 
@@ -11,11 +14,12 @@ const additionalSections = [["ਅਰਜ਼ੀ ਨੰਬਰ ਅਤੇ ਰਾਸ�
 
 export default function Page() {
   return <article className="container section narrow" lang="pa">
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"Article","headline":"ਪੰਜਾਬ ਸਮਾਰਟ ਰਾਸ਼ਨ ਕਾਰਡ 2026: ਨਵੀਂ ਸੂਚੀ ਅਤੇ ਸਟੇਟਸ ਚੈੱਕ","inLanguage":"pa-IN","mainEntityOfPage":"https://punjabschemes.com/pa/guides/punjab-ration-card-status","author":{"@type":"Organization","name":"PunjabSchemes Editorial Team"},"publisher":{"@type":"Organization","name":"Punjab Schemes"}}) }} />
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"Article","image":"https://punjabschemes.com/images/guides/punjab-ration-card-status.svg","headline":"ਪੰਜਾਬ ਸਮਾਰਟ ਰਾਸ਼ਨ ਕਾਰਡ 2026: ਨਵੀਂ ਸੂਚੀ ਅਤੇ ਸਟੇਟਸ ਚੈੱਕ","inLanguage":"pa-IN","mainEntityOfPage":"https://punjabschemes.com/pa/guides/punjab-ration-card-status","author":{"@type":"Organization","name":"PunjabSchemes Editorial Team"},"publisher":{"@type":"Organization","name":"Punjab Schemes"}}) }} />
     <nav className="breadcrumbs"><Link href="/pa">ਮੁੱਖ ਪੰਨਾ</Link><span>›</span><span>ਰਾਸ਼ਨ ਕਾਰਡ</span></nav>
     <Link className="text-link" href="/guides/punjab-ration-card-status" lang="en">Read in English →</Link>
     <h1>ਪੰਜਾਬ ਸਮਾਰਟ ਰਾਸ਼ਨ ਕਾਰਡ 2026: ਨਵੀਂ ਸੂਚੀ ਅਤੇ ਸਟੇਟਸ ਚੈੱਕ</h1>
     <p className="lead">ਆਪਣੇ ਮੌਜੂਦਾ ਰਾਸ਼ਨ ਕਾਰਡ ਦਾ ਰਿਕਾਰਡ ਪੰਜਾਬ ਦੇ ਸਰਕਾਰੀ ਈ-ਪੌਸ ਪੋਰਟਲ ਉੱਤੇ ਵੇਖੋ। ਜੇ ਨਵੇਂ ਕਾਰਡ ਲਈ ਅਰਜ਼ੀ ਦਿੱਤੀ ਹੈ ਤਾਂ ਰਸੀਦ ਸੰਭਾਲ ਕੇ ਰੱਖੋ ਅਤੇ ਰਿਕਾਰਡ ਨਾ ਮਿਲਣ ਉੱਤੇ ਖੁਰਾਕ ਤੇ ਸਪਲਾਈ ਦਫ਼ਤਰ ਨਾਲ ਸੰਪਰਕ ਕਰੋ।</p>
+ <figure className="scheme-featured-image"><Image src="/images/guides/punjab-ration-card-status.svg" alt="ਪੰਜਾਬੀ ਪਰਿਵਾਰ ਘਰ ਵਿੱਚ ਰਾਸ਼ਨ ਕਾਰਡ ਦੇ ਦਸਤਾਵੇਜ਼ ਵੇਖਦਾ ਹੋਇਆ" width={1200} height={800} priority unoptimized sizes="(max-width: 812px) calc(100vw - 2rem), 780px" /><figcaption>PunjabSchemes.com ਲਈ ਬਣਾਈ ਵਿਆਖਿਆਤਮਕ ਤਸਵੀਰ; ਸਰਕਾਰੀ ਤਸਵੀਰ ਨਹੀਂ।</figcaption></figure>
     <p>17 ਨਵੰਬਰ 2026 ਨੂੰ ਮੁੱਖ ਮੰਤਰੀ ਨੇ 10 ਲੱਖ ਹੋਰ ਲਾਭਪਾਤਰੀਆਂ ਤੱਕ ਖੁਰਾਕ ਸਹਾਇਤਾ ਪਹੁੰਚਾਉਣ ਦਾ ਐਲਾਨ ਕੀਤਾ, ਜਿਸ ਬਾਰੇ <a href="https://www.tribuneindia.com/news/punjab/punjab-cm-mann-extends-food-for-all-meri-rasoi-schemes-to-another-10-lakh-beneficiaries/">ਦਿ ਟ੍ਰਿਬਿਊਨ</a> ਨੇ ਰਿਪੋਰਟ ਦਿੱਤੀ। ਇਸ ਐਲਾਨ ਦਾ ਮਤਲਬ ਇਹ ਨਹੀਂ ਕਿ ਹਰ ਅਰਜ਼ੀ ਮਨਜ਼ੂਰ ਹੋ ਗਈ ਹੈ ਜਾਂ ਸਾਰੇ ਕਾਰਡ ਵੰਡੇ ਜਾ ਚੁੱਕੇ ਹਨ।</p>
     <h2>ਰਾਸ਼ਨ ਕਾਰਡ ਕਿੱਥੇ ਚੈੱਕ ਕਰੀਏ?</h2>
     <ul><li><a href="https://epos.punjab.gov.in/">ਪੰਜਾਬ ਈ-ਪੌਸ ਪੋਰਟਲ</a>: ਮੌਜੂਦਾ ਕਾਰਡ ਅਤੇ ਰਾਸ਼ਨ ਵੰਡ ਦਾ ਰਿਕਾਰਡ।</li><li><a href="https://ercms.punjab.gov.in/">ਪੰਜਾਬ ਈ-ਆਰ-ਸੀ-ਐੱਮ-ਐੱਸ</a>: ਰਾਸ਼ਨ ਕਾਰਡ ਅਤੇ ਅਰਜ਼ੀ ਸੇਵਾਵਾਂ, ਜਦੋਂ ਉਪਲਬਧ ਹੋਣ।</li><li><a href="https://www.nfsa.gov.in/State/PB">ਰਾਸ਼ਟਰੀ ਖੁਰਾਕ ਸੁਰੱਖਿਆ ਕਾਨੂੰਨ ਦਾ ਪੋਰਟਲ</a>: ਪੰਜਾਬ ਦੀਆਂ ਸਰਕਾਰੀ ਸੇਵਾਵਾਂ ਦੇ ਲਿੰਕ।</li></ul>
