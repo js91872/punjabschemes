@@ -52,6 +52,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly" as const,
       alternates: languageAlternates("/guides/sanman-rashi-december-2026", "/pa/guides/sanman-rashi-december-2026"),
     })),
+    ...["/guides/sanman-rashi-payment-not-received", "/pa/guides/sanman-rashi-payment-not-received"].map((path) => ({
+      url: `${siteConfig.url}${path}`,
+      changeFrequency: "weekly" as const,
+      alternates: languageAlternates("/guides/sanman-rashi-payment-not-received", "/pa/guides/sanman-rashi-payment-not-received"),
+    })),
     ...categories.map((slug) => ({
       url: `${siteConfig.url}/categories/${slug}`,
       changeFrequency: "monthly" as const,
