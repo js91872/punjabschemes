@@ -13,7 +13,7 @@ export default function Page() {
     <nav className="breadcrumbs"><Link href="/">Home</Link><span>›</span><span>Ration card status</span></nav>
     <Link className="text-link" href="/pa/guides/punjab-ration-card-status" lang="pa">ਪੰਜਾਬੀ ਵਿੱਚ ਪੜ੍ਹੋ →</Link>
     <h1>Punjab Smart Ration Card 2026: New List and Status Check</h1>
-    <p className="lead">To check your existing ration card, use Punjab's official ePoS portal. If you applied for a new card, keep your application reference and contact the food supplies office if the online record is unavailable.</p>
+    <p className="lead">To check your existing ration card, use Punjab&apos;s official ePoS portal. If you applied for a new card, keep your application reference and contact the food supplies office if the online record is unavailable.</p>
     <p>On 17 November 2026, the Chief Minister announced an expansion of food assistance to another 10 lakh beneficiaries, as reported by <a href="https://www.tribuneindia.com/news/punjab/punjab-cm-mann-extends-food-for-all-meri-rasoi-schemes-to-another-10-lakh-beneficiaries/">The Tribune</a>. This announcement does not establish that every applicant has been approved or that all cards have been delivered.</p>
     <h2>Where to check your ration card</h2>
     <ul><li><a href="https://epos.punjab.gov.in/">Punjab ePoS</a>: existing ration card and distribution records.</li><li><a href="https://ercms.punjab.gov.in/">Punjab ERCMS</a>: ration card management and application services, subject to availability.</li><li><a href="https://www.nfsa.gov.in/State/PB">National Food Security Act portal</a>: official Punjab service links.</li></ul>
