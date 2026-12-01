@@ -9,6 +9,7 @@ export const metadata: Metadata = {
 
 export default function Page() {
   return <article className="container section narrow" lang="pa">
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"Article","headline":"ਪੰਜਾਬ ਸਮਾਰਟ ਰਾਸ਼ਨ ਕਾਰਡ 2026: ਨਵੀਂ ਸੂਚੀ ਅਤੇ ਸਟੇਟਸ ਚੈੱਕ","inLanguage":"pa-IN","mainEntityOfPage":"https://punjabschemes.com/pa/guides/punjab-ration-card-status","author":{"@type":"Organization","name":"PunjabSchemes Editorial Team"},"publisher":{"@type":"Organization","name":"Punjab Schemes"}}) }} />
     <nav className="breadcrumbs"><Link href="/pa">ਮੁੱਖ ਪੰਨਾ</Link><span>›</span><span>ਰਾਸ਼ਨ ਕਾਰਡ</span></nav>
     <Link className="text-link" href="/guides/punjab-ration-card-status" lang="en">Read in English →</Link>
     <h1>ਪੰਜਾਬ ਸਮਾਰਟ ਰਾਸ਼ਨ ਕਾਰਡ 2026: ਨਵੀਂ ਸੂਚੀ ਅਤੇ ਸਟੇਟਸ ਚੈੱਕ</h1>
@@ -30,5 +31,6 @@ export default function Page() {
     <details><summary>ਯੋਗਤਾ ਦਾ ਫ਼ੈਸਲਾ ਕੌਣ ਕਰਦਾ ਹੈ?</summary><p>ਸਬੰਧਤ ਸਰਕਾਰੀ ਖੁਰਾਕ ਤੇ ਸਪਲਾਈ ਵਿਭਾਗ, ਨਾ ਕਿ PunjabSchemes.com।</p></details>
     <p className="scheme-note">ਇਹ ਸੁਤੰਤਰ ਜਾਣਕਾਰੀ ਹੈ। ਸਰਕਾਰੀ ਲਿੰਕਾਂ ਦੀ ਸਮੀਖਿਆ 1 ਦਸੰਬਰ 2026 ਨੂੰ ਕੀਤੀ ਗਈ। ਵਿਅਕਤੀਗਤ ਮਨਜ਼ੂਰੀ ਜਾਂ ਸਥਾਨਕ ਵੰਡ ਦੀ ਮਿਤੀ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਕੀਤੀ ਗਈ।</p>
     <p><a href="https://punjab.gov.in/department-of-food-civil-supplies-and-consumer-affairs/">ਸਬੰਧਤ ਸਰਕਾਰੀ ਵਿਭਾਗ</a></p>
+  <p><Link className="text-link" href="/pa/guides/meri-rasoi-scheme-punjab">ਮੇਰੀ ਰਸੋਈ ਸਕੀਮ ਦੀ ਜਾਣਕਾਰੀ →</Link></p>
   </article>;
 }
