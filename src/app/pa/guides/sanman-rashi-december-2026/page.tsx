@@ -20,5 +20,6 @@ export default function Page() {
  <li><a href="https://www.babushahi.com/full-news.php?id=229183">Babushahi — 1 ਨਵੰਬਰ ਦਾ ਐਲਾਨ</a></li>
  <li><a href="https://punjab.gov.in/government/departments/social-security-and-women-child-development/">ਸਰਕਾਰੀ ਸਮਾਜਿਕ ਸੁਰੱਖਿਆ ਵਿਭਾਗ</a></li></ul>
  <p className="scheme-note">{"ਸੁਤੰਤਰ ਜਾਣਕਾਰੀ: 1 ਦਸੰਬਰ 2026। ਭੁਗਤਾਨ ਦੇ ਐਲਾਨ ਦੀ ਪੁਸ਼ਟੀ ਖ਼ਬਰਾਂ ਤੋਂ ਹੁੰਦੀ ਹੈ; ਵਿਅਕਤੀਗਤ ਖਾਤਿਆਂ ਵਿੱਚ ਰਕਮ ਜਾਂ ਜਨਵਰੀ ਦੇ ਭੁਗਤਾਨ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਕੀਤੀ ਗਈ।"}</p>
+ <p><Link className="text-link" href="/pa/guides/sanman-rashi-payment-not-received">ਕਿਸ਼ਤ ਨਹੀਂ ਆਈ? ਕੀ ਕਰੀਏ →</Link></p>
  </article>;
 }
