@@ -96,25 +96,10 @@ export default async function SchemePage({ params }: { params: Promise<{ slug: s
       <p className="eyebrow">{scheme.category}</p>
       <h1>{seo?.h1 ?? scheme.name}</h1>
       <p className="lead">{scheme.summary}</p>
-      {["aashirwad-scheme-punjab", "construction-worker-scholarship-punjab", "mukh-mantri-sehat-yojana-punjab", "old-age-pension-punjab"].includes(scheme.slug) && (
-        <section className="scheme-quick-access" aria-label="Official scheme information and next steps">
-          <h2>Official portal and next steps</h2>
-          <p>Use the government source to confirm the current application, eligibility and status-check options. A direct online status checker is not guaranteed for every scheme.</p>
-          <dl>
-            <dt>Responsible department</dt><dd>{scheme.department}</dd>
-            <dt>Application or enquiry routes</dt><dd>{scheme.applicationMethods.join("; ")}</dd>
-            <dt>Last editorial review</dt><dd><time dateTime={scheme.lastReviewed}>{scheme.lastReviewed}</time></dd>
-          </dl>
-          <a className="button" href={scheme.officialUrl} rel="noopener noreferrer" target="_blank">Open official government source ↗</a>
-          <p className="scheme-quick-safety">Never enter Aadhaar numbers, passwords, bank details or OTPs on PunjabSchemes.com.</p>
-        </section>
-      )}
       {featuredImage && <figure className="scheme-featured-image">
         <Image src={featuredImage.src} alt={featuredImage.alt} width={1200} height={800} priority sizes="(max-width: 812px) calc(100vw - 2rem), 780px" />
         <figcaption>Illustrative image created for PunjabSchemes.com; it is not official government artwork.</figcaption>
       </figure>}
-      <div className="scheme-alert"><strong>Independent guidance:</strong> PunjabSchemes.com is not a government website. Always use the official source for final requirements.</div>
-      <SchemeFormResources slug={scheme.slug} documents={scheme.documents} />
       {guide && <>
         <h2>Scheme overview</h2>
         {guide.overview.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
@@ -136,7 +121,6 @@ export default async function SchemePage({ params }: { params: Promise<{ slug: s
         <h2>Before you submit the application</h2>
         <ul>{guide.practicalTips.map((tip) => <li key={tip}>{tip}</li>)}</ul>
       </>}
-      <div className="scheme-note"><strong>Important:</strong> {scheme.importantNote}</div>
       {deepDive && <section>
         <h2>{deepDive.heading}</h2>
         {deepDive.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
@@ -149,15 +133,18 @@ export default async function SchemePage({ params }: { params: Promise<{ slug: s
         <h2>Frequently asked questions</h2>
         {guide.faqs.map((faq) => <details key={faq.question}><summary>{faq.question}</summary><p>{faq.answer}</p></details>)}
       </section>}
+      <SocialShare title={`${scheme.name} | Punjab Schemes`} url={`${siteConfig.url}/schemes/${scheme.slug}`} />
+      <section className="related-section"><h2>Related Punjab schemes</h2><p>Continue comparing verified guidance before deciding which programme matches your circumstances.</p><div className="scheme-grid">{relatedSchemes.map((related) => <SchemeCard key={related.slug} scheme={related} />)}</div><p><Link className="text-link" href={`/categories/${categorySlug}`}>View all {category.name.toLowerCase()} guides →</Link></p></section>
+      <SchemeFormResources slug={scheme.slug} documents={scheme.documents} />
+      <div className="scheme-note"><strong>Before you apply:</strong> {scheme.importantNote}</div>
       <h2>Official source and verification</h2>
       <p>We reviewed the government material linked below and summarized it in plain language. Scheme rules, amounts, deadlines and service channels can change; use the official source for the final check before applying.</p>
       <p><a className="button" href={scheme.officialUrl} rel="noopener noreferrer">Visit the official government source</a></p>
+      <div className="scheme-alert"><strong>About this guide:</strong> PunjabSchemes.com is an independent information site. The responsible government office confirms the final requirements.</div>
       <div className="review-provenance">
         <span>Reviewed by <Link href="/editorial-policy">PunjabSchemes Editorial Team</Link></span>
         <span>Last verified: <time dateTime={scheme.lastReviewed}>{scheme.lastReviewed}</time></span>
       </div>
-      <SocialShare title={`${scheme.name} | Punjab Schemes`} url={`${siteConfig.url}/schemes/${scheme.slug}`} />
-      <section className="related-section"><h2>Related Punjab schemes</h2><p>Continue comparing verified guidance before deciding which programme matches your circumstances.</p><div className="scheme-grid">{relatedSchemes.map((related) => <SchemeCard key={related.slug} scheme={related} />)}</div><p><Link className="text-link" href={`/categories/${categorySlug}`}>View all {category.name.toLowerCase()} guides →</Link></p></section>
     </article>
   );
 }
