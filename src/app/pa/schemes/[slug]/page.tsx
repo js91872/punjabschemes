@@ -216,17 +216,6 @@ export default async function PunjabiSchemePage({
         ))}
       </section>
 
-      <section className="faq-section">
-        <h2>{scheme.name} ਬਾਰੇ ਅਕਸਰ ਪੁੱਛੇ ਜਾਂਦੇ ਸਵਾਲ — ਸਥਿਤੀ, ਫਾਰਮ, ਯੋਗਤਾ ਅਤੇ ਅਰਜ਼ੀ</h2>
-
-        {scheme.faqs.map((faq) => (
-          <details key={faq.question}>
-            <summary>{faq.question}</summary>
-            <p>{faq.answer}</p>
-          </details>
-        ))}
-      </section>
-
       <SchemeFormResources slug={slug} documents={scheme.documents} locale="pa" />
 
       <div className="scheme-note">
@@ -274,6 +263,17 @@ export default async function PunjabiSchemePage({
           </time>
         </span>
       </div>
+
+      <section className="faq-section">
+        <h2>{scheme.name} ਬਾਰੇ ਅਕਸਰ ਪੁੱਛੇ ਜਾਂਦੇ ਸਵਾਲ — ਸਥਿਤੀ, ਫਾਰਮ, ਯੋਗਤਾ ਅਤੇ ਅਰਜ਼ੀ</h2>
+
+        {scheme.faqs.map((faq) => (
+          <details key={faq.question}>
+            <summary>{faq.question}</summary>
+            <p>{faq.answer}</p>
+          </details>
+        ))}
+      </section>
     </article>
   );
 }

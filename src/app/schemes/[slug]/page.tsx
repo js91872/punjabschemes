@@ -129,12 +129,6 @@ export default async function SchemePage({ params }: { params: Promise<{ slug: s
         <h2>{section.heading}</h2>
         {section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
       </section>)}
-      {guide && <section className="faq-section">
-        <h2>Frequently asked questions</h2>
-        {guide.faqs.map((faq) => <details key={faq.question}><summary>{faq.question}</summary><p>{faq.answer}</p></details>)}
-      </section>}
-      <SocialShare title={`${scheme.name} | Punjab Schemes`} url={`${siteConfig.url}/schemes/${scheme.slug}`} />
-      <section className="related-section"><h2>Related Punjab schemes</h2><p>Continue comparing verified guidance before deciding which programme matches your circumstances.</p><div className="scheme-grid">{relatedSchemes.map((related) => <SchemeCard key={related.slug} scheme={related} />)}</div><p><Link className="text-link" href={`/categories/${categorySlug}`}>View all {category.name.toLowerCase()} guides →</Link></p></section>
       <SchemeFormResources slug={scheme.slug} documents={scheme.documents} />
       <div className="scheme-note"><strong>Before you apply:</strong> {scheme.importantNote}</div>
       <h2>Official source and verification</h2>
@@ -145,6 +139,12 @@ export default async function SchemePage({ params }: { params: Promise<{ slug: s
         <span>Reviewed by <Link href="/editorial-policy">PunjabSchemes Editorial Team</Link></span>
         <span>Last verified: <time dateTime={scheme.lastReviewed}>{scheme.lastReviewed}</time></span>
       </div>
+      {guide && <section className="faq-section">
+        <h2>Frequently asked questions</h2>
+        {guide.faqs.map((faq) => <details key={faq.question}><summary>{faq.question}</summary><p>{faq.answer}</p></details>)}
+      </section>}
+      <SocialShare title={`${scheme.name} | Punjab Schemes`} url={`${siteConfig.url}/schemes/${scheme.slug}`} />
+      <section className="related-section"><h2>Related Punjab schemes</h2><p>Continue comparing verified guidance before deciding which programme matches your circumstances.</p><div className="scheme-grid">{relatedSchemes.map((related) => <SchemeCard key={related.slug} scheme={related} />)}</div><p><Link className="text-link" href={`/categories/${categorySlug}`}>View all {category.name.toLowerCase()} guides →</Link></p></section>
     </article>
   );
 }
