@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { SchemeFormResources } from "@/components/scheme-form-resources";
 import { notFound } from "next/navigation";
 import {
   getPunjabiScheme,
@@ -171,6 +172,8 @@ export default async function PunjabiSchemePage({
         <strong>ਸੁਤੰਤਰ ਜਾਣਕਾਰੀ:</strong> PunjabSchemes.com ਪੰਜਾਬ ਸਰਕਾਰ ਦੀ
         ਅਧਿਕਾਰਤ ਵੈੱਬਸਾਈਟ ਨਹੀਂ ਹੈ। ਅੰਤਿਮ ਨਿਯਮਾਂ ਦੀ ਪੁਸ਼ਟੀ ਸਰਕਾਰੀ ਸਰੋਤ ਤੋਂ ਕਰੋ।
       </div>
+
+      <SchemeFormResources slug={slug} documents={scheme.documents} locale="pa" />
 
       <div className="scheme-note">
         <strong>ਮੌਜੂਦਾ ਸਥਿਤੀ:</strong> {scheme.currentStatus}

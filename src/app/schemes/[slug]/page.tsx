@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SchemeCard } from "@/components/scheme-card";
 import { SocialShare } from "@/components/social-share";
+import { SchemeFormResources } from "@/components/scheme-form-resources";
 import { categoryConfig, categorySlugFor } from "@/lib/categories";
 import { getScheme, schemes } from "@/lib/schemes";
 import { schemeGuides } from "@/lib/scheme-guides";
@@ -113,6 +114,7 @@ export default async function SchemePage({ params }: { params: Promise<{ slug: s
         <figcaption>Illustrative image created for PunjabSchemes.com; it is not official government artwork.</figcaption>
       </figure>}
       <div className="scheme-alert"><strong>Independent guidance:</strong> PunjabSchemes.com is not a government website. Always use the official source for final requirements.</div>
+      <SchemeFormResources slug={scheme.slug} documents={scheme.documents} />
       {guide && <>
         <h2>Scheme overview</h2>
         {guide.overview.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}

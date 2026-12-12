@@ -88,6 +88,15 @@ h3 { font-size:1.3rem; }
 .scheme-alert,.scheme-note { margin:2rem 0; padding:1rem 1.25rem; border-radius:.5rem; background:var(--cream); }
 .scheme-alert { border-left:4px solid var(--green); }
 .scheme-note { border:1px solid var(--line); }
+.scheme-form-resources { margin:2rem 0; padding:1.5rem; border:1px solid #bad5c4; border-radius:.75rem; background:#f3f9f5; }
+.scheme-form-resources h2 { margin:.5rem 0 1rem; font-size:clamp(1.6rem,3vw,2.1rem); }
+.scheme-form-resources p { margin:.8rem 0; }
+.scheme-form-status { font-weight:800; color:var(--green-dark); }
+.scheme-form-links { display:flex; flex-wrap:wrap; align-items:center; gap:1rem; margin:1rem 0 1.25rem; }
+.scheme-form-links .button { margin:0; }
+.scheme-form-resources details { border-top:1px solid var(--line); padding-top:.85rem; }
+.scheme-form-resources summary { cursor:pointer; color:var(--green-dark); font-weight:800; }
+.scheme-form-resources .scheme-form-footnote { margin-bottom:0; color:var(--muted); font-size:.87rem; }
 article.narrow h1,.narrow>h1 { color:var(--green-dark); font-size:clamp(2.4rem,5.5vw,4.3rem); }
 article.narrow h2 { margin-top:2.4rem; font-size:1.7rem; }
 article.narrow p,article.narrow li { color:#314238; }
