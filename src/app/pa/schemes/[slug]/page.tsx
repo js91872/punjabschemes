@@ -168,17 +168,6 @@ export default async function PunjabiSchemePage({
         </figcaption>
       </figure>
 
-      <div className="scheme-alert">
-        <strong>ਸੁਤੰਤਰ ਜਾਣਕਾਰੀ:</strong> PunjabSchemes.com ਪੰਜਾਬ ਸਰਕਾਰ ਦੀ
-        ਅਧਿਕਾਰਤ ਵੈੱਬਸਾਈਟ ਨਹੀਂ ਹੈ। ਅੰਤਿਮ ਨਿਯਮਾਂ ਦੀ ਪੁਸ਼ਟੀ ਸਰਕਾਰੀ ਸਰੋਤ ਤੋਂ ਕਰੋ।
-      </div>
-
-      <SchemeFormResources slug={slug} documents={scheme.documents} locale="pa" />
-
-      <div className="scheme-note">
-        <strong>ਮੌਜੂਦਾ ਸਥਿਤੀ:</strong> {scheme.currentStatus}
-      </div>
-
       <h2>{scheme.name} ਕੀ ਹੈ?</h2>
       <p>{scheme.summary}</p>
 
@@ -238,6 +227,12 @@ export default async function PunjabiSchemePage({
         ))}
       </section>
 
+      <SchemeFormResources slug={slug} documents={scheme.documents} locale="pa" />
+
+      <div className="scheme-note">
+        <strong>ਅਰਜ਼ੀ ਤੋਂ ਪਹਿਲਾਂ:</strong> {scheme.currentStatus}
+      </div>
+
       <h2>ਸੰਬੰਧਤ ਵਿਭਾਗ</h2>
       <p>{scheme.department}</p>
 
@@ -258,6 +253,11 @@ export default async function PunjabiSchemePage({
           ਅਧਿਕਾਰਤ ਸਰੋਤ ਵੇਖੋ
         </a>
       </p>
+
+      <div className="scheme-alert">
+        <strong>ਇਸ ਗਾਈਡ ਬਾਰੇ:</strong> PunjabSchemes.com ਇੱਕ ਸੁਤੰਤਰ ਜਾਣਕਾਰੀ ਵੈੱਬਸਾਈਟ ਹੈ।
+        ਅੰਤਿਮ ਸ਼ਰਤਾਂ ਸੰਬੰਧਤ ਸਰਕਾਰੀ ਵਿਭਾਗ ਤੋਂ ਪੁਸ਼ਟ ਕਰੋ।
+      </div>
 
       <div className="review-provenance">
         <span>
