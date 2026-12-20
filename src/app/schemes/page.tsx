@@ -1,3 +1,4 @@
+import { ServiceGuideCards } from "@/components/service-guide-cards";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SchemeDirectory } from "@/components/scheme-directory";
@@ -23,6 +24,10 @@ export default function SchemesPage() {
       <h1>Punjab Government Schemes 2026 – Latest Schemes & Apply Online Guidance</h1>
       <p className="lead">Find Punjab government schemes for old age pension, widow pension, women, health cards, construction workers, dependent children and housing. Compare eligibility, benefit amounts, documents, forms, application routes and status guidance in simple language.</p>
       <SchemeDirectory schemes={schemes} />
+      <section className="section">
+        <h2>Health IDs and disability certificates</h2>
+        <div className="scheme-grid"><ServiceGuideCards /></div>
+      </section>
     </div>
   );
 }
