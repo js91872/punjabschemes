@@ -36,6 +36,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       ...(path === "" ? { alternates: languageAlternates("", "/pa") } : {}),
     })),
 
+    ...["/guides/punjab-sakhi-yojana-online-registration", "/pa/guides/punjab-sakhi-yojana-online-registration"].map((path) => ({
+      url: `${siteConfig.url}${path}`,
+      changeFrequency: "weekly" as const,
+      alternates: languageAlternates("/guides/punjab-sakhi-yojana-online-registration", "/pa/guides/punjab-sakhi-yojana-online-registration"),
+    })),
+
     ...["/guides/punjab-ration-card-status", "/pa/guides/punjab-ration-card-status"].map((path) => ({
       url: `${siteConfig.url}${path}`,
       changeFrequency: "weekly" as const,
