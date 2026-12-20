@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { siteConfig } from "@/lib/site";
 
@@ -10,15 +11,15 @@ export const metadata: Metadata = {
   alternates: { canonical: url, languages: {
     "en-IN": "/guides/punjab-sakhi-yojana-online-registration", "pa-IN": "/pa/guides/punjab-sakhi-yojana-online-registration", "x-default": "/guides/punjab-sakhi-yojana-online-registration",
   } },
-  openGraph: { type: "article", title, description, url, locale: "pa_IN", images: ["/images/schemes/mukh-mantri-mawan-dheeyan-satkar-yojana.webp"] },
-  twitter: { card: "summary_large_image", title, description, images: ["/images/schemes/mukh-mantri-mawan-dheeyan-satkar-yojana.webp"] },
+  openGraph: { type: "article", title, description, url, locale: "pa_IN", images: ["/images/guides/punjab-sakhi-yojana-online-registration.webp"] },
+  twitter: { card: "summary_large_image", title, description, images: ["/images/guides/punjab-sakhi-yojana-online-registration.webp"] },
 };
 
 export default function SakhiGuide() {
   const article = {
     "@context": "https://schema.org", "@type": "Article", headline: title, description,
     inLanguage: "pa-IN", mainEntityOfPage: url, datePublished: "2026-12-20",
-    image: siteConfig.url + "/images/schemes/mukh-mantri-mawan-dheeyan-satkar-yojana.webp",
+    image: siteConfig.url + "/images/guides/punjab-sakhi-yojana-online-registration.webp",
     author: { "@type": "Organization", name: siteConfig.name, url: siteConfig.url },
   };
   return (
@@ -27,6 +28,17 @@ export default function SakhiGuide() {
       <Link className="text-link" href="/guides/punjab-sakhi-yojana-online-registration" lang="en">Read in English →</Link>
       <h1>{title}</h1>
       <p className="lead">20 ਦਸੰਬਰ 2026 ਤੱਕ ਸਾਨੂੰ ਨਵੀਆਂ ਮਹਿਲਾ ਸਤਿਕਾਰ ਸਖੀਆਂ ਦੀ ਚੋਣ ਲਈ ਪੂਰੇ ਪੰਜਾਬ ਵਾਸਤੇ ਕਿਸੇ ਇੱਕ ਸਰਕਾਰੀ ਆਨਲਾਈਨ ਫਾਰਮ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਹੋਈ। ਜੇ ਤੁਸੀਂ ਆਪਣੇ ਪਿੰਡ ਜਾਂ ਵਾਰਡ ਵਿੱਚ ਹੋਰ ਔਰਤਾਂ ਦੀ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਕਰਵਾਉਣੀ ਚਾਹੁੰਦੇ ਹੋ ਤਾਂ ਪਹਿਲਾਂ ਪਤਾ ਕਰੋ ਕਿ ਉੱਥੇ ਸਖੀਆਂ ਦੀ ਚੋਣ ਹੋ ਰਹੀ ਹੈ ਜਾਂ ਨਹੀਂ। ਆਪਣੇ ਲਈ ਮਹੀਨਾਵਾਰ ਸਹਾਇਤਾ ਲੈਣ ਵਾਸਤੇ ਸਖੀ ਬਣਨਾ ਜ਼ਰੂਰੀ ਨਹੀਂ।</p>
+      <figure className="scheme-featured-image">
+        <Image
+          src="/images/guides/punjab-sakhi-yojana-online-registration.webp"
+          alt="ਸਤਿਕਾਰ ਸਖੀ ਇੱਕ ਔਰਤ ਨੂੰ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਫਾਰਮ ਭਰਨ ਦਾ ਤਰੀਕਾ ਸਮਝਾਉਂਦੀ ਹੋਈ"
+          width={1200}
+          height={800}
+          sizes="(max-width: 812px) calc(100vw - 2rem), 780px"
+          priority
+        />
+        <figcaption>ਪੰਜਾਬ ਸਕੀਮਜ਼ ਲਈ ਬਣਾਇਆ ਗਿਆ ਚਿੱਤਰ। ਇਹ ਸਰਕਾਰੀ ਤਸਵੀਰ ਨਹੀਂ ਹੈ।</figcaption>
+      </figure>
       <p><a className="text-link" href="#benefits">₹1,000 ਜਾਂ ₹1,500 ਲਈ ਅਰਜ਼ੀ ਦੇਣ ਦਾ ਤਰੀਕਾ ↓</a></p>
       <h2>ਮਹਿਲਾ ਸਤਿਕਾਰ ਸਖੀ ਕੀ ਕੰਮ ਕਰਦੀ ਹੈ?</h2>
       <p>ਸਤਿਕਾਰ ਸਖੀ ਮੁੱਖ ਮੰਤਰੀ ਮਾਵਾਂ ਧੀਆਂ ਸਤਿਕਾਰ ਯੋਜਨਾ ਤਹਿਤ ਔਰਤਾਂ ਦੀ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਕਰਵਾਉਣ ਵਿੱਚ ਮਦਦ ਕਰਦੀ ਹੈ। ਮਿਸਾਲ ਵਜੋਂ, ਜੇ ਵਿਆਹ ਤੋਂ ਬਾਅਦ ਕਿਸੇ ਔਰਤ ਦਾ ਨਾਂ ਬਦਲ ਗਿਆ ਹੈ ਅਤੇ ਆਧਾਰ ਤੇ ਵੋਟਰ ਕਾਰਡ ਉੱਤੇ ਵੱਖੋ-ਵੱਖਰੇ ਨਾਂ ਹਨ, ਤਾਂ ਸਖੀ ਦੱਸ ਸਕਦੀ ਹੈ ਕਿ ਕੇਂਦਰ ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਕਿਹੜੇ ਵੇਰਵਿਆਂ ਦੀ ਜਾਂਚ ਕਰਵਾਈ ਜਾਵੇ। ਅਰਜ਼ੀ ਮਨਜ਼ੂਰ ਕਰਨ ਦਾ ਫ਼ੈਸਲਾ ਵਿਭਾਗ ਕਰਦਾ ਹੈ।</p>
