@@ -1,3 +1,5 @@
+import { serviceGuides } from "@/lib/service-guides";
+import { ServiceGuideCards } from "@/components/service-guide-cards";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -20,6 +22,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
   const { slug } = await params;
   const category = categoryConfig[slug as CategorySlug];
   if (!category) notFound();
+  const services = serviceGuides.filter(guide => guide.category === slug);
   const matchingSchemes = schemes.filter((scheme) => categorySlugFor(scheme.category) === slug);
   const structuredData = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
     { "@type": "ListItem", position: 1, name: "Home", item: siteConfig.url },
@@ -31,9 +34,18 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
       <nav className="breadcrumbs" aria-label="Breadcrumb"><Link href="/">Home</Link><span>›</span><span>{category.name}</span></nav>
       <p className="eyebrow green">Scheme category</p><h1>{category.title}</h1><p className="lead">{category.intro}</p>
       {matchingSchemes.length === 0 ? <div className="empty-state">Verified guides are coming soon. We do not publish a scheme until its official source and current status have been checked.</div> : <>
-        <section><h2>Compare verified guides</h2><div className="comparison-wrap"><table className="comparison-table"><thead><tr><th>Scheme</th><th>Who it may help</th><th>Guide</th></tr></thead><tbody>{matchingSchemes.map((scheme) => <tr key={scheme.slug}><td>{scheme.name}</td><td>{scheme.beneficiaries}</td><td><Link className="text-link" href={`/schemes/${scheme.slug}`}>View guide →</Link></td></tr>)}</tbody></table></div></section>
-        <section><h2>Detailed {category.name.toLowerCase()} guides</h2><div className="scheme-grid">{matchingSchemes.map((scheme) => <SchemeCard scheme={scheme} key={scheme.slug} />)}</div></section>
-        <section className="category-explainer"><h2>How to use these guides</h2><p>Open the guide that best matches your circumstances, read every eligibility condition and prepare the listed documents before starting an application. Benefit amounts and thresholds can change, so each article identifies its official source and review date. PunjabSchemes.com provides independent guidance; the responsible department makes the final decision.</p></section>
+        <section><h2>Compare verified guides</h2><div className="comparison-wrap"><table className="comparison-table"><thead><tr><th>Scheme or service</th><th>Who it may help</th><th>Guide</th></tr></thead><tbody>{matchingSchemes.map((scheme) => <tr key={scheme.slug}><td>{scheme.name}</td><td>{scheme.beneficiaries}</td><td><Link className="text-link" href={`/schemes/${scheme.slug}`}>View guide →</Link></td></tr>)}{services.map(guide => (
+          <tr key={guide.slug}><td>{guide.en.title}</td><td>{guide.en.description}</td>
+            <td><Link className="text-link" href={`/guides/${guide.slug}`}>View guide →</Link></td></tr>
+        ))}</tbody></table></div></section>
+        <section><h2>Detailed {category.name.toLowerCase()} guides</h2><div className="scheme-grid">{matchingSchemes.map((scheme) => <SchemeCard scheme={scheme} key={scheme.slug} />)}<ServiceGuideCards category={slug} /></div></section>
+        {slug === "pensions" ? (
+          <section className="category-explainer">
+            <h2>Are you checking an application or a missed payment?</h2>
+            <p>For a new application, keep the acknowledgement number, submission date and name of the office that accepted it. Ask whether any documents or verification are pending. If both schemes appear relevant, ask the office which application fits your circumstances before filing twice.</p>
+            <p>If payments have already started, note the last credit date and the missing month. Ask the pension office whether that month’s payment was released. If it was, request the transaction reference so your bank can trace it. Keep bank statements private.</p>
+          </section>
+        ) : <section className="category-explainer"><h2>How to use these guides</h2><p>Open the guide that best matches your circumstances, read every eligibility condition and prepare the listed documents before starting an application. Benefit amounts and thresholds can change, so each article identifies its official source and review date. PunjabSchemes.com provides independent guidance; the responsible department makes the final decision.</p></section>}
       </>}
     </div>
   );
