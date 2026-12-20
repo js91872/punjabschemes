@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { siteConfig } from "@/lib/site";
 
@@ -10,15 +11,15 @@ export const metadata: Metadata = {
   alternates: { canonical: url, languages: {
     "en-IN": "/guides/punjab-sakhi-yojana-online-registration", "pa-IN": "/pa/guides/punjab-sakhi-yojana-online-registration", "x-default": "/guides/punjab-sakhi-yojana-online-registration",
   } },
-  openGraph: { type: "article", title, description, url, locale: "en_IN", images: ["/images/schemes/mukh-mantri-mawan-dheeyan-satkar-yojana.webp"] },
-  twitter: { card: "summary_large_image", title, description, images: ["/images/schemes/mukh-mantri-mawan-dheeyan-satkar-yojana.webp"] },
+  openGraph: { type: "article", title, description, url, locale: "en_IN", images: ["/images/guides/punjab-sakhi-yojana-online-registration.webp"] },
+  twitter: { card: "summary_large_image", title, description, images: ["/images/guides/punjab-sakhi-yojana-online-registration.webp"] },
 };
 
 export default function SakhiGuide() {
   const article = {
     "@context": "https://schema.org", "@type": "Article", headline: title, description,
     inLanguage: "en-IN", mainEntityOfPage: url, datePublished: "2026-12-20",
-    image: siteConfig.url + "/images/schemes/mukh-mantri-mawan-dheeyan-satkar-yojana.webp",
+    image: siteConfig.url + "/images/guides/punjab-sakhi-yojana-online-registration.webp",
     author: { "@type": "Organization", name: siteConfig.name, url: siteConfig.url },
   };
   return (
@@ -27,6 +28,17 @@ export default function SakhiGuide() {
       <Link className="text-link" href="/pa/guides/punjab-sakhi-yojana-online-registration" lang="pa">ਪੰਜਾਬੀ ਵਿੱਚ ਪੜ੍ਹੋ →</Link>
       <h1>{title}</h1>
       <p className="lead">As of 20 December 2026, we could not verify a statewide online form for new Mahila Satkar Sakhis. If you want to help women register in your village or ward, ask about local openings first. If you want the monthly payment for yourself, you can apply for assistance without becoming a Sakhi.</p>
+      <figure className="scheme-featured-image">
+        <Image
+          src="/images/guides/punjab-sakhi-yojana-online-registration.webp"
+          alt="A Satkar Sakhi showing a woman how to complete a registration form"
+          width={1200}
+          height={800}
+          sizes="(max-width: 812px) calc(100vw - 2rem), 780px"
+          priority
+        />
+        <figcaption>Illustration created for PunjabSchemes.com to show how a Satkar Sakhi helps with registration.</figcaption>
+      </figure>
       <p><a className="text-link" href="#benefits">Go to the ₹1,000 and ₹1,500 application steps ↓</a></p>
       <h2>What does a Mahila Satkar Sakhi do?</h2>
       <p>A Satkar Sakhi helps women enrol in Punjab’s Mukh Mantri Mawan Dheeyan Satkar Yojana. For example, if a woman has changed her name after marriage and her voter ID and Aadhaar show different names, a Sakhi can help her identify which details need checking before she visits a registration centre. The department decides whether to approve the application.</p>
