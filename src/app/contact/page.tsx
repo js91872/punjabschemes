@@ -4,6 +4,8 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Contact PunjabSchemes.com",
   description: "Contact PunjabSchemes.com to report a correction, suggest an official source or ask about the independent information portal.",
+  openGraph: { type: "website", title: "Contact PunjabSchemes.com", description: "Contact PunjabSchemes.com to report a correction, suggest an official source or ask about the independent information portal.", url: "/contact" },
+  twitter: { card: "summary", title: "Contact PunjabSchemes.com", description: "Contact PunjabSchemes.com to report a correction, suggest an official source or ask about the independent information portal." },
   alternates: { canonical: "/contact" },
 };
 

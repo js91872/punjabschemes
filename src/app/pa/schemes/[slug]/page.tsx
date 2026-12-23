@@ -1,3 +1,4 @@
+import { SchemeHelp } from "@/components/scheme-help";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -151,6 +152,7 @@ export default async function PunjabiSchemePage({
       <h1>{scheme.seoH1 ?? scheme.seoTitle}</h1>
 
       <p className="lead">{scheme.summary}</p>
+      <SchemeHelp slug={scheme.slug} locale="pa" intro />
 
       <figure className="scheme-featured-image">
         <Image
@@ -168,8 +170,7 @@ export default async function PunjabiSchemePage({
         </figcaption>
       </figure>
 
-      <h2>{scheme.name} ਕੀ ਹੈ?</h2>
-      <p>{scheme.summary}</p>
+
 
       <h2>{scheme.name} ਦੇ ਲਾਭ ਅਤੇ ਰਕਮ</h2>
       <ul>
@@ -194,7 +195,7 @@ export default async function PunjabiSchemePage({
         ))}
       </ul>
 
-      <h2>{scheme.name} ਲਈ ਆਨਲਾਈਨ ਅਰਜ਼ੀ ਜਾਂ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਕਿਵੇਂ ਕਰੀਏ?</h2>
+      <h2>ਅਰਜ਼ੀ ਕਿਵੇਂ ਦੇਣੀ ਹੈ</h2>
       <ol>
         {scheme.applicationMethods.map((item) => (
           <li key={item}>{item}</li>
@@ -216,6 +217,7 @@ export default async function PunjabiSchemePage({
         ))}
       </section>
 
+      <SchemeHelp slug={scheme.slug} locale="pa" />
       <SchemeFormResources slug={slug} documents={scheme.documents} locale="pa" />
 
       <div className="scheme-note">
@@ -250,10 +252,7 @@ export default async function PunjabiSchemePage({
 
       <div className="review-provenance">
         <span>
-          ਸਮੀਖਿਆ:{" "}
-          <Link href="/editorial-policy">
-            PunjabSchemes Editorial Team
-          </Link>
+          ਪ੍ਰਕਾਸ਼ਕ · <Link href="/about#editor">ਜਸਪਾਲ ਸਿੰਘ</Link> · <Link href="/editorial-policy">ਸੰਪਾਦਕੀ ਨੀਤੀ</Link>
         </span>
 
         <span>
@@ -265,7 +264,7 @@ export default async function PunjabiSchemePage({
       </div>
 
       <section className="faq-section">
-        <h2>{scheme.name} ਬਾਰੇ ਅਕਸਰ ਪੁੱਛੇ ਜਾਂਦੇ ਸਵਾਲ — ਸਥਿਤੀ, ਫਾਰਮ, ਯੋਗਤਾ ਅਤੇ ਅਰਜ਼ੀ</h2>
+        <h2>ਆਮ ਸਵਾਲ</h2>
 
         {scheme.faqs.map((faq) => (
           <details key={faq.question}>

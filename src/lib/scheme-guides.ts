@@ -76,21 +76,51 @@ export const schemeGuides: Record<string, SchemeGuide> = {
     ],
   },
   "old-age-pension-punjab": {
-    overview: [
+    "overview": [
       "Punjab's Old Age Pension Scheme is a state social-security service for older residents who satisfy the department's age, residence, income and property checks. Applications are examined by the Department of Social Security and Women and Child Development rather than approved automatically on age alone.",
-      "The current Punjab service sheet is most useful for confirming the application channels and core documents. It does not publish every financial threshold or the current monthly pension amount, so applicants should treat figures on unofficial websites cautiously and obtain current terms from the department or Sewa Kendra.",
-      "For a Punjab pension status enquiry, keep the acknowledgement or application number from Punjab Connect or the Sewa Kendra. The source reviewed does not prove that a separate public online beneficiary-status checker exists, so applicants should use Punjab Connect, the submitting Sewa Kendra, the department or 1076 and provide those receipt details.",
+      "The state old age pension and the central Indira Gandhi National Old Age Pension Scheme have different criteria. Check the service name on your receipt before applying a minimum age or comparing amounts. A relative’s payment under a different programme is a poor guide to your own application.",
+      "For a Punjab pension status enquiry, keep the acknowledgement or application number from Punjab Connect or the Sewa Kendra. The source reviewed does not prove that a separate public online beneficiary-status checker exists, so applicants should use Punjab Connect, the submitting Sewa Kendra, the department or 1076 and provide those receipt details."
     ],
-    benefitDetails: ["Recurring social-security pension after approval", "Payment through the bank account recorded in the application", "Online, Sewa Kendra and doorstep-guidance routes listed by Punjab"],
-    eligibilityChecklist: ["Applicant meets the department's current minimum-age rule", "Applicant is a Punjab resident", "Income and property fall within the current permitted limits", "Identity, age, address and bank evidence can be verified"],
-    practicalTips: ["Use the same spelling of the applicant's name on identity and bank records.", "Take the bank passbook rather than relying only on a handwritten account number.", "Ask the Sewa Kendra to confirm the current income and property thresholds before submission.", "Keep the application receipt and number for Punjab pension status enquiries.", "Do not enter Aadhaar or bank details on a third-party site claiming to provide an instant pension check."],
-    faqs: [
-      { question: "Does reaching old age guarantee approval?", answer: "No. Age is only one condition; residence, income, property and document verification also apply." },
-      { question: "Can the application be made without visiting an office?", answer: "Punjab lists an online route through Punjab Connect and provides 1076 for doorstep-service guidance, subject to current service availability." },
-      { question: "What pension amount should I expect?", answer: "The current service sheet reviewed by us does not state the amount. Confirm it directly with the department instead of relying on an undated third-party page." },
-      { question: "Why might an application be delayed?", answer: "Common practical causes include mismatched personal details, unclear age evidence, incomplete bank information, or pending income and property verification." },
-      { question: "How can I check old age pension status in Punjab?", answer: "Use the acknowledgement or application number from Punjab Connect or the Sewa Kendra and ask through the same official channel, the department or 1076. The official source reviewed does not confirm a separate public beneficiary-status lookup, so avoid unofficial pension-check websites." },
+    "benefitDetails": [
+      "Recurring social-security pension after approval",
+      "Payment through the bank account recorded in the application",
+      "Online, Sewa Kendra and doorstep-guidance routes listed by Punjab"
     ],
+    "eligibilityChecklist": [
+      "The applicant has reached her 58th birthday or his 65th birthday.",
+      "Applicant is a Punjab resident",
+      "Income and property fall within the current permitted limits",
+      "Identity, age, address and bank evidence can be verified"
+    ],
+    "practicalTips": [
+      "Use the same spelling of the applicant's name on identity and bank records.",
+      "Take the bank passbook rather than relying only on a handwritten account number.",
+      "Ask the Sewa Kendra to confirm the current income and property thresholds before submission.",
+      "Keep the application receipt and number for Punjab pension status enquiries.",
+      "Do not enter Aadhaar or bank details on a third-party site claiming to provide an instant pension check."
+    ],
+    "faqs": [
+      {
+        "question": "Does reaching old age guarantee approval?",
+        "answer": "No. Age is only one condition; residence, income, property and document verification also apply."
+      },
+      {
+        "question": "Can the application be made without visiting an office?",
+        "answer": "Punjab lists an online route through Punjab Connect and provides 1076 for doorstep-service guidance, subject to current service availability."
+      },
+      {
+        "question": "What pension amount should I expect?",
+        "answer": "The published Punjab rate is ₹1,500 per month for approved beneficiaries. Check the period covered by a bank entry before treating a combined credit as a rate change."
+      },
+      {
+        "question": "Why might an application be delayed?",
+        "answer": "Common practical causes include mismatched personal details, unclear age evidence, incomplete bank information, or pending income and property verification."
+      },
+      {
+        "question": "How can I check old age pension status in Punjab?",
+        "answer": "Use the acknowledgement or application number from Punjab Connect or the Sewa Kendra and ask through the same official channel, the department or 1076. The official source reviewed does not confirm a separate public beneficiary-status lookup, so avoid unofficial pension-check websites."
+      }
+    ]
   },
   "widow-destitute-pension-punjab": {
     overview: [
@@ -233,42 +263,60 @@ export const schemeGuides: Record<string, SchemeGuide> = {
     ],
   },
   "bebe-nanki-laadli-beti-kalyan-scheme": {
-    overview: [
+    "overview": [
       "Bebe Nanki Laadli Beti Kalyan Scheme is a Punjab girl-child welfare programme associated with measures to improve the state's adverse child sex ratio. The Government of Punjab's departmental page continues to name it among the services of the Department of Social Security and Women and Child Development. An official Comptroller and Auditor General report also identifies it, together with Kanya Jyoti Jagriti, as a state-funded scheme and records expenditure during 2009–14.",
       "Those official references establish that the scheme is genuine, but they do not answer the questions a family needs answered before applying in 2026. The department listing supplies no current form, enrolment window, income limit, birth-date condition, instalment table or submission channel. The audit describes historical implementation rather than present availability. For that reason, this guide does not label fresh enrolment as open and does not present an amount copied from an undated third-party article as a current entitlement.",
-      "Families may encounter online claims that the government deposits an initial amount through an insurance or investment arrangement and pays a total of ₹61,000 at educational or age milestones. Such descriptions may reflect an earlier version of the programme, but we did not locate a current Punjab notification or form that confirms those figures for new applicants. A responsible application begins with the District Social Security Officer or an authorized Sewa Kendra confirming whether the scheme accepts fresh cases and supplying the instructions currently in force.",
+      "For a family already enrolled, the relevant evidence is the original acceptance record and the conditions attached to that cohort. For a new applicant, first obtain the notice authorising new cases in the district. A benefit schedule does not tell you whether the intake office is accepting a new child's file today."
     ],
-    benefitDetails: [
+    "benefitDetails": [
       "Officially documented purpose connected with improving the adverse sex ratio and supporting the girl child",
       "Continued inclusion of the scheme name on Punjab's departmental service listing",
       "Historical confirmation as a state-funded Punjab scheme in a CAG compliance audit",
       "No current benefit amount or instalment schedule verified in the official public material reviewed",
-      "No confirmation from the reviewed sources that fresh enrolment is open in 2026",
+      "No confirmation from the reviewed sources that fresh enrolment is open in 2026"
     ],
-    eligibilityChecklist: [
+    "eligibilityChecklist": [
       "The girl and her parent or guardian can establish Punjab residence under the current rule",
       "The girl's registered birth details meet any operative birth-date or age condition",
       "The household meets the current income or economic-category condition, if one applies",
       "The family satisfies any limit on the number of eligible girls under the current instructions",
       "The required birth, family, income and identity records are available and consistent",
-      "An authorized Punjab office confirms that enrolment is open and the case fits the current rules",
+      "An authorized Punjab office confirms that enrolment is open and the case fits the current rules"
     ],
-    practicalTips: [
+    "practicalTips": [
       "Ask the office specifically about fresh enrolment, not only whether the scheme name exists.",
       "Request a copy or reference number for the latest notification, form or departmental instruction.",
       "Do not treat the widely repeated ₹61,000 figure as guaranteed until an official confirms the current schedule in writing.",
       "Check that the girl's name, birth date and parents' names match across the birth certificate and family records.",
       "Never share Aadhaar OTPs, bank PINs or original documents with an unverified agent or website.",
-      "If an application is accepted, retain a dated acknowledgement and a copy of every submitted page.",
+      "If an application is accepted, retain a dated acknowledgement and a copy of every submitted page."
     ],
-    faqs: [
-      { question: "Is Bebe Nanki Laadli Beti Kalyan Scheme a genuine Punjab scheme?", answer: "Yes. It appears in the Government of Punjab department's service listing, and a CAG audit records its historical operation as a state-funded scheme." },
-      { question: "Are new applications open in 2026?", answer: "The official sources reviewed do not confirm a current enrolment window. Ask the District Social Security Officer or an authorized Sewa Kendra before relying on an online application claim." },
-      { question: "Does the scheme currently provide ₹61,000?", answer: "That amount is widely repeated online, but we did not find a current official Punjab notification or application form confirming it for new cases. It should not be treated as a guaranteed current benefit." },
-      { question: "Can I apply through a private website?", answer: "Do not submit identity or bank information through a private page. First obtain the authorized route from the Punjab department or Sewa Kendra." },
-      { question: "Which office should a family contact?", answer: "Start with the District Social Security Officer for the family's district or an authorized Punjab Sewa Kendra and ask for the current scheme instructions." },
-      { question: "What should I ask the official?", answer: "Ask whether fresh enrolment is open, who qualifies, what benefit schedule applies, which form is current, where it must be submitted and whether any deadline applies." },
-    ],
+    "faqs": [
+      {
+        "question": "Is Bebe Nanki Laadli Beti Kalyan Scheme a genuine Punjab scheme?",
+        "answer": "Yes. It appears in the Government of Punjab department's service listing, and a CAG audit records its historical operation as a state-funded scheme."
+      },
+      {
+        "question": "Are new applications open in 2026?",
+        "answer": "The official sources reviewed do not confirm a current enrolment window. Ask the District Social Security Officer or an authorized Sewa Kendra before relying on an online application claim."
+      },
+      {
+        "question": "Does the scheme currently provide ₹61,000?",
+        "answer": "UMANG describes a total of ₹61,000 across stages through age 18. It does not establish that a family applying today can join, or that the full amount is payable at birth."
+      },
+      {
+        "question": "Can I apply through a private website?",
+        "answer": "Do not submit identity or bank information through a private page. First obtain the authorized route from the Punjab department or Sewa Kendra."
+      },
+      {
+        "question": "Which office should a family contact?",
+        "answer": "Start with the District Social Security Officer for the family's district or an authorized Punjab Sewa Kendra and ask for the current scheme instructions."
+      },
+      {
+        "question": "What should I ask the official?",
+        "answer": "Ask whether fresh enrolment is open, who qualifies, what benefit schedule applies, which form is current, where it must be submitted and whether any deadline applies."
+      }
+    ]
   },
   "construction-worker-shagun-scheme-punjab": {
     overview: ["The BOCW Shagun Scheme provides marriage assistance to eligible construction-worker families registered with the Punjab Building and Other Construction Workers Welfare Board. It covers the first marriage of up to two daughters; an eligible woman registered as a Board beneficiary may also claim for her own first marriage.", "This is a time-sensitive claim. The Board's Form 35 requires the application within three months after marriage and asks for both civil-registration evidence and supporting photographs. Active Board membership and contribution status should be checked before submission."],

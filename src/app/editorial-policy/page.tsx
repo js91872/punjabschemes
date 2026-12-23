@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = { title: "Editorial Policy and Source Verification", description: "How PunjabSchemes.com researches, verifies, reviews and corrects Punjab government scheme information.", alternates: { canonical: "/editorial-policy" } };
+export const metadata: Metadata = { title: "Editorial Policy and Source Verification", description: "How PunjabSchemes.com researches, verifies, reviews and corrects Punjab government scheme information.", openGraph: { type: "website", title: "Editorial Policy and Source Verification", description: "How PunjabSchemes.com researches, verifies, reviews and corrects Punjab government scheme information.", url: "/editorial-policy" },
+  twitter: { card: "summary", title: "Editorial Policy and Source Verification", description: "How PunjabSchemes.com researches, verifies, reviews and corrects Punjab government scheme information." },
+  alternates: { canonical: "/editorial-policy" } };
 
 export default function EditorialPolicyPage() {
   return <article className="container section narrow info-page">

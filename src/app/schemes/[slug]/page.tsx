@@ -1,3 +1,4 @@
+import { SchemeHelp } from "@/components/scheme-help";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -8,7 +9,6 @@ import { SchemeFormResources } from "@/components/scheme-form-resources";
 import { categoryConfig, categorySlugFor } from "@/lib/categories";
 import { getScheme, schemes } from "@/lib/schemes";
 import { schemeGuides } from "@/lib/scheme-guides";
-import { getApplicationGuide } from "@/lib/application-guide";
 import { schemeDeepDives } from "@/lib/scheme-deep-dives";
 import { siteConfig } from "@/lib/site";
 import { schemeSeo } from "@/lib/scheme-seo";
@@ -32,6 +32,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
           "x-default": `/schemes/${slug}`,
         }
       : undefined,
+  }, twitter: {
+    card: "summary_large_image",
+    title: seo?.title ?? scheme.name,
+    description: seo?.description ?? scheme.summary,
+    images: image ? [siteConfig.url + image.src] : undefined,
   }, openGraph: { type: "article", title: seo?.title ?? scheme.name, description: seo?.description ?? scheme.summary, url: `/schemes/${slug}`, images: image ? [{ url: `${siteConfig.url}${image.src}`, width: 1200, height: 800, alt: image.alt }] : undefined } };
 }
 
@@ -41,7 +46,6 @@ export default async function SchemePage({ params }: { params: Promise<{ slug: s
   const guide = schemeGuides[scheme.slug];
   const seo = schemeSeo[scheme.slug];
   const featuredImage = getSchemeImage(scheme.slug);
-  const applicationGuide = getApplicationGuide(scheme).slice(0, 4);
   const deepDive = schemeDeepDives[scheme.slug];
   const categorySlug = categorySlugFor(scheme.category);
   const category = categoryConfig[categorySlug];
@@ -52,7 +56,7 @@ export default async function SchemePage({ params }: { params: Promise<{ slug: s
     "@graph": [
       {
         "@type": "Article",
-        headline: scheme.name,
+        headline: seo?.h1 ?? scheme.name,
         description: scheme.summary,
         dateModified: scheme.lastReviewed,
         mainEntityOfPage: `${siteConfig.url}/schemes/${scheme.slug}`,
@@ -96,6 +100,7 @@ export default async function SchemePage({ params }: { params: Promise<{ slug: s
       <p className="eyebrow">{scheme.category}</p>
       <h1>{seo?.h1 ?? scheme.name}</h1>
       <p className="lead">{scheme.summary}</p>
+      <SchemeHelp slug={scheme.slug} locale="en" intro />
       {featuredImage && <figure className="scheme-featured-image">
         <Image src={featuredImage.src} alt={featuredImage.alt} width={1200} height={800} priority sizes="(max-width: 812px) calc(100vw - 2rem), 780px" />
         <figcaption>Illustrative image created for PunjabSchemes.com; it is not official government artwork.</figcaption>
@@ -125,10 +130,7 @@ export default async function SchemePage({ params }: { params: Promise<{ slug: s
         <h2>{deepDive.heading}</h2>
         {deepDive.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
       </section>}
-      {applicationGuide.map((section) => <section key={section.heading}>
-        <h2>{section.heading}</h2>
-        {section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
-      </section>)}
+      <SchemeHelp slug={scheme.slug} locale="en" />
       <SchemeFormResources slug={scheme.slug} documents={scheme.documents} />
       <div className="scheme-note"><strong>Before you apply:</strong> {scheme.importantNote}</div>
       <h2>Official source and verification</h2>
@@ -136,7 +138,7 @@ export default async function SchemePage({ params }: { params: Promise<{ slug: s
       <p><a className="button" href={scheme.officialUrl} rel="noopener noreferrer">Visit the official government source</a></p>
       <div className="scheme-alert"><strong>About this guide:</strong> PunjabSchemes.com is an independent information site. The responsible government office confirms the final requirements.</div>
       <div className="review-provenance">
-        <span>Reviewed by <Link href="/editorial-policy">PunjabSchemes Editorial Team</Link></span>
+        <span>Publisher · <Link href="/about#editor">Jaspal Singh</Link> · <Link href="/editorial-policy">Review policy</Link></span>
         <span>Last verified: <time dateTime={scheme.lastReviewed}>{scheme.lastReviewed}</time></span>
       </div>
       {guide && <section className="faq-section">

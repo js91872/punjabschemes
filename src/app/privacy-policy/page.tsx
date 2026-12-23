@@ -3,6 +3,8 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description: "How PunjabSchemes.com handles website visits, emails, technical logs, cookies and third-party services.",
+  openGraph: { type: "website", title: "Privacy Policy", description: "How PunjabSchemes.com handles website visits, emails, technical logs, cookies and third-party services.", url: "/privacy-policy" },
+  twitter: { card: "summary", title: "Privacy Policy", description: "How PunjabSchemes.com handles website visits, emails, technical logs, cookies and third-party services." },
   alternates: { canonical: "/privacy-policy" },
 };
 

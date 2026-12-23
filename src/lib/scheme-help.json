@@ -1,0 +1,926 @@
+{
+  "mukh-mantri-sehat-yojana-punjab": {
+    "related": "disabled-person-pension-punjab",
+    "en": [
+      {
+        "title": "SHA Punjab beneficiary search",
+        "body": [
+          "Start with the family record on the State Health Agency site. If a family member already has a card, use that family’s details before starting another registration. The available search options can include a family ID, health card number, mobile number or Aadhaar. Enter the identifier only on the official service. A search result for the head of the household does not confirm that every relative has been added.",
+          "Select the patient and compare the name, age and photograph with the person who needs care. If a download is available, complete the portal’s authentication on the registered phone and save the PDF privately. Check the name inside the saved file before printing it. A screenshot of the family list may show several members and disclose their details to anyone you send it to."
+        ]
+      },
+      {
+        "title": "The family appears but the card will not download",
+        "body": [
+          "Suppose a father can download his card and his daughter appears in the same list without a download option. Ask the enrolment desk whether her photograph and electronic identity verification are complete. If the whole family is missing, first establish which scheme issued the older card and which phone was used. If the number belongs to a former employer, ask for the official number correction process. Never ask a third party to forward a verification code.",
+          "For a planned operation, ask the hospital’s scheme desk two separate questions. Is this branch currently on the panel, and can it request approval for the specific procedure for this patient? Write down the package name and the reference for any request already made. If the hospital says approval is pending, ask whether the request has actually been submitted or is waiting for a report. Do not delay emergency care while troubleshooting a portal."
+        ]
+      }
+    ],
+    "pa": [
+      {
+        "title": "ਪੰਜਾਬ ਸਿਹਤ ਕਾਰਡ ਦੀ ਸੂਚੀ ਵਿੱਚ ਆਪਣਾ ਨਾਂ ਕਿਵੇਂ ਲੱਭੀਏ",
+        "body": [
+          "ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਰਾਜ ਸਿਹਤ ਏਜੰਸੀ ਦੀ ਵੈੱਬਸਾਈਟ ਉੱਤੇ ਪਰਿਵਾਰ ਦਾ ਰਿਕਾਰਡ ਲੱਭੋ। ਜੇ ਘਰ ਵਿੱਚ ਕਿਸੇ ਦਾ ਕਾਰਡ ਪਹਿਲਾਂ ਹੀ ਬਣਿਆ ਹੋਇਆ ਹੈ ਤਾਂ ਉਸ ਕਾਰਡ ਉੱਤੇ ਪਰਿਵਾਰ ਦਾ ਨੰਬਰ ਵੇਖੋ। ਖੋਜ ਲਈ ਜੋ ਚੋਣਾਂ ਦਿੱਤੀਆਂ ਹੋਣ ਉਨ੍ਹਾਂ ਵਿੱਚੋਂ ਪਰਿਵਾਰ ਦਾ ਨੰਬਰ, ਸਿਹਤ ਕਾਰਡ ਨੰਬਰ, ਮੋਬਾਈਲ ਜਾਂ ਆਧਾਰ ਵਰਤ ਸਕਦੇ ਹੋ। ਇਹ ਵੇਰਵੇ ਸਿਰਫ਼ ਸਰਕਾਰੀ ਸੇਵਾ ਉੱਤੇ ਭਰੋ। ਘਰ ਦੇ ਮੁਖੀ ਦਾ ਨਾਂ ਦਿਸਣ ਮਗਰੋਂ ਉਸ ਜੀਅ ਦਾ ਨਾਂ ਵੱਖਰਾ ਵੇਖੋ ਜਿਸ ਨੇ ਇਲਾਜ ਕਰਵਾਉਣਾ ਹੈ।",
+          "ਮਰੀਜ਼ ਦਾ ਨਾਂ ਚੁਣ ਕੇ ਉਮਰ ਅਤੇ ਫੋਟੋ ਮਿਲਾਓ। ਜੇ ਕਾਰਡ ਲਾਹੁਣ ਦੀ ਚੋਣ ਮਿਲਦੀ ਹੈ ਤਾਂ ਦਰਜ ਮੋਬਾਈਲ ਰਾਹੀਂ ਪੁਸ਼ਟੀ ਪੂਰੀ ਕਰੋ। ਫਾਈਲ ਖੋਲ੍ਹ ਕੇ ਵੇਖੋ ਕਿ ਸਹੀ ਜੀਅ ਦਾ ਕਾਰਡ ਆਇਆ ਹੈ। ਸਾਰੇ ਪਰਿਵਾਰ ਦੀ ਸੂਚੀ ਦੀ ਫੋਟੋ ਕਿਸੇ ਨੂੰ ਭੇਜਣ ਨਾਲ ਬਾਕੀ ਜੀਆਂ ਦੀ ਨਿੱਜੀ ਜਾਣਕਾਰੀ ਵੀ ਚਲੀ ਜਾਂਦੀ ਹੈ। ਦੁਕਾਨ ਤੋਂ ਪ੍ਰਿੰਟ ਲੈਣ ਵੇਲੇ ਸਿਰਫ਼ ਲੋੜੀਂਦੇ ਕਾਰਡ ਦੀ ਕਾਪੀ ਦਿਓ ਤੇ ਕੰਮ ਹੋਣ ਮਗਰੋਂ ਫਾਈਲ ਮਿਟਵਾ ਦਿਓ।"
+        ]
+      },
+      {
+        "title": "ਪਰਿਵਾਰ ਦਿਸਦਾ ਹੈ ਪਰ ਕਾਰਡ ਨਹੀਂ ਮਿਲ ਰਿਹਾ",
+        "body": [
+          "ਮੰਨ ਲਓ ਪਿਤਾ ਦਾ ਕਾਰਡ ਲਹਿ ਗਿਆ ਹੈ ਪਰ ਉਸੇ ਸੂਚੀ ਵਿੱਚ ਧੀ ਦੇ ਨਾਂ ਅੱਗੇ ਇਹ ਚੋਣ ਨਹੀਂ ਆ ਰਹੀ। ਕੇਂਦਰ ਤੋਂ ਪੁੱਛੋ ਕਿ ਧੀ ਦੀ ਫੋਟੋ ਅਤੇ ਇਲੈਕਟ੍ਰਾਨਿਕ ਪਛਾਣ ਦੀ ਤਸਦੀਕ ਪੂਰੀ ਹੋਈ ਹੈ ਜਾਂ ਕੋਈ ਕੰਮ ਬਾਕੀ ਹੈ। ਜੇ ਪੂਰਾ ਪਰਿਵਾਰ ਹੀ ਨਹੀਂ ਲੱਭਦਾ ਤਾਂ ਪੁਰਾਣਾ ਕਾਰਡ ਵੇਖ ਕੇ ਸਕੀਮ ਦਾ ਨਾਂ ਅਤੇ ਉਸ ਸਮੇਂ ਦਿੱਤਾ ਫੋਨ ਨੰਬਰ ਮਿਲਾਓ। ਪੁਰਾਣਾ ਨੰਬਰ ਬੰਦ ਹੋ ਚੁੱਕਾ ਹੈ ਤਾਂ ਨਵਾਂ ਨੰਬਰ ਦਰਜ ਕਰਵਾਉਣ ਦਾ ਤਰੀਕਾ ਪੁੱਛੋ। ਕਿਸੇ ਹੋਰ ਤੋਂ ਗੁਪਤ ਕੋਡ ਨਾ ਮੰਗਵਾਓ।",
+          "ਜੇ ਆਪਰੇਸ਼ਨ ਦੀ ਤਾਰੀਖ਼ ਮਿਲੀ ਹੈ ਤਾਂ ਹਸਪਤਾਲ ਦੇ ਸਹਾਇਤਾ ਕਾਊਂਟਰ ਉੱਤੇ ਉਸੇ ਸ਼ਾਖਾ ਦਾ ਨਾਂ ਦੱਸ ਕੇ ਪੁੱਛੋ ਕਿ ਇਹ ਹਾਲੇ ਸੂਚੀ ਵਿੱਚ ਹੈ ਜਾਂ ਨਹੀਂ। ਫਿਰ ਪੁੱਛੋ ਕਿ ਡਾਕਟਰ ਨੇ ਜਿਹੜਾ ਇਲਾਜ ਲਿਖਿਆ ਹੈ ਉਸ ਦਾ ਪੈਕੇਜ ਇਸੇ ਥਾਂ ਮਿਲਦਾ ਹੈ ਜਾਂ ਨਹੀਂ। ਮਨਜ਼ੂਰੀ ਦੀ ਬੇਨਤੀ ਭੇਜੀ ਜਾ ਚੁੱਕੀ ਹੈ ਤਾਂ ਉਸ ਦਾ ਨੰਬਰ ਲਵੋ। ਜੇ ਜਵਾਬ ਆਵੇ ਕਿ ਕੰਮ ਬਾਕੀ ਹੈ ਤਾਂ ਪੁੱਛੋ ਕਿ ਕਿਹੜੀ ਰਿਪੋਰਟ ਦੇਣੀ ਹੈ ਜਾਂ ਵਿਭਾਗ ਦਾ ਜਵਾਬ ਉਡੀਕਿਆ ਜਾ ਰਿਹਾ ਹੈ। ਸੰਕਟ ਵੇਲੇ ਵੈੱਬਸਾਈਟ ਦੀ ਉਡੀਕ ਵਿੱਚ ਇਲਾਜ ਨਾ ਟਾਲੋ।"
+        ]
+      },
+      {
+        "title": "ਜਦੋਂ ਹਸਪਤਾਲ ਵੱਲੋਂ ਪੈਸੇ ਮੰਗੇ ਜਾਣ",
+        "body": [
+          "ਮੰਨ ਲਓ ਹਸਪਤਾਲ ਦੀ ਸੂਚੀ ਵਿੱਚ ਨਾਂ ਹੈ ਤੇ ਮਰੀਜ਼ ਦਾ ਕਾਰਡ ਵੀ ਬਣਿਆ ਹੈ ਪਰ ਦਾਖ਼ਲੇ ਤੋਂ ਪਹਿਲਾਂ ਕੁਝ ਰਕਮ ਜਮ੍ਹਾਂ ਕਰਵਾਉਣ ਲਈ ਕਿਹਾ ਗਿਆ ਹੈ। ਪਹਿਲਾਂ ਕਾਊਂਟਰ ਤੋਂ ਲਿਖਤੀ ਵੇਰਵਾ ਮੰਗੋ ਕਿ ਖ਼ਰਚਾ ਕਿਸ ਚੀਜ਼ ਦਾ ਹੈ। ਪੁੱਛੋ ਕਿ ਇਲਾਜ ਦੀ ਮਨਜ਼ੂਰੀ ਲਈ ਬੇਨਤੀ ਭੇਜੀ ਸੀ ਜਾਂ ਨਹੀਂ। ਜੇ ਕਿਸੇ ਜਾਂਚ ਨੂੰ ਪੈਕੇਜ ਤੋਂ ਬਾਹਰ ਦੱਸਿਆ ਹੈ ਤਾਂ ਉਸ ਜਾਂਚ ਦਾ ਨਾਂ ਅਤੇ ਅੰਦਾਜ਼ਨ ਖ਼ਰਚਾ ਲਿਖਵਾਓ। ਭੁਗਤਾਨ ਕੀਤਾ ਹੈ ਤਾਂ ਰਸੀਦ ਸੰਭਾਲੋ। ਰਸੀਦ ਹੋਣ ਨਾਲ ਪੈਸੇ ਵਾਪਸ ਮਿਲਣ ਦੀ ਗਾਰੰਟੀ ਨਹੀਂ ਹੁੰਦੀ ਪਰ ਸ਼ਿਕਾਇਤ ਵੇਲੇ ਪਤਾ ਲੱਗਦਾ ਹੈ ਕਿ ਕਿਹੜੀ ਸੇਵਾ ਲਈ ਕਿੰਨੇ ਪੈਸੇ ਲਏ ਗਏ।",
+          "ਸੇਵਾ ਬਾਰੇ ਪੁੱਛਣ ਵੇਲੇ ਹਸਪਤਾਲ ਦੀ ਸ਼ਾਖਾ, ਦਾਖ਼ਲੇ ਦਾ ਦਿਨ ਤੇ ਪੈਕੇਜ ਦਾ ਨਾਂ ਦੱਸੋ। ਜਨਤਕ ਟਿੱਪਣੀ ਵਿੱਚ ਮਰੀਜ਼ ਦੀ ਰਿਪੋਰਟ ਜਾਂ ਕਾਰਡ ਨੰਬਰ ਨਾ ਲਿਖੋ।"
+        ]
+      }
+    ],
+    "link": {
+      "en": "If you are also seeking recurring income support for a certified disability, check",
+      "pa": "ਜੇ ਦਿਵਿਆਂਗਤਾ ਲਈ ਮਹੀਨਾਵਾਰ ਮਦਦ ਵੀ ਚਾਹੀਦੀ ਹੈ ਤਾਂ ਵੇਖੋ"
+    }
+  },
+  "old-age-pension-punjab": {
+    "related": "widow-destitute-pension-punjab",
+    "en": [
+      {
+        "title": "How to check a pension application",
+        "body": [
+          "Find the slip issued for the old age pension service. Look for the date, centre name and application reference. A booking number for a doorstep visit may identify the appointment only. If an operator collected the papers at home, ask for the reference created when the application was entered. Use the tracking option associated with the receipt or take the slip to the issuing Sewa Kendra.",
+          "Ask which stage the file has reached. If the Patwari’s report is awaited, check the village and ownership entry sent for verification. If the office has returned a document, request the exact objection and the date by which it can be corrected. If the application has been sanctioned, ask for the effective month and beneficiary reference. That reference becomes especially useful when a payment enquiry concerns an older approved case."
+        ]
+      },
+      {
+        "title": "Pension not received after approval",
+        "body": [
+          "Update the passbook or request a statement covering the last successful credit through today. Mark the entry you know was a pension payment. A missing text alert alone is inconclusive. If a family member has several accounts, check privately which one the pension office has on file. A new account opened closer to home may have no connection with the approved pension record.",
+          "For example, if a September credit appears but October is missing, ask the social security office which month the September entry covered. Then ask whether the next transfer was issued, returned by the bank or held for verification. If issued, request the transaction reference and date for the bank to trace. If returned, obtain the reason before changing an account. Ask who must request a fresh transfer after the correction."
+        ]
+      },
+      {
+        "title": "Name mismatch or rejection",
+        "body": [
+          "Compare the name on the returned file with the age document and passbook. If a bank entry omits Kaur but the pension application matches the identity record, first ask which record failed verification. Request a correction through the office that issued that record. Keep the acknowledgement of the change. For a rejected case, ask for the written decision and any review route or time limit before starting a second application."
+        ]
+      }
+    ],
+    "pa": [
+      {
+        "title": "ਬੁਢਾਪਾ ਪੈਨਸ਼ਨ ਦੀ ਅਰਜ਼ੀ ਕਿੱਥੇ ਪਹੁੰਚੀ ਹੈ",
+        "body": [
+          "ਬੁਢਾਪਾ ਪੈਨਸ਼ਨ ਦੀ ਰਸੀਦ ਉੱਤੇ ਸੇਵਾ ਦਾ ਨਾਂ, ਤਾਰੀਖ਼, ਕੇਂਦਰ ਤੇ ਅਰਜ਼ੀ ਨੰਬਰ ਵੇਖੋ। ਘਰ ਆ ਕੇ ਕਾਗਜ਼ ਲੈਣ ਲਈ ਮਿਲਿਆ ਬੁਕਿੰਗ ਨੰਬਰ ਸਿਰਫ਼ ਮੁਲਾਕਾਤ ਦਾ ਹੋ ਸਕਦਾ ਹੈ। ਜੇ ਮੁਲਾਜ਼ਮ ਘਰੋਂ ਕਾਗਜ਼ ਲੈ ਕੇ ਗਿਆ ਸੀ ਤਾਂ ਪਤਾ ਕਰੋ ਕਿ ਅਰਜ਼ੀ ਦਰਜ ਹੋਣ ਵੇਲੇ ਕਿਹੜਾ ਨੰਬਰ ਮਿਲਿਆ ਸੀ। ਰਸੀਦ ਉੱਤੇ ਲਿਖੇ ਤਰੀਕੇ ਨਾਲ ਸਥਿਤੀ ਵੇਖੋ ਜਾਂ ਰਸੀਦ ਉਸੇ ਸੇਵਾ ਕੇਂਦਰ ਵਿੱਚ ਲੈ ਜਾਓ।",
+          "ਕੇਂਦਰ ਵਿੱਚ ਪੁੱਛੋ ਕਿ ਫਾਈਲ ਕਿਸ ਦਫ਼ਤਰ ਕੋਲ ਹੈ। ਜੇ ਪਟਵਾਰੀ ਦੀ ਰਿਪੋਰਟ ਬਾਕੀ ਹੈ ਤਾਂ ਵੇਖੋ ਕਿ ਪਿੰਡ ਦਾ ਨਾਂ ਅਤੇ ਮਾਲਕੀ ਦਾ ਵੇਰਵਾ ਠੀਕ ਭੇਜਿਆ ਗਿਆ ਹੈ। ਜੇ ਕਾਗਜ਼ ਵਾਪਸ ਆਇਆ ਹੈ ਤਾਂ ਇਤਰਾਜ਼ ਪੜ੍ਹ ਕੇ ਸੁਣਾਉਣ ਲਈ ਕਹੋ। ਸੁਧਾਰ ਕਰਨ ਦੀ ਆਖਰੀ ਤਾਰੀਖ਼ ਵੀ ਲਿਖ ਲਵੋ। ਜੇ ਪੈਨਸ਼ਨ ਮਨਜ਼ੂਰ ਹੋ ਗਈ ਹੈ ਤਾਂ ਕਿਹੜੇ ਮਹੀਨੇ ਤੋਂ ਲੱਗੀ ਹੈ ਅਤੇ ਲਾਭਪਾਤਰੀ ਨੰਬਰ ਕੀ ਹੈ, ਇਹ ਦੋਵੇਂ ਗੱਲਾਂ ਪੁੱਛੋ।"
+        ]
+      },
+      {
+        "title": "ਮਨਜ਼ੂਰੀ ਮਗਰੋਂ ਕਿਸ਼ਤ ਨਹੀਂ ਆਈ",
+        "body": [
+          "ਪਾਸਬੁੱਕ ਵਿੱਚ ਪਿਛਲੀ ਕਿਸ਼ਤ ਤੋਂ ਅੱਜ ਤੱਕ ਦੀਆਂ ਐਂਟਰੀਆਂ ਕਰਵਾਓ। ਪੈਨਸ਼ਨ ਵਾਲੀ ਆਖਰੀ ਐਂਟਰੀ ਦੀ ਤਾਰੀਖ਼ ਲਿਖੋ। ਕਈ ਵਾਰ ਸੁਨੇਹਾ ਨਹੀਂ ਆਉਂਦਾ ਪਰ ਖਾਤੇ ਵਿੱਚ ਰਕਮ ਪਹੁੰਚ ਜਾਂਦੀ ਹੈ। ਜੇ ਬਜ਼ੁਰਗ ਦੇ ਦੋ ਖਾਤੇ ਹਨ ਤਾਂ ਦਫ਼ਤਰ ਵਿੱਚ ਦਰਜ ਖਾਤੇ ਦੇ ਆਖਰੀ ਅੰਕ ਮਿਲਾਓ। ਘਰ ਦੇ ਨੇੜੇ ਕਿਸੇ ਹੋਰ ਬੈਂਕ ਵਿੱਚ ਖਾਤਾ ਖੁੱਲ੍ਹਣ ਨਾਲ ਪੁਰਾਣੀ ਪੈਨਸ਼ਨ ਦਾ ਰਿਕਾਰਡ ਆਪਣੇ ਆਪ ਬਦਲ ਗਿਆ ਮੰਨ ਕੇ ਨਾ ਚੱਲੋ।",
+          "ਮਿਸਾਲ ਵਜੋਂ ਸਤੰਬਰ ਵਿੱਚ ਪੈਸੇ ਆਏ ਸਨ ਪਰ ਅਕਤੂਬਰ ਵਿੱਚ ਨਹੀਂ ਆਏ। ਪਹਿਲਾਂ ਜ਼ਿਲ੍ਹਾ ਸਮਾਜਿਕ ਸੁਰੱਖਿਆ ਦਫ਼ਤਰ ਤੋਂ ਪਤਾ ਕਰੋ ਕਿ ਸਤੰਬਰ ਵਿੱਚ ਆਈ ਰਕਮ ਕਿਹੜੇ ਮਹੀਨੇ ਦੀ ਸੀ। ਫਿਰ ਅਗਲੀ ਕਿਸ਼ਤ ਬਾਰੇ ਪੁੱਛੋ ਕਿ ਰਕਮ ਭੇਜੀ ਗਈ, ਬੈਂਕ ਨੇ ਵਾਪਸ ਕਰ ਦਿੱਤੀ ਜਾਂ ਕਿਸੇ ਪੜਤਾਲ ਲਈ ਰੁਕੀ ਹੈ। ਰਕਮ ਭੇਜੀ ਗਈ ਸੀ ਤਾਂ ਲੈਣ-ਦੇਣ ਦਾ ਨੰਬਰ ਅਤੇ ਤਾਰੀਖ਼ ਲੈ ਕੇ ਬੈਂਕ ਵਿੱਚ ਜਾਂਚ ਕਰਵਾਓ। ਵਾਪਸ ਆਈ ਸੀ ਤਾਂ ਕਾਰਨ ਪਤਾ ਕਰਕੇ ਉਹੀ ਗ਼ਲਤੀ ਠੀਕ ਕਰਵਾਓ। ਦੁਬਾਰਾ ਭੁਗਤਾਨ ਲਈ ਕਿਸ ਨੂੰ ਬੇਨਤੀ ਦੇਣੀ ਹੈ, ਇਹ ਵੀ ਪੁੱਛ ਲਵੋ।"
+        ]
+      },
+      {
+        "title": "ਨਾਂ ਵਿੱਚ ਫ਼ਰਕ ਜਾਂ ਅਰਜ਼ੀ ਰੱਦ ਹੋਣ ਉੱਤੇ",
+        "body": [
+          "ਜੇ ਪਾਸਬੁੱਕ ਵਿੱਚ ਕੌਰ ਨਹੀਂ ਲਿਖਿਆ ਪਰ ਅਰਜ਼ੀ ਅਤੇ ਪਛਾਣ ਪੱਤਰ ਉੱਤੇ ਪੂਰਾ ਨਾਂ ਹੈ ਤਾਂ ਪਹਿਲਾਂ ਪੁੱਛੋ ਕਿ ਕਿਹੜਾ ਰਿਕਾਰਡ ਨਹੀਂ ਮਿਲਿਆ। ਜਿਸ ਦਫ਼ਤਰ ਦੇ ਕਾਗਜ਼ ਵਿੱਚ ਗ਼ਲਤੀ ਹੈ ਉੱਥੇ ਸੁਧਾਰ ਕਰਵਾਓ। ਸੁਧਾਰ ਦੀ ਰਸੀਦ ਪੁਰਾਣੀ ਅਰਜ਼ੀ ਨਾਲ ਰੱਖੋ। ਜੇ ਅਰਜ਼ੀ ਰੱਦ ਹੋ ਗਈ ਹੈ ਤਾਂ ਲਿਖਤੀ ਕਾਰਨ, ਮੁੜ ਵਿਚਾਰ ਲਈ ਦਿੱਤਾ ਸਮਾਂ ਅਤੇ ਅਗਲਾ ਦਫ਼ਤਰ ਪੁੱਛੋ। ਪੁਰਾਣੀ ਫਾਈਲ ਦੀ ਸਥਿਤੀ ਸਮਝੇ ਬਿਨਾਂ ਦੂਜੀ ਅਰਜ਼ੀ ਪਾਉਣ ਨਾਲ ਦੋ ਨੰਬਰ ਬਣ ਸਕਦੇ ਹਨ।"
+        ]
+      },
+      {
+        "title": "ਪਿੰਡ ਤੋਂ ਸੇਵਾ ਕੇਂਦਰ ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ",
+        "body": [
+          "ਬਜ਼ੁਰਗ ਨੂੰ ਨਾਲ ਲੈ ਕੇ ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਕੇਂਦਰ ਨੂੰ ਆਪਣਾ ਕੰਮ ਸਾਫ਼ ਦੱਸੋ। ਮਿਸਾਲ ਵਜੋਂ ਕਹੋ ਕਿ ਮੇਰੇ ਪਿਤਾ ਦੀ ਪੈਨਸ਼ਨ ਪਹਿਲਾਂ ਲੱਗੀ ਹੋਈ ਸੀ, ਬੈਂਕ ਦੀ ਸ਼ਾਖਾ ਬਦਲੀ ਹੈ ਤੇ ਦੋ ਮਹੀਨਿਆਂ ਤੋਂ ਰਕਮ ਨਹੀਂ ਆਈ। ਪੁੱਛੋ ਕਿ ਪਿਤਾ ਜੀ ਦੀ ਹਾਜ਼ਰੀ ਕਿਹੜੇ ਪੜਾਅ ਉੱਤੇ ਲੋੜੀਂਦੀ ਹੈ ਤੇ ਕੀ ਪਹਿਲਾਂ ਮੈਂ ਰਸੀਦ ਨਾਲ ਫਾਈਲ ਦੀ ਸਥਿਤੀ ਪੁੱਛ ਸਕਦਾ ਹਾਂ। ਇਸ ਨਾਲ ਬਜ਼ੁਰਗ ਨੂੰ ਵਾਰ ਵਾਰ ਸਫ਼ਰ ਕਰਨ ਤੋਂ ਬਚਾਉਣ ਵਿੱਚ ਮਦਦ ਮਿਲ ਸਕਦੀ ਹੈ।",
+          "ਜੇ ਪੁਰਾਣੀ ਪਾਸਬੁੱਕ ਭਰ ਗਈ ਹੈ ਤਾਂ ਆਖਰੀ ਪੈਨਸ਼ਨ ਵਾਲਾ ਸਫ਼ਾ ਅਤੇ ਨਵੀਂ ਪਾਸਬੁੱਕ ਦਾ ਪਹਿਲਾ ਸਫ਼ਾ ਨਾਲ ਰੱਖੋ। ਬੈਂਕ ਦੀਆਂ ਦੋ ਸ਼ਾਖਾਵਾਂ ਰਲ ਗਈਆਂ ਹੋਣ ਤਾਂ ਪੁਰਾਣਾ ਅਤੇ ਨਵਾਂ ਸ਼ਾਖਾ ਕੋਡ ਮਿਲਾਉਣ ਲਈ ਕਹੋ। ਖਾਤਾ ਚੱਲ ਰਿਹਾ ਹੈ ਜਾਂ ਬੰਦ ਹੈ, ਇਸ ਦੀ ਪੁਸ਼ਟੀ ਬੈਂਕ ਤੋਂ ਹੀ ਕਰਵਾਓ। ਜੇ ਖਾਤਾ ਠੀਕ ਹੈ ਤਾਂ ਬੈਂਕ ਦੀ ਗੱਲ ਲਿਖ ਕੇ ਪੈਨਸ਼ਨ ਦਫ਼ਤਰ ਤੋਂ ਪਤਾ ਕਰੋ ਕਿ ਨਵੇਂ ਕੋਡ ਨਾਲ ਰਕਮ ਭੇਜਣ ਦੀ ਕੋਸ਼ਿਸ਼ ਹੋਈ ਸੀ ਜਾਂ ਨਹੀਂ।"
+        ]
+      }
+    ],
+    "link": {
+      "en": "If the enquiry is about assistance after a spouse’s death, compare the evidence needed for",
+      "pa": "ਜੇ ਜੀਵਨ ਸਾਥੀ ਦੀ ਮੌਤ ਮਗਰੋਂ ਮਦਦ ਲੈਣੀ ਹੈ ਤਾਂ ਇਹ ਸਬੂਤ ਵੀ ਵੇਖੋ"
+    }
+  },
+  "aashirwad-scheme-punjab": {
+    "related": "construction-worker-shagun-scheme-punjab",
+    "en": [
+      {
+        "title": "Ashirwad login or a new application?",
+        "body": [
+          "Check whether someone has already submitted a claim for this marriage. Families sometimes have a portal registration message, a printed preparation sheet and an application receipt in the same envelope. Only the last one identifies a submitted request. If a centre helped, ask the operator to distinguish an unfinished draft from a submitted application before registering again.",
+          "Open the Punjab Ashirwad portal linked here. For a first claim, follow the public applicant registration or application route currently offered. For a saved case, use the access method associated with the original phone and receipt. If the only visible login requests departmental credentials, stop there and ask the district welfare office for the applicant route. A staff login is not a registration requirement for a bride."
+        ]
+      },
+      {
+        "title": "Which date and surname should the family use?",
+        "body": [
+          "Write down the ceremony date, the date the marriage was registered and the date the certificate was issued. These can be different. Ask which event the current filing window runs from. For example, a ceremony in March and a certificate issued in April do not by themselves establish that the family can count from April. If a deadline is approaching, ask the district office immediately what evidence it can accept while a certificate is pending.",
+          "Suppose school records use the bride’s earlier surname and the bank now uses her married name. Identify which name appears on the identity record used by the portal. Ask whether the marriage document adequately connects both names or a correction is required. If a payment is held, ask for the specific bank response. A spelling issue and a payment awaiting sanction require different action."
+        ]
+      },
+      {
+        "title": "After submission",
+        "body": [
+          "A saved form can still be missing the final acknowledgement. Open the application history with the original login and note the reference, submitted date and district together. If the marriage took place outside the home district, ask which office has received the file before travelling."
+        ]
+      }
+    ],
+    "pa": [
+      {
+        "title": "ਆਸ਼ੀਰਵਾਦ ਪੋਰਟਲ ਉੱਤੇ ਪਹਿਲੀ ਅਰਜ਼ੀ ਜਾਂ ਪੁਰਾਣੀ ਫਾਈਲ",
+        "body": [
+          "ਪਹਿਲਾਂ ਪਤਾ ਕਰੋ ਕਿ ਇਸ ਵਿਆਹ ਲਈ ਘਰ ਵਿੱਚੋਂ ਕਿਸੇ ਨੇ ਅਰਜ਼ੀ ਪਹਿਲਾਂ ਤਾਂ ਨਹੀਂ ਦਿੱਤੀ। ਇੱਕੋ ਲਿਫ਼ਾਫ਼ੇ ਵਿੱਚ ਪੋਰਟਲ ਉੱਤੇ ਖਾਤਾ ਬਣਨ ਦਾ ਸੁਨੇਹਾ, ਜਾਣਕਾਰੀ ਭਰਨ ਲਈ ਕੱਚਾ ਫਾਰਮ ਅਤੇ ਅਰਜ਼ੀ ਜਮ੍ਹਾਂ ਹੋਣ ਦੀ ਰਸੀਦ ਹੋ ਸਕਦੇ ਹਨ। ਰਸੀਦ ਉੱਤੇ ਅਰਜ਼ੀ ਨੰਬਰ ਲੱਭੋ। ਜੇ ਕੇਂਦਰ ਵਾਲੇ ਨੇ ਕੰਮ ਕੀਤਾ ਸੀ ਤਾਂ ਪੁੱਛੋ ਕਿ ਫਾਰਮ ਸਿਰਫ਼ ਸੰਭਾਲਿਆ ਹੈ ਜਾਂ ਵਿਭਾਗ ਨੂੰ ਭੇਜ ਵੀ ਦਿੱਤਾ ਹੈ।",
+          "ਇੱਥੇ ਦਿੱਤਾ ਪੰਜਾਬ ਸਰਕਾਰ ਦਾ ਆਸ਼ੀਰਵਾਦ ਪੋਰਟਲ ਖੋਲ੍ਹੋ। ਪਹਿਲੀ ਵਾਰ ਅਰਜ਼ੀ ਦੇਣ ਲਈ ਬਿਨੈਕਾਰਾਂ ਵਾਲੀ ਚੋਣ ਵੇਖੋ। ਪਹਿਲਾਂ ਭਰੇ ਫਾਰਮ ਲਈ ਉਹੀ ਨੰਬਰ ਅਤੇ ਰਸੀਦ ਵਰਤੋ ਜੋ ਦਰਜ ਕਰਨ ਵੇਲੇ ਮਿਲੇ ਸਨ। ਜੇ ਸਕਰੀਨ ਉੱਤੇ ਸਿਰਫ਼ ਮਹਿਕਮੇ ਦੇ ਮੁਲਾਜ਼ਮਾਂ ਲਈ ਲਾਗਇਨ ਦਿਸਦਾ ਹੈ ਤਾਂ ਜ਼ਿਲ੍ਹਾ ਭਲਾਈ ਦਫ਼ਤਰ ਤੋਂ ਬਿਨੈਕਾਰਾਂ ਦਾ ਰਸਤਾ ਪੁੱਛੋ। ਲਾੜੀ ਨੂੰ ਕਿਸੇ ਕਰਮਚਾਰੀ ਦਾ ਪਾਸਵਰਡ ਲੈਣ ਦੀ ਲੋੜ ਨਹੀਂ।"
+        ]
+      },
+      {
+        "title": "ਤਾਰੀਖ਼ ਅਤੇ ਵਿਆਹ ਮਗਰੋਂ ਬਦਲਿਆ ਨਾਂ",
+        "body": [
+          "ਵਿਆਹ ਦਾ ਦਿਨ, ਵਿਆਹ ਦਰਜ ਹੋਣ ਦਾ ਦਿਨ ਅਤੇ ਸਰਟੀਫਿਕੇਟ ਜਾਰੀ ਹੋਣ ਦਾ ਦਿਨ ਵੱਖਰੇ ਲਿਖ ਲਵੋ। ਮਾਰਚ ਵਿੱਚ ਵਿਆਹ ਹੋਇਆ ਹੋਵੇ ਤੇ ਅਪ੍ਰੈਲ ਵਿੱਚ ਸਰਟੀਫਿਕੇਟ ਮਿਲਿਆ ਹੋਵੇ ਤਾਂ ਇਹ ਨਾ ਮੰਨੋ ਕਿ ਅਰਜ਼ੀ ਲਈ ਸਮਾਂ ਅਪ੍ਰੈਲ ਤੋਂ ਹੀ ਗਿਣਿਆ ਜਾਵੇਗਾ। ਭਲਾਈ ਦਫ਼ਤਰ ਤੋਂ ਪੁੱਛੋ ਕਿ ਮੌਜੂਦਾ ਹੁਕਮ ਅਨੁਸਾਰ ਗਿਣਤੀ ਕਿਹੜੇ ਦਿਨ ਤੋਂ ਹੁੰਦੀ ਹੈ। ਜੇ ਸਰਟੀਫਿਕੇਟ ਹਾਲੇ ਬਣ ਰਿਹਾ ਹੈ ਤਾਂ ਮਿਆਦ ਮੁੱਕਣ ਤੋਂ ਪਹਿਲਾਂ ਪਤਾ ਕਰੋ ਕਿ ਉਸ ਦੀ ਥਾਂ ਫਿਲਹਾਲ ਕਿਹੜਾ ਸਬੂਤ ਚੱਲੇਗਾ।",
+          "ਜੇ ਸਕੂਲ ਦੇ ਕਾਗਜ਼ਾਂ ਉੱਤੇ ਵਿਆਹ ਤੋਂ ਪਹਿਲਾਂ ਵਾਲਾ ਨਾਂ ਹੈ ਤੇ ਬੈਂਕ ਵਿੱਚ ਨਾਂ ਬਦਲ ਗਿਆ ਹੈ ਤਾਂ ਅਰਜ਼ੀ ਦੇ ਪਛਾਣ ਪੱਤਰ ਨਾਲ ਦੋਵੇਂ ਮਿਲਾਓ। ਪੁੱਛੋ ਕਿ ਵਿਆਹ ਦੇ ਸਰਟੀਫਿਕੇਟ ਨਾਲ ਦੋਵੇਂ ਨਾਵਾਂ ਦਾ ਸਬੰਧ ਸਾਬਤ ਹੋ ਜਾਂਦਾ ਹੈ ਜਾਂ ਕਿਸੇ ਕਾਗਜ਼ ਵਿੱਚ ਸੁਧਾਰ ਚਾਹੀਦਾ ਹੈ। ਜੇ ਪੈਸੇ ਰੁਕੇ ਹਨ ਤਾਂ ਪੁੱਛੋ ਕਿ ਮਨਜ਼ੂਰੀ ਬਾਕੀ ਹੈ ਜਾਂ ਬੈਂਕ ਨੇ ਭੁਗਤਾਨ ਮੋੜਿਆ ਹੈ। ਬੈਂਕ ਤੋਂ ਇਤਰਾਜ਼ ਆਇਆ ਹੈ ਤਾਂ ਉਸ ਦੇ ਅਸਲ ਸ਼ਬਦ ਲਿਖੋ।"
+        ]
+      },
+      {
+        "title": "ਵਿਆਹ ਦੀ ਤਾਰੀਖ਼ ਬਦਲ ਗਈ ਤਾਂ ਕੀ ਕਰੀਏ",
+        "body": [
+          "ਮੰਨ ਲਓ ਪਹਿਲਾਂ ਵਿਆਹ ਨਵੰਬਰ ਵਿੱਚ ਰੱਖਿਆ ਸੀ ਤੇ ਸੱਦਾ ਪੱਤਰ ਵੀ ਛਪ ਗਿਆ ਸੀ। ਕਿਸੇ ਕਾਰਨ ਵਿਆਹ ਦਸੰਬਰ ਵਿੱਚ ਹੋਇਆ। ਜੇ ਪੁਰਾਣੇ ਸੱਦਾ ਪੱਤਰ ਨਾਲ ਅਰਜ਼ੀ ਪਹਿਲਾਂ ਦੇ ਦਿੱਤੀ ਸੀ ਤਾਂ ਨਵੀਂ ਤਾਰੀਖ਼ ਵਾਲੇ ਸਬੂਤ ਨਾਲ ਉਸੇ ਅਰਜ਼ੀ ਬਾਰੇ ਦਫ਼ਤਰ ਵਿੱਚ ਪੁੱਛੋ। ਪਤਾ ਕਰੋ ਕਿ ਪੁਰਾਣੇ ਫਾਰਮ ਵਿੱਚ ਤਾਰੀਖ਼ ਬਦਲਣੀ ਹੈ ਜਾਂ ਵੱਖਰਾ ਬਿਆਨ ਦੇਣਾ ਹੈ। ਜੇ ਵਿਆਹ ਹਾਲੇ ਹੋਣਾ ਹੈ ਤਾਂ ਅੰਦਾਜ਼ੇ ਵਾਲੀ ਤਾਰੀਖ਼ ਨੂੰ ਵਿਆਹ ਹੋ ਚੁੱਕਣ ਦਾ ਸਬੂਤ ਨਾ ਦੱਸੋ।",
+          "ਕਈ ਵਾਰ ਅਰਜ਼ੀ ਭਰਨ ਵਾਲਾ ਕੇਂਦਰ ਕਿਸੇ ਹੋਰ ਕਸਬੇ ਵਿੱਚ ਹੁੰਦਾ ਹੈ ਤੇ ਪੜਤਾਲ ਧੀ ਦੇ ਪਿੰਡ ਵਿੱਚ ਹੋਣੀ ਹੁੰਦੀ ਹੈ। ਰਸੀਦ ਉੱਤੇ ਜ਼ਿਲ੍ਹਾ ਤੇ ਤਹਿਸੀਲ ਵੇਖੋ। ਜੇ ਲਾੜੀ ਦੇ ਪੇਕੇ ਤੇ ਸਹੁਰੇ ਵੱਖਰੇ ਜ਼ਿਲ੍ਹਿਆਂ ਵਿੱਚ ਹਨ ਤਾਂ ਪੁੱਛੋ ਕਿ ਪੜਤਾਲ ਕਿਸ ਪਤੇ ਉੱਤੇ ਭੇਜੀ ਗਈ ਹੈ। ਜੇ ਕਿਸੇ ਕਰਮਚਾਰੀ ਨੇ ਘਰ ਆ ਕੇ ਪੁੱਛਗਿੱਛ ਕੀਤੀ ਹੈ ਤਾਂ ਦਿਨ ਲਿਖ ਲਵੋ। ਉਸ ਤੋਂ ਬਾਅਦ ਦਫ਼ਤਰ ਨਾਲ ਗੱਲ ਕਰਨ ਵੇਲੇ ਪੁੱਛੋ ਕਿ ਪੜਤਾਲ ਦੀ ਰਿਪੋਰਟ ਫਾਈਲ ਵਿੱਚ ਪਹੁੰਚੀ ਹੈ ਜਾਂ ਨਹੀਂ।"
+        ]
+      },
+      {
+        "title": "ਮਨਜ਼ੂਰੀ ਦਾ ਸੁਨੇਹਾ ਆਇਆ ਪਰ ਰਕਮ ਨਹੀਂ ਆਈ",
+        "body": [
+          "ਸੁਨੇਹੇ ਵਿੱਚ ਲਿਖੇ ਸ਼ਬਦ ਪੜ੍ਹੋ। ਅਰਜ਼ੀ ਮਿਲਣ ਦੀ ਸੂਚਨਾ, ਪੜਤਾਲ ਮੁਕੰਮਲ ਹੋਣ ਦੀ ਸੂਚਨਾ ਅਤੇ ਰਕਮ ਜਾਰੀ ਹੋਣ ਦੀ ਸੂਚਨਾ ਤਿੰਨੇ ਵੱਖਰੀਆਂ ਹੋ ਸਕਦੀਆਂ ਹਨ। ਜੇ ਸੁਨੇਹਾ ਸਿਰਫ਼ ਅਰਜ਼ੀ ਮਿਲਣ ਦਾ ਹੈ ਤਾਂ ਬੈਂਕ ਕੋਲ ਭੁਗਤਾਨ ਲੱਭਣ ਲਈ ਕੋਈ ਨੰਬਰ ਨਹੀਂ ਹੋਵੇਗਾ। ਭਲਾਈ ਦਫ਼ਤਰ ਤੋਂ ਪਹਿਲਾਂ ਮਨਜ਼ੂਰੀ ਅਤੇ ਫਿਰ ਰਕਮ ਭੇਜਣ ਦੀ ਤਾਰੀਖ਼ ਪੁੱਛੋ।",
+          "ਜੇ ਰਕਮ ਜਾਰੀ ਹੋ ਗਈ ਹੈ ਤਾਂ ਖਾਤੇ ਦੇ ਆਖਰੀ ਅੰਕ ਮਿਲਾ ਕੇ ਲੈਣ-ਦੇਣ ਦਾ ਹਵਾਲਾ ਲਵੋ। ਕਈ ਵਾਰ ਧੀ ਨੇ ਵਿਆਹ ਮਗਰੋਂ ਨਵਾਂ ਖਾਤਾ ਖੁੱਲ੍ਹਵਾਇਆ ਹੁੰਦਾ ਹੈ ਪਰ ਫਾਰਮ ਵਿੱਚ ਪੇਕਿਆਂ ਵੇਲੇ ਦਾ ਖਾਤਾ ਲਿਖਿਆ ਹੁੰਦਾ ਹੈ। ਪੁਰਾਣਾ ਖਾਤਾ ਬੰਦ ਹੋ ਚੁੱਕਾ ਹੈ ਤਾਂ ਬੈਂਕ ਤੋਂ ਬੰਦ ਹੋਣ ਦੀ ਤਾਰੀਖ਼ ਲਵੋ ਤੇ ਵਿਭਾਗ ਨੂੰ ਦੱਸੋ। ਖਾਤਾ ਬਦਲਣ ਦਾ ਸਬੂਤ ਜਮ੍ਹਾਂ ਕਰਵਾਉਣ ਮਗਰੋਂ ਪੁੱਛੋ ਕਿ ਪਹਿਲਾਂ ਮੋੜੀ ਗਈ ਰਕਮ ਫਿਰ ਭੇਜਣ ਲਈ ਕੋਈ ਹੋਰ ਬੇਨਤੀ ਦੇਣੀ ਪਵੇਗੀ ਜਾਂ ਨਹੀਂ।",
+          "ਪੁਰਾਣਾ ਛਪਿਆ ਫਾਰਮ ਘਰ ਵਿੱਚ ਵੇਰਵਾ ਇਕੱਠਾ ਕਰਨ ਲਈ ਵਰਤਿਆ ਜਾ ਸਕਦਾ ਹੈ। ਜੇ ਉਸ ਉੱਤੇ ਲਿਖੀਆਂ ਸ਼ਰਤਾਂ ਪੋਰਟਲ ਤੋਂ ਵੱਖਰੀਆਂ ਹਨ ਤਾਂ ਦਫ਼ਤਰ ਕੋਲੋਂ ਲਾਗੂ ਹੁਕਮ ਦਾ ਨੰਬਰ ਪੁੱਛੋ। ਪੁਰਾਣੇ ਫਾਰਮ ਉੱਤੇ ਲਿਖੀ ਰਕਮ ਦੇ ਆਧਾਰ ਉੱਤੇ ਆਪਣੇ ਵਿਆਹ ਦਾ ਖ਼ਰਚਾ ਤੈਅ ਨਾ ਕਰੋ।",
+          "ਮਿਆਦ ਨੇੜੇ ਹੋਵੇ ਤਾਂ ਦਫ਼ਤਰ ਦਾ ਜਵਾਬ ਉਸੇ ਦਿਨ ਲਿਖ ਕੇ ਰੱਖੋ।"
+        ]
+      }
+    ],
+    "link": {
+      "en": "Where a parent holds an active construction worker registration, check the separate rules before considering another marriage claim under",
+      "pa": "ਜੇ ਮਾਪਿਆਂ ਵਿੱਚੋਂ ਕੋਈ ਉਸਾਰੀ ਬੋਰਡ ਦਾ ਮੈਂਬਰ ਹੈ ਤਾਂ ਦੂਜਾ ਦਾਅਵਾ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਇਹ ਨਿਯਮ ਵੀ ਪੜ੍ਹੋ"
+    }
+  },
+  "construction-worker-scholarship-punjab": {
+    "related": "construction-worker-tools-kit-punjab",
+    "en": [
+      {
+        "title": "Which academic year is the scholarship for?",
+        "body": [
+          "Start with the session printed on the Board notice. A student promoted from Class 10 to Class 11 will normally have a Class 10 result and a Class 11 admission record. Those papers serve different purposes. The result shows what the student completed. The admission certificate identifies the class for which support is being sought. Do not ask a school to change both documents to show the same class.",
+          "For a college student, ask the registrar to spell out the programme, year or semester and session. A fee receipt marked only with a department code may leave the Board unable to distinguish a diploma from a degree. If a student transferred, keep the old result and the new admission confirmation together. Check which institution will attest the photograph and confirm present attendance if the Board requests it."
+        ]
+      },
+      {
+        "title": "Hostel charges and the amount claimed",
+        "body": [
+          "A student may live away from home without occupying an institutional hostel. If your daughter rents a room near college, explain that arrangement before choosing a hostel category. A landlord’s rent receipt and a certificate signed by the hostel warden describe different arrangements. Ask which evidence the Board accepts for this session and whether changing accommodation halfway through the year affects the claim.",
+          "To read a rate table, first locate the correct session and level of study. Trace across that row to the applicable student and accommodation category. Note whether the amount is annual. A table listing a maximum for a residential professional course cannot be used to calculate a school day scholar’s entitlement. If the office quotes a different amount, ask which circular replaced the older table and which row was applied to your child."
+        ]
+      },
+      {
+        "title": "The labour card is active but the stipend is pending",
+        "body": [
+          "Ask the Board to look up the education claim using the worker number, student name and academic year. Renewal of the worker’s card can appear in the same account without a scholarship application being filed. With two children, establish which child each reference belongs to. A correction request for one student should identify that student’s school and class so the other file is not changed in error.",
+          "If a result is pending when the filing period is near its end, ask the Board whether provisional evidence can be accepted and how the final result should be added. Ask the institution when it can issue a signed record. Keep the reply with the session notice. Do not reuse the previous year’s dates or assume that an extension issued for a different scholarship applies to construction workers."
+        ]
+      },
+      {
+        "title": "A course changed after admission",
+        "body": [
+          "A student who accepted a general degree seat in July and moved into a professional course in August may have two admission receipts for the same session. Ask the first institution for evidence of withdrawal and the second for the date the new course began. Tell the Board which course is active and whether any stipend was already released for the first seat. Ask how an amended admission will be recorded against the existing reference. This makes it easier to avoid an apparent duplicate claim or an assessment using the wrong course rate."
+        ]
+      }
+    ],
+    "pa": [
+      {
+        "title": "ਵਜ਼ੀਫ਼ੇ ਲਈ ਕਿਹੜੇ ਸਾਲ ਦੇ ਕਾਗਜ਼ ਲੱਗਣਗੇ",
+        "body": [
+          "ਪਹਿਲਾਂ ਬੋਰਡ ਦੇ ਨੋਟਿਸ ਉੱਤੇ ਪੜ੍ਹਾਈ ਦਾ ਸੈਸ਼ਨ ਵੇਖੋ। ਦਸਵੀਂ ਪਾਸ ਕਰਕੇ ਗਿਆਰਵੀਂ ਵਿੱਚ ਗਏ ਬੱਚੇ ਕੋਲ ਦਸਵੀਂ ਦਾ ਨਤੀਜਾ ਤੇ ਗਿਆਰਵੀਂ ਦੇ ਦਾਖ਼ਲੇ ਦਾ ਸਬੂਤ ਹੋਵੇਗਾ। ਦੋਵੇਂ ਕਾਗਜ਼ ਵੱਖਰੇ ਕੰਮ ਆਉਂਦੇ ਹਨ। ਨਤੀਜੇ ਤੋਂ ਪਤਾ ਲੱਗਦਾ ਹੈ ਕਿ ਬੱਚੇ ਨੇ ਕਿਹੜੀ ਜਮਾਤ ਪਾਸ ਕੀਤੀ ਹੈ। ਦਾਖ਼ਲੇ ਦੇ ਸਰਟੀਫਿਕੇਟ ਤੋਂ ਮੌਜੂਦਾ ਜਮਾਤ ਪਤਾ ਲੱਗਦੀ ਹੈ। ਦੋਵਾਂ ਉੱਤੇ ਇੱਕੋ ਜਮਾਤ ਲਿਖਵਾਉਣ ਲਈ ਸਕੂਲ ਦੇ ਗੇੜੇ ਨਾ ਲਾਓ।",
+          "ਕਾਲਜ ਵਿੱਚ ਪੜ੍ਹਦੇ ਬੱਚੇ ਲਈ ਕੋਰਸ ਦਾ ਪੂਰਾ ਨਾਂ, ਸਾਲ ਜਾਂ ਸਮੈਸਟਰ ਅਤੇ ਸੈਸ਼ਨ ਲਿਖਵਾਓ। ਫ਼ੀਸ ਦੀ ਰਸੀਦ ਉੱਤੇ ਸਿਰਫ਼ ਕੋਡ ਹੋਵੇ ਤਾਂ ਡਿਪਲੋਮੇ ਤੇ ਡਿਗਰੀ ਦਾ ਫ਼ਰਕ ਸਮਝਣਾ ਔਖਾ ਹੋ ਸਕਦਾ ਹੈ। ਕਾਲਜ ਬਦਲਿਆ ਹੈ ਤਾਂ ਪਿਛਲੇ ਕਾਲਜ ਦਾ ਨਤੀਜਾ ਅਤੇ ਨਵੇਂ ਕਾਲਜ ਦਾ ਦਾਖ਼ਲਾ ਪੱਤਰ ਇਕੱਠੇ ਰੱਖੋ। ਪੁੱਛੋ ਕਿ ਬੱਚੇ ਦੀ ਫੋਟੋ ਅਤੇ ਮੌਜੂਦਾ ਪੜ੍ਹਾਈ ਦੀ ਤਸਦੀਕ ਕਿਹੜਾ ਕਾਲਜ ਕਰੇਗਾ।"
+        ]
+      },
+      {
+        "title": "ਹੋਸਟਲ ਦੇ ਖ਼ਰਚੇ ਅਤੇ ਵਜ਼ੀਫ਼ੇ ਦੀ ਰਕਮ",
+        "body": [
+          "ਘਰ ਤੋਂ ਬਾਹਰ ਰਹਿਣ ਵਾਲਾ ਹਰ ਵਿਦਿਆਰਥੀ ਹੋਸਟਲ ਵਿੱਚ ਨਹੀਂ ਰਹਿੰਦਾ। ਜੇ ਧੀ ਨੇ ਕਾਲਜ ਕੋਲ ਕਿਰਾਏ ਉੱਤੇ ਕਮਰਾ ਲਿਆ ਹੈ ਤਾਂ ਹੋਸਟਲ ਵਾਲੀ ਚੋਣ ਭਰਨ ਤੋਂ ਪਹਿਲਾਂ ਇਹ ਗੱਲ ਦੱਸੋ। ਮਕਾਨ ਮਾਲਕ ਦੀ ਰਸੀਦ ਅਤੇ ਵਾਰਡਨ ਦੇ ਸਰਟੀਫਿਕੇਟ ਦਾ ਮਤਲਬ ਵੱਖਰਾ ਹੈ। ਜੇ ਸਾਲ ਦੇ ਵਿਚਕਾਰ ਹੋਸਟਲ ਛੱਡਿਆ ਹੈ ਤਾਂ ਤਾਰੀਖ਼ ਦੱਸ ਕੇ ਪੁੱਛੋ ਕਿ ਇਸ ਨਾਲ ਦਾਅਵੇ ਵਿੱਚ ਕੋਈ ਫ਼ਰਕ ਪੈਂਦਾ ਹੈ ਜਾਂ ਨਹੀਂ।",
+          "ਰਕਮ ਦੀ ਸਾਰਣੀ ਵਿੱਚ ਪਹਿਲਾਂ ਸਹੀ ਸੈਸ਼ਨ ਤੇ ਜਮਾਤ ਲੱਭੋ। ਫਿਰ ਉਸੇ ਕਤਾਰ ਵਿੱਚ ਵਿਦਿਆਰਥੀ ਦੀ ਸ਼੍ਰੇਣੀ ਅਤੇ ਰਿਹਾਇਸ਼ ਨਾਲ ਮਿਲਦਾ ਖਾਨਾ ਵੇਖੋ। ਪਤਾ ਕਰੋ ਕਿ ਰਕਮ ਪੂਰੇ ਸਾਲ ਦੀ ਹੈ ਜਾਂ ਕਿਸੇ ਇੱਕ ਮਿਆਦ ਦੀ। ਹੋਸਟਲ ਵਿੱਚ ਰਹਿ ਕੇ ਪੇਸ਼ੇਵਰ ਕੋਰਸ ਕਰਨ ਵਾਲੇ ਲਈ ਲਿਖੀ ਸਭ ਤੋਂ ਵੱਡੀ ਰਕਮ ਰੋਜ਼ ਘਰੋਂ ਸਕੂਲ ਜਾਂਦੇ ਬੱਚੇ ਉੱਤੇ ਲਾਗੂ ਕਰਨੀ ਠੀਕ ਨਹੀਂ। ਰਕਮ ਵੱਖਰੀ ਦੱਸੀ ਜਾਵੇ ਤਾਂ ਨਵੇਂ ਪੱਤਰ ਦੀ ਤਾਰੀਖ਼ ਤੇ ਲਾਗੂ ਕਤਾਰ ਪੁੱਛੋ।"
+        ]
+      },
+      {
+        "title": "ਲੇਬਰ ਕਾਰਡ ਚਾਲੂ ਹੈ ਪਰ ਵਜ਼ੀਫ਼ਾ ਰੁਕਿਆ ਹੋਇਆ ਹੈ",
+        "body": [
+          "ਬੋਰਡ ਨੂੰ ਮਜ਼ਦੂਰ ਦਾ ਨੰਬਰ, ਬੱਚੇ ਦਾ ਨਾਂ ਅਤੇ ਪੜ੍ਹਾਈ ਦਾ ਸਾਲ ਦੱਸ ਕੇ ਵਜ਼ੀਫ਼ੇ ਵਾਲੀ ਅਰਜ਼ੀ ਲੱਭਣ ਲਈ ਕਹੋ। ਲੇਬਰ ਕਾਰਡ ਨਵਿਆਉਣ ਦੀ ਰਸੀਦ ਤੋਂ ਵਜ਼ੀਫ਼ਾ ਭਰੇ ਜਾਣ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਹੁੰਦੀ। ਦੋ ਬੱਚਿਆਂ ਦੀਆਂ ਅਰਜ਼ੀਆਂ ਹਨ ਤਾਂ ਦੋਵਾਂ ਦੇ ਨੰਬਰ ਵੱਖਰੇ ਲਿਖੋ। ਸੁਧਾਰ ਦੀ ਬੇਨਤੀ ਨਾਲ ਉਸੇ ਬੱਚੇ ਦਾ ਸਕੂਲ ਅਤੇ ਜਮਾਤ ਲਿਖੋ ਜਿਸ ਦੇ ਕਾਗਜ਼ ਵਿੱਚ ਗ਼ਲਤੀ ਹੈ।",
+          "ਜੇ ਅਰਜ਼ੀ ਦੀ ਮਿਆਦ ਨੇੜੇ ਹੈ ਤੇ ਨਤੀਜਾ ਹਾਲੇ ਨਹੀਂ ਆਇਆ ਤਾਂ ਬੋਰਡ ਤੋਂ ਪੁੱਛੋ ਕਿ ਆਰਜ਼ੀ ਸਬੂਤ ਲਿਆ ਜਾ ਸਕਦਾ ਹੈ ਜਾਂ ਨਹੀਂ ਤੇ ਪੱਕਾ ਨਤੀਜਾ ਬਾਅਦ ਵਿੱਚ ਕਿਵੇਂ ਦੇਣਾ ਹੈ। ਸਕੂਲ ਤੋਂ ਵੀ ਪੁੱਛੋ ਕਿ ਦਸਤਖ਼ਤ ਵਾਲੀ ਕਾਪੀ ਕਦੋਂ ਮਿਲੇਗੀ। ਕਿਸੇ ਹੋਰ ਵਜ਼ੀਫ਼ੇ ਦੀ ਵਧੀ ਹੋਈ ਤਾਰੀਖ਼ ਨੂੰ ਇਸ ਸਕੀਮ ਦੀ ਤਾਰੀਖ਼ ਨਾ ਸਮਝੋ।"
+        ]
+      },
+      {
+        "title": "ਸਕੂਲ ਬਦਲਣ ਮਗਰੋਂ ਵਜ਼ੀਫ਼ੇ ਦੀ ਅਰਜ਼ੀ",
+        "body": [
+          "ਮੰਨ ਲਓ ਬੱਚੇ ਨੇ ਪਿੰਡ ਦੇ ਸਕੂਲ ਤੋਂ ਅੱਠਵੀਂ ਪਾਸ ਕੀਤੀ ਤੇ ਹੁਣ ਸ਼ਹਿਰ ਵਿੱਚ ਨੌਵੀਂ ਜਮਾਤ ਵਿੱਚ ਪੜ੍ਹਦਾ ਹੈ। ਪੁਰਾਣੇ ਸਕੂਲ ਦਾ ਨਤੀਜਾ ਅਤੇ ਨਵੇਂ ਸਕੂਲ ਦਾ ਦਾਖ਼ਲਾ ਪੱਤਰ ਵੇਖੋ। ਜੇ ਪਹਿਲੇ ਸਕੂਲ ਨੇ ਪਿਤਾ ਦਾ ਨਾਂ ਛੋਟਾ ਲਿਖਿਆ ਹੈ ਤੇ ਨਵੇਂ ਸਕੂਲ ਵਿੱਚ ਪੂਰਾ ਨਾਂ ਹੈ ਤਾਂ ਦੋਵੇਂ ਕਾਪੀਆਂ ਮਜ਼ਦੂਰ ਦੇ ਕਾਰਡ ਨਾਲ ਮਿਲਾਓ। ਜਿਹੜੀ ਐਂਟਰੀ ਗ਼ਲਤ ਹੈ ਉਸੇ ਸਕੂਲ ਤੋਂ ਠੀਕ ਕਰਵਾਉਣ ਬਾਰੇ ਪੁੱਛੋ। ਜੇ ਦੋਵੇਂ ਠੀਕ ਹਨ ਪਰ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਅੱਖਰਾਂ ਦਾ ਫ਼ਰਕ ਹੈ ਤਾਂ ਬੋਰਡ ਤੋਂ ਪੁੱਛੋ ਕਿ ਸਕੂਲ ਦੀ ਤਸਦੀਕ ਨਾਲ ਗੱਲ ਬਣ ਸਕਦੀ ਹੈ ਜਾਂ ਨਹੀਂ।",
+          "ਜੇ ਬੱਚੇ ਦਾ ਦਾਖ਼ਲਾ ਪਹਿਲਾਂ ਇੱਕ ਕੋਰਸ ਵਿੱਚ ਹੋਇਆ ਤੇ ਬਾਅਦ ਵਿੱਚ ਸੀਟ ਬਦਲ ਗਈ ਤਾਂ ਪਹਿਲੀ ਫ਼ੀਸ ਵਾਪਸ ਆਉਣ ਦੀ ਰਸੀਦ ਅਤੇ ਨਵਾਂ ਦਾਖ਼ਲਾ ਪੱਤਰ ਸੰਭਾਲੋ। ਫਾਰਮ ਪਹਿਲਾਂ ਭਰਿਆ ਜਾ ਚੁੱਕਾ ਹੋਵੇ ਤਾਂ ਪੁਰਾਣਾ ਨੰਬਰ ਦੱਸ ਕੇ ਕੋਰਸ ਬਦਲਵਾਉਣ ਦੀ ਬੇਨਤੀ ਕਰੋ। ਦੋਵਾਂ ਕੋਰਸਾਂ ਦੀਆਂ ਰਸੀਦਾਂ ਉੱਤੇ ਇੱਕੋ ਸੈਸ਼ਨ ਹੋਣ ਕਰਕੇ ਪੜਤਾਲ ਵੇਲੇ ਸਵਾਲ ਆ ਸਕਦਾ ਹੈ। ਇਸ ਲਈ ਪਹਿਲੀ ਸੀਟ ਕਦੋਂ ਛੱਡੀ ਅਤੇ ਦੂਜੀ ਕਦੋਂ ਮਿਲੀ, ਦੋਵੇਂ ਤਾਰੀਖ਼ਾਂ ਲਿਖੋ।"
+        ]
+      },
+      {
+        "title": "ਦੋ ਬੱਚਿਆਂ ਦੀ ਵੱਖਰੀ ਜਮਾਤ ਦਾ ਹਿਸਾਬ",
+        "body": [
+          "ਘਰ ਦੇ ਦੋ ਬੱਚਿਆਂ ਦੀ ਰਕਮ ਵੱਖਰੀ ਆਈ ਹੋਵੇ ਤਾਂ ਸਿਰਫ਼ ਬੈਂਕ ਦੀ ਐਂਟਰੀ ਵੇਖ ਕੇ ਘੱਟ ਰਕਮ ਵਾਲੇ ਬੱਚੇ ਦੀ ਸ਼ਿਕਾਇਤ ਨਾ ਲਿਖੋ। ਦੋਵਾਂ ਦਾ ਕੋਰਸ, ਜਮਾਤ, ਹੋਸਟਲ ਤੇ ਮਨਜ਼ੂਰ ਸੈਸ਼ਨ ਵੇਖੋ। ਜੇ ਇੱਕ ਬੱਚੇ ਲਈ ਪਿਛਲੇ ਸੈਸ਼ਨ ਦੀ ਬਕਾਇਆ ਰਕਮ ਵੀ ਆਈ ਹੈ ਤਾਂ ਇਸ ਸਾਲ ਦੀ ਰਕਮ ਵੱਖਰੀ ਪੁੱਛੋ। ਜੇ ਮਨਜ਼ੂਰੀ ਕਾਗਜ਼ ਉੱਤੇ ਸਹੀ ਹੈ ਪਰ ਬੈਂਕ ਵਿੱਚ ਘੱਟ ਪੈਸੇ ਆਏ ਹਨ ਤਾਂ ਉਸੇ ਬੱਚੇ ਦੀ ਮਨਜ਼ੂਰੀ ਦੇ ਨੰਬਰ ਨਾਲ ਬੋਰਡ ਤੋਂ ਭੁਗਤਾਨ ਦਾ ਵੇਰਵਾ ਮੰਗੋ।",
+          "ਬੋਰਡ ਦੇ ਪੱਤਰ ਵਿੱਚ ਇਤਰਾਜ਼ ਦੂਰ ਕਰਨ ਦੀ ਤਾਰੀਖ਼ ਹੋਵੇ ਤਾਂ ਸਕੂਲ ਦੀਆਂ ਛੁੱਟੀਆਂ ਵੀ ਧਿਆਨ ਵਿੱਚ ਰੱਖੋ। ਜੇ ਮੁੱਖ ਅਧਿਆਪਕ ਮੌਜੂਦ ਨਹੀਂ ਹਨ ਤਾਂ ਦਫ਼ਤਰ ਤੋਂ ਪੁੱਛੋ ਕਿ ਉਨ੍ਹਾਂ ਦੀ ਥਾਂ ਕਿਹੜਾ ਅਧਿਕਾਰੀ ਕਾਗਜ਼ ਦੀ ਤਸਦੀਕ ਕਰ ਸਕਦਾ ਹੈ।",
+          "ਜੇ ਨਤੀਜਾ ਹਾਲੇ ਸਕੂਲ ਨੂੰ ਨਹੀਂ ਮਿਲਿਆ ਤਾਂ ਬੋਰਡ ਤੋਂ ਅੰਤਰਿਮ ਰਿਪੋਰਟ ਦੀ ਮਨਜ਼ੂਰੀ ਬਾਰੇ ਲਿਖਤੀ ਜਵਾਬ ਲਵੋ।"
+        ]
+      }
+    ],
+    "link": {
+      "en": "For the worker’s own occupational training and equipment, the relevant benefit is",
+      "pa": "ਕਾਮੇ ਦੀ ਆਪਣੀ ਸਿਖਲਾਈ ਅਤੇ ਔਜ਼ਾਰਾਂ ਲਈ ਪੜ੍ਹੋ"
+    }
+  },
+  "bebe-nanki-laadli-beti-kalyan-scheme": {
+    "related": "construction-worker-scholarship-punjab",
+    "en": [
+      {
+        "title": "Was your daughter already enrolled?",
+        "body": [
+          "Look for an acceptance letter, enrolment number or earlier payment record carrying the scheme name. A school admission record proves that a child studies there. It cannot establish entry into Bebe Nanki. If an older relative submitted the papers, ask which office accepted them, the name used for the guardian and the village where the child lived at that time.",
+          "For an older case, ask the district office to identify the applicable enrolment year and the milestone next to be verified. A family moving districts may need help locating an old register. Give the original locality and approximate application month. If a guardian has changed, ask how payment authority can be updated before supplying a replacement account."
+        ]
+      },
+      {
+        "title": "Reading the published income condition",
+        "body": [
+          "UMANG uses an income below ₹30,000. An income of exactly ₹30,000 is outside that wording. Ask for the order applicable to the child’s enrolment year before relying on this distinction. A birth in the stated period and a low income still leave the question of whether applications are open."
+        ]
+      }
+    ],
+    "pa": [
+      {
+        "title": "ਕੀ ਧੀ ਦਾ ਨਾਂ ਪਹਿਲਾਂ ਹੀ ਦਰਜ ਹੋਇਆ ਸੀ",
+        "body": [
+          "ਪਹਿਲਾਂ ਮਨਜ਼ੂਰੀ ਦਾ ਪੱਤਰ, ਦਰਜ ਨੰਬਰ ਜਾਂ ਪੁਰਾਣੀ ਕਿਸ਼ਤ ਦਾ ਅਜਿਹਾ ਵੇਰਵਾ ਲੱਭੋ ਜਿਸ ਉੱਤੇ ਸਕੀਮ ਦਾ ਨਾਂ ਲਿਖਿਆ ਹੋਵੇ। ਸਕੂਲ ਵਿੱਚ ਦਾਖ਼ਲੇ ਦਾ ਕਾਗਜ਼ ਸਿਰਫ਼ ਪੜ੍ਹਾਈ ਦਾ ਸਬੂਤ ਹੈ। ਜੇ ਦਾਦੀ ਜਾਂ ਨਾਨੀ ਨੇ ਕਾਗਜ਼ ਦਿੱਤੇ ਸਨ ਤਾਂ ਉਨ੍ਹਾਂ ਤੋਂ ਪੁੱਛੋ ਕਿ ਕਿਹੜੇ ਦਫ਼ਤਰ ਨੇ ਲਏ ਸਨ, ਸਰਪ੍ਰਸਤ ਦਾ ਕਿਹੜਾ ਨਾਂ ਲਿਖਿਆ ਸੀ ਤੇ ਉਸ ਵੇਲੇ ਬੱਚੀ ਕਿਸ ਪਿੰਡ ਵਿੱਚ ਰਹਿੰਦੀ ਸੀ।",
+          "ਪੁਰਾਣੇ ਕੇਸ ਵਿੱਚ ਜ਼ਿਲ੍ਹਾ ਦਫ਼ਤਰ ਤੋਂ ਦਰਜ ਹੋਣ ਦਾ ਸਾਲ ਤੇ ਅਗਲੀ ਕਿਸ਼ਤ ਲਈ ਲੋੜੀਂਦੀ ਸ਼ਰਤ ਪੁੱਛੋ। ਜ਼ਿਲ੍ਹਾ ਬਦਲ ਗਿਆ ਹੈ ਤਾਂ ਪੁਰਾਣਾ ਪਿੰਡ ਅਤੇ ਅਰਜ਼ੀ ਦਾ ਅੰਦਾਜ਼ਨ ਮਹੀਨਾ ਦੱਸੋ ਤਾਂ ਜੋ ਪੁਰਾਣਾ ਰਜਿਸਟਰ ਲੱਭ ਸਕਣ। ਜੇ ਸਰਪ੍ਰਸਤ ਬਦਲ ਗਿਆ ਹੈ ਤਾਂ ਨਵਾਂ ਖਾਤਾ ਦੇਣ ਤੋਂ ਪਹਿਲਾਂ ਪਤਾ ਕਰੋ ਕਿ ਰਕਮ ਲੈਣ ਵਾਲੇ ਦਾ ਨਾਂ ਕਿਵੇਂ ਬਦਲੇਗਾ।"
+        ]
+      },
+      {
+        "title": "ਆਮਦਨ ਦੀ ਸ਼ਰਤ ਕਿਵੇਂ ਪੜ੍ਹੀਏ",
+        "body": [
+          "ਉਮੰਗ ਦੇ ਵੇਰਵੇ ਵਿੱਚ ਪੰਜਾਬ ਵਿੱਚ ਪਹਿਲੀ ਜਨਵਰੀ 2011 ਜਾਂ ਉਸ ਤੋਂ ਬਾਅਦ ਜੰਮੀਆਂ ਧੀਆਂ ਅਤੇ ਪਰਿਵਾਰ ਦੀ ਸਾਲਾਨਾ ਆਮਦਨ ₹30,000 ਤੋਂ ਘੱਟ ਹੋਣ ਦਾ ਜ਼ਿਕਰ ਹੈ। ਠੀਕ ₹30,000 ਨੂੰ ਇਸ ਤੋਂ ਘੱਟ ਨਹੀਂ ਕਿਹਾ ਜਾ ਸਕਦਾ। ਆਪਣੇ ਦਰਜ ਸਾਲ ਦਾ ਹੁਕਮ ਵੇਖੋ। ਜਨਮ ਅਤੇ ਆਮਦਨ ਦੀਆਂ ਸ਼ਰਤਾਂ ਮਿਲ ਜਾਣ ਨਾਲ ਨਵੀਆਂ ਅਰਜ਼ੀਆਂ ਖੁੱਲ੍ਹਣ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਹੁੰਦੀ।"
+        ]
+      },
+      {
+        "title": "ਪੁਰਾਣੀ ਪਾਲਿਸੀ ਜਾਂ ਰਸੀਦ ਵਾਲੇ ਪਰਿਵਾਰ ਲਈ ਮਿਸਾਲ",
+        "body": [
+          "ਮੰਨ ਲਓ ਕਿਸੇ ਪਰਿਵਾਰ ਨੇ ਧੀ ਦੇ ਜਨਮ ਤੋਂ ਬਾਅਦ ਆਂਗਣਵਾੜੀ ਵਿੱਚ ਕਾਗਜ਼ ਦਿੱਤੇ ਸਨ। ਹੁਣ ਧੀ ਵੱਡੀ ਜਮਾਤ ਵਿੱਚ ਚਲੀ ਗਈ ਹੈ ਤੇ ਘਰ ਵਿੱਚ ਇੱਕ ਪੁਰਾਣਾ ਲਿਫ਼ਾਫ਼ਾ ਮਿਲਿਆ ਹੈ। ਪਹਿਲਾਂ ਲਿਫ਼ਾਫ਼ੇ ਵਿੱਚੋਂ ਵੇਖੋ ਕਿ ਕਾਗਜ਼ ਉੱਤੇ ਸਕੀਮ ਦਾ ਪੂਰਾ ਨਾਂ ਕੀ ਹੈ। ਕਈ ਸਕੀਮਾਂ ਵਿੱਚ ਧੀ ਦੇ ਜਨਮ ਜਾਂ ਪੜ੍ਹਾਈ ਨਾਲ ਜੁੜੀ ਮਦਦ ਹੁੰਦੀ ਹੈ। ਸਿਰਫ਼ ਧੀ ਦਾ ਨਾਂ ਵੇਖ ਕੇ ਇਹ ਨਾ ਮੰਨੋ ਕਿ ਇਹ ਬੇਬੇ ਨਾਨਕੀ ਵਾਲਾ ਹੀ ਕਾਗਜ਼ ਹੈ।",
+          "ਜੇ ਕਾਗਜ਼ ਉੱਤੇ ਕਿਸੇ ਬੀਮਾ ਸੰਸਥਾ ਦਾ ਨਾਂ ਹੈ ਤਾਂ ਪਾਲਿਸੀ ਨੰਬਰ, ਜਾਰੀ ਹੋਣ ਦਾ ਦਿਨ ਅਤੇ ਲਾਭ ਲੈਣ ਵਾਲੇ ਦਾ ਨਾਂ ਪੜ੍ਹੋ। ਜ਼ਿਲ੍ਹਾ ਸਮਾਜਿਕ ਸੁਰੱਖਿਆ ਦਫ਼ਤਰ ਨੂੰ ਪੁੱਛੋ ਕਿ ਇਹ ਨੰਬਰ ਉਨ੍ਹਾਂ ਦੀ ਦਰਜ ਸੂਚੀ ਵਿੱਚ ਕਿਹੜੇ ਸਾਲ ਨਾਲ ਜੁੜਦਾ ਹੈ। ਜੇ ਸਿਰਫ਼ ਕਾਗਜ਼ ਪ੍ਰਾਪਤ ਹੋਣ ਦੀ ਮੋਹਰ ਹੈ ਤਾਂ ਮਨਜ਼ੂਰੀ ਦਾ ਨੰਬਰ ਵੱਖਰਾ ਪੁੱਛੋ। ਦਫ਼ਤਰ ਵੱਲੋਂ ਅਰਜ਼ੀ ਲੈਣ ਅਤੇ ਅਰਜ਼ੀ ਮਨਜ਼ੂਰ ਕਰਨ ਵਿੱਚ ਸਮਾਂ ਲੱਗ ਸਕਦਾ ਹੈ।"
+        ]
+      },
+      {
+        "title": "ਸਕੂਲ ਦਾ ਸਬੂਤ ਕਿਹੜੇ ਪੜਾਅ ਲਈ ਚਾਹੀਦਾ ਹੈ",
+        "body": [
+          "ਬੱਚੀ ਨੇ ਪਿਛਲੇ ਸਾਲ ਪੰਜਵੀਂ ਪਾਸ ਕੀਤੀ ਤੇ ਇਸ ਸਾਲ ਛੇਵੀਂ ਵਿੱਚ ਦਾਖ਼ਲਾ ਲਿਆ। ਜੇ ਪੁਰਾਣੇ ਪੱਤਰ ਵਿੱਚ ਸਕੂਲ ਦਾ ਸਬੂਤ ਮੰਗਿਆ ਹੈ ਤਾਂ ਪਤਾ ਕਰੋ ਕਿ ਪੰਜਵੀਂ ਪਾਸ ਕਰਨ ਦਾ ਨਤੀਜਾ ਚਾਹੀਦਾ ਹੈ ਜਾਂ ਛੇਵੀਂ ਵਿੱਚ ਦਾਖ਼ਲੇ ਦੀ ਪੁਸ਼ਟੀ। ਇਹ ਇੱਕ ਮਿਸਾਲ ਹੈ। ਤੁਹਾਡੀ ਧੀ ਨੂੰ ਕਿਹੜੀ ਜਮਾਤ ਵਿੱਚ ਕਿੰਨੀ ਰਕਮ ਮਿਲਣੀ ਹੈ, ਇਸ ਲਈ ਉਸ ਦੇ ਦਰਜ ਸਾਲ ਦਾ ਅਸਲ ਹੁਕਮ ਵੇਖਣਾ ਪਵੇਗਾ।",
+          "ਜੇ ਸਕੂਲ ਹੁਣ ਬੰਦ ਹੋ ਚੁੱਕਾ ਹੈ ਤਾਂ ਪਿੰਡ ਦੇ ਸਕੂਲ ਜਾਂ ਸਿੱਖਿਆ ਦਫ਼ਤਰ ਤੋਂ ਪੁੱਛੋ ਕਿ ਪੁਰਾਣਾ ਰਜਿਸਟਰ ਕਿੱਥੇ ਰੱਖਿਆ ਗਿਆ ਹੈ। ਜੇ ਸਕੂਲ ਦਾ ਨਾਂ ਬਦਲਿਆ ਹੈ ਤਾਂ ਪੁਰਾਣੇ ਨਾਂ ਅਤੇ ਨਵੇਂ ਨਾਂ ਦਾ ਸਬੰਧ ਦੱਸਣ ਲਈ ਤਸਦੀਕ ਬਾਰੇ ਪੁੱਛੋ। ਪੁਰਾਣਾ ਰੋਲ ਨੰਬਰ, ਜਮਾਤ ਤੇ ਸਾਲ ਨਾਲ ਹੋਣ ਤਾਂ ਰਿਕਾਰਡ ਲੱਭਣਾ ਸੌਖਾ ਰਹੇਗਾ।"
+        ]
+      },
+      {
+        "title": "ਕੁੱਲ ਲਾਭ ਅਤੇ ਬਕਾਇਆ ਕਿਸ਼ਤ ਦਾ ਫ਼ਰਕ",
+        "body": [
+          "ਉਮੰਗ ਉੱਤੇ ਲਿਖੀ ਕੁੱਲ ਰਕਮ ਵਿੱਚੋਂ ਆਪਣੇ ਖਾਤੇ ਦੀਆਂ ਐਂਟਰੀਆਂ ਘਟਾ ਕੇ ਬਾਕੀ ਰਕਮ ਦਾ ਦਾਅਵਾ ਤਿਆਰ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਹਰ ਪੜਾਅ ਦੀ ਸ਼ਰਤ ਵੇਖੋ। ਕੁਝ ਪੜਾਅ ਹਾਲੇ ਆਏ ਹੀ ਨਹੀਂ ਹੋਣਗੇ। ਕੁਝ ਦਾ ਸਬੂਤ ਬਾਕੀ ਹੋ ਸਕਦਾ ਹੈ। ਕਿਸੇ ਪੁਰਾਣੀ ਕਿਸ਼ਤ ਦੇ ਪੈਸੇ ਉਸ ਵੇਲੇ ਦਰਜ ਸਰਪ੍ਰਸਤ ਦੇ ਖਾਤੇ ਵਿੱਚ ਵੀ ਗਏ ਹੋ ਸਕਦੇ ਹਨ। ਹਰੇਕ ਪੜਾਅ ਅੱਗੇ ਮੰਗਿਆ ਸਬੂਤ, ਦਿੱਤੀ ਤਾਰੀਖ਼, ਮਨਜ਼ੂਰੀ ਅਤੇ ਭੁਗਤਾਨ ਦੀ ਤਾਰੀਖ਼ ਵੱਖਰੀ ਲਿਖੋ।",
+          "ਜੇ ਧੀ ਦੀ ਉਮਰ 18 ਸਾਲ ਹੋਣ ਵਾਲੀ ਹੈ ਤਾਂ ਪੁਰਾਣੇ ਕਾਗਜ਼ ਉੱਤੇ ਆਖਰੀ ਸ਼ਰਤ ਪੜ੍ਹੋ। ਪੁੱਛੋ ਕਿ ਉਸ ਦੀ ਆਪਣੀ ਹਾਜ਼ਰੀ, ਪਛਾਣ ਜਾਂ ਬੈਂਕ ਵੇਰਵਾ ਕਦੋਂ ਚਾਹੀਦਾ ਹੈ। ਜੇ ਜਨਮ ਤਾਰੀਖ਼ ਸਕੂਲ ਦੇ ਰਿਕਾਰਡ ਤੋਂ ਵੱਖਰੀ ਹੈ ਤਾਂ ਇਹ ਗੱਲ ਪਹਿਲਾਂ ਦੱਸੋ ਤਾਂ ਜੋ ਲੋੜੀਂਦਾ ਸੁਧਾਰ ਸਮੇਂ ਸਿਰ ਸ਼ੁਰੂ ਕੀਤਾ ਜਾ ਸਕੇ।"
+        ]
+      },
+      {
+        "title": "ਨਵੀਂ ਅਰਜ਼ੀ ਲੈਣ ਦਾ ਦਾਅਵਾ ਕਰਨ ਵਾਲੇ ਤੋਂ ਕੀ ਪੁੱਛੀਏ",
+        "body": [
+          "ਜੇ ਕੋਈ ਕਹਿੰਦਾ ਹੈ ਕਿ ਇਸ ਹਫ਼ਤੇ ਨਵੇਂ ਫਾਰਮ ਲਏ ਜਾ ਰਹੇ ਹਨ ਤਾਂ ਉਸ ਕੋਲੋਂ ਸਰਕਾਰੀ ਹੁਕਮ ਦੀ ਤਾਰੀਖ਼, ਨੰਬਰ ਅਤੇ ਅਰਜ਼ੀ ਲੈਣ ਵਾਲੇ ਦਫ਼ਤਰ ਦਾ ਨਾਂ ਮੰਗੋ। ਦਫ਼ਤਰ ਦਾ ਸੰਪਰਕ ਸਰਕਾਰੀ ਸੂਚੀ ਵਿੱਚੋਂ ਲੱਭ ਕੇ ਪੁਸ਼ਟੀ ਕਰੋ। ਜੇ ਜਵਾਬ ਮਿਲੇ ਕਿ ਸਿਰਫ਼ ਪੁਰਾਣੀਆਂ ਫਾਈਲਾਂ ਦੀ ਜਾਂਚ ਚੱਲ ਰਹੀ ਹੈ ਤਾਂ ਉਸ ਮੁਹਿੰਮ ਨੂੰ ਨਵਾਂ ਦਾਖ਼ਲਾ ਨਾ ਸਮਝੋ। ਜਨਮ ਸਰਟੀਫਿਕੇਟ ਦੀ ਕਾਪੀ ਜਾਂ ਕਿਸੇ ਖਾਤੇ ਦੀ ਜਾਣਕਾਰੀ ਅਣਜਾਣ ਨੰਬਰ ਉੱਤੇ ਨਾ ਭੇਜੋ।",
+          "ਜੇ ਨੋਟਿਸ ਵਿੱਚ ਸਿਰਫ਼ ਕੁਝ ਪਿੰਡਾਂ ਦਾ ਨਾਂ ਹੈ ਤਾਂ ਆਪਣਾ ਪਿੰਡ ਅਤੇ ਬਲਾਕ ਲੱਭੋ। ਜੇ ਨਾਂ ਨਹੀਂ ਮਿਲਦਾ ਤਾਂ ਅਗਲੇ ਕੈਂਪ ਦਾ ਸਮਾਂ ਸਥਾਨਕ ਦਫ਼ਤਰ ਤੋਂ ਪੁੱਛੋ। ਕਿਸੇ ਹੋਰ ਜ਼ਿਲ੍ਹੇ ਦੀ ਤਾਰੀਖ਼ ਵੇਖ ਕੇ ਆਪਣੇ ਪਿੰਡ ਦੀ ਮਿਆਦ ਮੁੱਕੀ ਨਾ ਸਮਝੋ।"
+        ]
+      }
+    ],
+    "link": {
+      "en": "For school expenses in a registered construction worker’s family, also check",
+      "pa": "ਜੇ ਘਰ ਵਿੱਚ ਉਸਾਰੀ ਬੋਰਡ ਦਾ ਮੈਂਬਰ ਹੈ ਤਾਂ ਪੜ੍ਹਾਈ ਦੇ ਖ਼ਰਚ ਲਈ ਵੇਖੋ"
+    }
+  },
+  "mukh-mantri-mawan-dheeyan-satkar-yojana": {
+    "related": "old-age-pension-punjab",
+    "en": [
+      {
+        "title": "A payment is missing or lower than expected",
+        "body": [
+          "First establish the amount sanctioned against the woman’s record. If ₹1,000 arrived and the expectation was ₹1,500, check the category recorded at enrolment and whether the caste certificate was accepted. A bank can trace the sum it received, but the welfare office must explain the category used to calculate it. Ask for the effective month of a correction and whether earlier months require a separate request.",
+          "If the woman changed banks after registration, ask the bank which account is currently mapped for Aadhaar-based payments. An account may accept ordinary transfers while another bank receives an Aadhaar-based benefit. Check both statements for the relevant dates before reporting a lost instalment. If the office has a return code, take it to the branch and ask what that specific response means."
+        ]
+      },
+      {
+        "title": "The voter address changed after marriage",
+        "body": [
+          "A woman who moved can have her old polling locality on one record and her current residence on another. Ask which electoral entry the registration was matched against and what revision date was used. If the roll has already been corrected, take the updated entry and the earlier application reference to the enrolment desk. Ask for a fresh check of that file before creating another record with her married name.",
+          "Where two adult women in one household applied, compare their own acknowledgements and their individual bank entries. A payment to the mother does not establish that the daughter’s application was approved. Keep a separate note for each woman showing the enrolment date, the last month confirmed by the department and the next action requested."
+        ]
+      },
+      {
+        "title": "Checking the first instalment",
+        "body": [
+          "A registration camp and an approved payment record can have different dates. Imagine a woman who enrolled in June, supplied a missing voter document in July and received her first credit in August. The bank date alone cannot establish whether earlier instalments were due. Ask the office when her record became eligible for the payment list, which month the August credit represents and whether any period remains under verification.",
+          "If she receives a social security pension as well, use the transaction descriptions to identify both credits. A familiar amount may come from another programme. When reporting a short payment, give the office the scheme name and relevant month so the officer can look at the correct payment list."
+        ]
+      }
+    ],
+    "pa": [
+      {
+        "title": "ਕਿਸ਼ਤ ਘੱਟ ਆਈ ਜਾਂ ਬਿਲਕੁਲ ਨਹੀਂ ਆਈ",
+        "body": [
+          "ਜੇ ₹1,000 ਆਏ ਹਨ ਤੇ ਉਮੀਦ ₹1,500 ਦੀ ਸੀ ਤਾਂ ਪਹਿਲਾਂ ਵੇਖੋ ਕਿ ਅਰਜ਼ੀ ਵਿੱਚ ਕਿਹੜੀ ਸ਼੍ਰੇਣੀ ਦਰਜ ਹੋਈ ਸੀ। ਜਾਤੀ ਦਾ ਸਰਟੀਫਿਕੇਟ ਜਮ੍ਹਾਂ ਹੋਇਆ ਸੀ ਤਾਂ ਪੁੱਛੋ ਕਿ ਉਸ ਦੀ ਤਸਦੀਕ ਵੀ ਹੋ ਗਈ ਸੀ ਜਾਂ ਨਹੀਂ। ਬੈਂਕ ਆਈ ਰਕਮ ਦਾ ਪਤਾ ਦੇ ਸਕਦਾ ਹੈ। ਸ਼੍ਰੇਣੀ ਮੁਤਾਬਕ ਰਕਮ ਕਿਵੇਂ ਬਣੀ ਇਹ ਭਲਾਈ ਦਫ਼ਤਰ ਤੋਂ ਪੁੱਛੋ। ਸੁਧਾਰ ਕਿਹੜੇ ਮਹੀਨੇ ਤੋਂ ਲਾਗੂ ਹੋਵੇਗਾ ਅਤੇ ਪਿਛਲੇ ਮਹੀਨਿਆਂ ਲਈ ਵੱਖਰੀ ਬੇਨਤੀ ਚਾਹੀਦੀ ਹੈ ਜਾਂ ਨਹੀਂ, ਇਹ ਵੀ ਪਤਾ ਕਰੋ।",
+          "ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਤੋਂ ਬਾਅਦ ਬੈਂਕ ਬਦਲਿਆ ਹੈ ਤਾਂ ਪੁੱਛੋ ਕਿ ਆਧਾਰ ਰਾਹੀਂ ਆਉਣ ਵਾਲੇ ਸਰਕਾਰੀ ਭੁਗਤਾਨ ਲਈ ਹੁਣ ਕਿਹੜਾ ਖਾਤਾ ਦਰਜ ਹੈ। ਆਮ ਲੈਣ-ਦੇਣ ਇੱਕ ਖਾਤੇ ਵਿੱਚ ਹੋ ਸਕਦਾ ਹੈ ਤੇ ਆਧਾਰ ਵਾਲੀ ਕਿਸ਼ਤ ਦੂਜੇ ਬੈਂਕ ਵਿੱਚ ਆ ਸਕਦੀ ਹੈ। ਦੋਵਾਂ ਖਾਤਿਆਂ ਵਿੱਚ ਸਬੰਧਤ ਤਾਰੀਖ਼ਾਂ ਵੇਖੋ। ਜੇ ਪੈਸੇ ਮੁੜੇ ਹਨ ਤਾਂ ਦਫ਼ਤਰ ਤੋਂ ਕਾਰਨ ਦਾ ਕੋਡ ਲੈ ਕੇ ਬੈਂਕ ਤੋਂ ਉਸ ਦਾ ਅਰਥ ਪੁੱਛੋ।"
+        ]
+      },
+      {
+        "title": "ਵਿਆਹ ਪਿੱਛੋਂ ਵੋਟ ਦਾ ਪਤਾ ਬਦਲਿਆ ਹੈ",
+        "body": [
+          "ਵਿਆਹ ਤੋਂ ਬਾਅਦ ਇੱਕ ਕਾਗਜ਼ ਉੱਤੇ ਪੁਰਾਣੇ ਪਿੰਡ ਦੀ ਵੋਟ ਅਤੇ ਦੂਜੇ ਉੱਤੇ ਨਵਾਂ ਪਤਾ ਹੋ ਸਕਦਾ ਹੈ। ਪੁੱਛੋ ਕਿ ਅਰਜ਼ੀ ਕਿਹੜੀ ਵੋਟਰ ਸੂਚੀ ਨਾਲ ਮਿਲਾਈ ਗਈ ਸੀ। ਜੇ ਵੋਟ ਬਦਲ ਚੁੱਕੀ ਹੈ ਤਾਂ ਨਵੀਂ ਐਂਟਰੀ ਅਤੇ ਪੁਰਾਣੀ ਰਸੀਦ ਲੈ ਕੇ ਕੇਂਦਰ ਜਾਓ। ਨਵੇਂ ਨਾਂ ਨਾਲ ਦੂਜੀ ਅਰਜ਼ੀ ਦੇਣ ਤੋਂ ਪਹਿਲਾਂ ਪੁਰਾਣੀ ਫਾਈਲ ਵਿੱਚ ਮੁੜ ਪੜਤਾਲ ਬਾਰੇ ਪੁੱਛੋ।",
+          "ਜੇ ਮਾਂ ਤੇ ਧੀ ਦੋਵਾਂ ਨੇ ਅਰਜ਼ੀ ਦਿੱਤੀ ਹੈ ਤਾਂ ਰਸੀਦਾਂ ਅਤੇ ਖਾਤਿਆਂ ਦੀਆਂ ਐਂਟਰੀਆਂ ਵੱਖਰੀਆਂ ਵੇਖੋ। ਮਾਂ ਦੀ ਕਿਸ਼ਤ ਆ ਜਾਣ ਨਾਲ ਧੀ ਦੀ ਮਨਜ਼ੂਰੀ ਦਾ ਪਤਾ ਨਹੀਂ ਲੱਗਦਾ। ਦੋਵਾਂ ਦੀ ਅਰਜ਼ੀ ਦੀ ਤਾਰੀਖ਼ ਅਤੇ ਆਖਰੀ ਕਿਸ਼ਤ ਵੱਖਰੀ ਲਿਖੋ।"
+        ]
+      }
+    ],
+    "link": {
+      "en": "For the separate age-based benefit, compare",
+      "pa": "ਉਮਰ ਦੇ ਆਧਾਰ ਉੱਤੇ ਮਿਲਦੀ ਮਦਦ ਲਈ ਵੇਖੋ"
+    }
+  },
+  "disabled-person-pension-punjab": {
+    "related": "dependent-children-pension-punjab",
+    "en": [
+      {
+        "title": "Disability certificate issued but pension pending",
+        "body": [
+          "Look at the heading on your acknowledgement. A UDID reference identifies a disability certification or card request. The Punjab pension service needs its own application. If the only record you have is a hospital assessment slip, ask the hospital whether the certificate has actually been issued. If the certificate is ready, take it to the pension service counter and ask whether a pension file already exists.",
+          "Read the assessed percentage, category, date of issue and any validity period exactly as printed. A review date can matter if the application stayed pending during reassessment. Take both the old and replacement certificates. Ask the office which one is attached to the pension record and whether the new assessment needs to be linked. Do not change a percentage yourself or describe a temporary certificate as permanent."
+        ]
+      },
+      {
+        "title": "A parent applies for a child",
+        "body": [
+          "For a minor, identify the child as the person assessed and the adult as the person acting on the child’s behalf. For example, a father may supply his phone and proof of residence while the date of birth on the disability certificate is his son’s. Read the field label before entering a date. If a payment is held because the account title differs, ask what account arrangement is accepted for a minor before opening another account.",
+          "When the child reaches adulthood, ask which parts of the old representation and payment arrangements need updating. A change of representative and a medical reassessment are different events. Ask the office to record which one is holding up payment so that the family visits the right place."
+        ]
+      },
+      {
+        "title": "How to describe a pending reassessment",
+        "body": [
+          "Give the pension office the old certificate number, its expiry date and the date of the next medical board appointment. Ask what happens to the pending claim during that interval. The appointment slip records a future examination and cannot predict the percentage that will be certified."
+        ]
+      }
+    ],
+    "pa": [
+      {
+        "title": "ਸਰਟੀਫਿਕੇਟ ਮਿਲ ਗਿਆ ਪਰ ਪੈਨਸ਼ਨ ਬਾਕੀ ਹੈ",
+        "body": [
+          "ਰਸੀਦ ਦਾ ਸਿਰਲੇਖ ਪੜ੍ਹੋ। ਯੂਡੀਆਈਡੀ ਦਾ ਨੰਬਰ ਦਿਵਿਆਂਗਤਾ ਦੇ ਸਰਟੀਫਿਕੇਟ ਜਾਂ ਕਾਰਡ ਨਾਲ ਸਬੰਧਤ ਹੈ। ਪੰਜਾਬ ਦੀ ਪੈਨਸ਼ਨ ਲਈ ਵੱਖਰੀ ਅਰਜ਼ੀ ਹੁੰਦੀ ਹੈ। ਜੇ ਤੁਹਾਡੇ ਕੋਲ ਸਿਰਫ਼ ਹਸਪਤਾਲ ਵਿੱਚ ਜਾਂਚ ਦੀ ਪਰਚੀ ਹੈ ਤਾਂ ਹਸਪਤਾਲ ਤੋਂ ਪਤਾ ਕਰੋ ਕਿ ਸਰਟੀਫਿਕੇਟ ਜਾਰੀ ਹੋ ਗਿਆ ਹੈ ਜਾਂ ਨਹੀਂ। ਸਰਟੀਫਿਕੇਟ ਤਿਆਰ ਹੈ ਤਾਂ ਪੈਨਸ਼ਨ ਕਾਊਂਟਰ ਉੱਤੇ ਪੁਰਾਣੀ ਫਾਈਲ ਲੱਭਣ ਲਈ ਕਹੋ।",
+          "ਸਰਟੀਫਿਕੇਟ ਉੱਤੇ ਦਰਜ ਪ੍ਰਤੀਸ਼ਤ, ਕਿਸਮ, ਜਾਰੀ ਹੋਣ ਦੀ ਤਾਰੀਖ਼ ਅਤੇ ਮਿਆਦ ਵੇਖੋ। ਜੇ ਅਰਜ਼ੀ ਦੇਣ ਮਗਰੋਂ ਮੁੜ ਜਾਂਚ ਹੋਈ ਹੈ ਤਾਂ ਪੁਰਾਣਾ ਅਤੇ ਨਵਾਂ ਸਰਟੀਫਿਕੇਟ ਦੋਵੇਂ ਲੈ ਜਾਓ। ਪੁੱਛੋ ਕਿ ਫਾਈਲ ਨਾਲ ਕਿਹੜਾ ਲੱਗਿਆ ਹੈ ਅਤੇ ਨਵੀਂ ਰਿਪੋਰਟ ਕਿਵੇਂ ਜੋੜਨੀ ਹੈ। ਆਰਜ਼ੀ ਸਰਟੀਫਿਕੇਟ ਨੂੰ ਪੱਕਾ ਨਾ ਲਿਖੋ ਤੇ ਪ੍ਰਤੀਸ਼ਤ ਆਪਣੇ ਹਿਸਾਬ ਨਾਲ ਨਾ ਬਦਲੋ।"
+        ]
+      },
+      {
+        "title": "ਬੱਚੇ ਵੱਲੋਂ ਮਾਤਾ ਜਾਂ ਪਿਤਾ ਅਰਜ਼ੀ ਦੇਣ ਵੇਲੇ",
+        "body": [
+          "ਜੇ ਪਿਤਾ ਪੁੱਤਰ ਵੱਲੋਂ ਫਾਰਮ ਭਰ ਰਿਹਾ ਹੈ ਤਾਂ ਜਾਂਚ ਪੁੱਤਰ ਦੀ ਹੋਈ ਹੈ ਅਤੇ ਅਰਜ਼ੀ ਦੇਣ ਵਾਲਾ ਪਿਤਾ ਹੈ। ਮੋਬਾਈਲ ਅਤੇ ਰਿਹਾਇਸ਼ ਦਾ ਸਬੂਤ ਪਿਤਾ ਦਾ ਹੋ ਸਕਦਾ ਹੈ ਪਰ ਸਰਟੀਫਿਕੇਟ ਉੱਤੇ ਜਨਮ ਤਾਰੀਖ਼ ਪੁੱਤਰ ਦੀ ਹੋਵੇਗੀ। ਹਰ ਖਾਨੇ ਦਾ ਸਿਰਲੇਖ ਪੜ੍ਹ ਕੇ ਵੇਰਵਾ ਭਰੋ। ਖਾਤੇ ਦੇ ਨਾਂ ਕਰਕੇ ਰਕਮ ਰੁਕੀ ਹੋਵੇ ਤਾਂ ਨਵਾਂ ਖਾਤਾ ਖੋਲ੍ਹਣ ਤੋਂ ਪਹਿਲਾਂ ਨਾਬਾਲਗ ਬੱਚੇ ਲਈ ਮੰਨੀ ਜਾਂਦੀ ਵਿਵਸਥਾ ਪੁੱਛੋ।",
+          "ਬੱਚਾ ਬਾਲਗ ਹੋ ਗਿਆ ਹੈ ਤਾਂ ਪਤਾ ਕਰੋ ਕਿ ਸਰਪ੍ਰਸਤ ਅਤੇ ਬੈਂਕ ਵਾਲੇ ਰਿਕਾਰਡ ਵਿੱਚ ਕੀ ਬਦਲਣਾ ਹੈ। ਸਰਪ੍ਰਸਤ ਬਦਲਣਾ ਅਤੇ ਡਾਕਟਰੀ ਜਾਂਚ ਦੁਬਾਰਾ ਹੋਣੀ ਵੱਖਰੇ ਕੰਮ ਹਨ। ਕਿਸ਼ਤ ਕਿਹੜੇ ਕਾਰਨ ਰੁਕੀ ਹੈ ਇਹ ਜਾਣ ਕੇ ਹੀ ਸਬੰਧਤ ਦਫ਼ਤਰ ਜਾਓ।"
+        ]
+      },
+      {
+        "title": "ਡਾਕਟਰੀ ਬੋਰਡ ਦੀ ਅਗਲੀ ਤਾਰੀਖ਼ ਦੂਰ ਹੋਵੇ",
+        "body": [
+          "ਮੰਨ ਲਓ ਪੁਰਾਣੇ ਸਰਟੀਫਿਕੇਟ ਦੀ ਮਿਆਦ ਮਈ ਵਿੱਚ ਮੁੱਕ ਰਹੀ ਹੈ ਅਤੇ ਹਸਪਤਾਲ ਨੇ ਮੁੜ ਜਾਂਚ ਲਈ ਜੁਲਾਈ ਦੀ ਤਾਰੀਖ਼ ਦਿੱਤੀ ਹੈ। ਸਮਾਜਿਕ ਸੁਰੱਖਿਆ ਦਫ਼ਤਰ ਵਿੱਚ ਪੁਰਾਣਾ ਸਰਟੀਫਿਕੇਟ ਅਤੇ ਜੁਲਾਈ ਦੀ ਪਰਚੀ ਵਿਖਾਓ। ਪੁੱਛੋ ਕਿ ਮਈ ਤੋਂ ਜੁਲਾਈ ਵਿਚਕਾਰ ਫਾਈਲ ਕਿਸ ਹਾਲਤ ਵਿੱਚ ਰਹੇਗੀ। ਜੇ ਭੁਗਤਾਨ ਰੁਕਦਾ ਹੈ ਤਾਂ ਨਵਾਂ ਸਬੂਤ ਆਉਣ ਮਗਰੋਂ ਪਹਿਲਾਂ ਵਾਲੇ ਮਹੀਨਿਆਂ ਬਾਰੇ ਵੱਖਰੀ ਬੇਨਤੀ ਕਰਨੀ ਪਵੇਗੀ ਜਾਂ ਨਹੀਂ, ਇਸ ਬਾਰੇ ਵੀ ਲਿਖਤੀ ਜਾਣਕਾਰੀ ਮੰਗੋ।",
+          "ਹਸਪਤਾਲ ਤੋਂ ਇਹ ਪੁੱਛਣਾ ਲਾਭਦਾਇਕ ਹੈ ਕਿ ਅਗਲੀ ਮੁਲਾਕਾਤ ਸਿਰਫ਼ ਕਾਗਜ਼ਾਂ ਦੀ ਜਾਂਚ ਲਈ ਹੈ ਜਾਂ ਉਸ ਦਿਨ ਡਾਕਟਰੀ ਬੋਰਡ ਵੀ ਬੈਠੇਗਾ। ਜੇ ਕੋਈ ਖ਼ਾਸ ਰਿਪੋਰਟ ਨਾਲ ਲਿਆਉਣ ਲਈ ਕਿਹਾ ਹੈ ਤਾਂ ਉਸ ਦਾ ਪੂਰਾ ਨਾਂ ਲਿਖੋ। ਜੇ ਪੁਰਾਣੀ ਜਾਂਚ ਕਿਸੇ ਹੋਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੋਈ ਸੀ ਤਾਂ ਪੁਰਾਣੀ ਫਾਈਲ ਦਾ ਨੰਬਰ ਨਾਲ ਰੱਖੋ। ਪੈਨਸ਼ਨ ਵਾਲਾ ਕਰਮਚਾਰੀ ਡਾਕਟਰੀ ਬੋਰਡ ਦੀ ਥਾਂ ਨਵਾਂ ਪ੍ਰਤੀਸ਼ਤ ਤੈਅ ਨਹੀਂ ਕਰ ਸਕਦਾ।"
+        ]
+      },
+      {
+        "title": "ਜਦੋਂ ਨਵੇਂ ਸਰਟੀਫਿਕੇਟ ਵਿੱਚ ਵੇਰਵਾ ਬਦਲਿਆ ਹੋਵੇ",
+        "body": [
+          "ਪੁਰਾਣੇ ਤੇ ਨਵੇਂ ਸਰਟੀਫਿਕੇਟ ਦੀ ਜਾਰੀ ਹੋਣ ਦੀ ਤਾਰੀਖ਼, ਪਛਾਣ ਨੰਬਰ ਅਤੇ ਮਿਆਦ ਇੱਕ ਕਾਗਜ਼ ਉੱਤੇ ਲਿਖ ਲਵੋ। ਜੇ ਪੁਰਾਣਾ ਨੰਬਰ ਹੀ ਚੱਲ ਰਿਹਾ ਹੈ ਪਰ ਰਿਪੋਰਟ ਨਵੀਂ ਹੈ ਤਾਂ ਦਫ਼ਤਰ ਤੋਂ ਪੁੱਛੋ ਕਿ ਉਨ੍ਹਾਂ ਦੀ ਸਕਰੀਨ ਉੱਤੇ ਕਿਹੜੀ ਤਾਰੀਖ਼ ਵਾਲੀ ਰਿਪੋਰਟ ਦਿਸਦੀ ਹੈ। ਜੇ ਨਵਾਂ ਨੰਬਰ ਮਿਲਿਆ ਹੈ ਤਾਂ ਪੁਰਾਣੀ ਪੈਨਸ਼ਨ ਦੀ ਫਾਈਲ ਨਾਲ ਨਵਾਂ ਨੰਬਰ ਜੋੜਨ ਦਾ ਤਰੀਕਾ ਪੁੱਛੋ। ਇਸ ਤਰ੍ਹਾਂ ਪਤਾ ਲੱਗ ਸਕਦਾ ਹੈ ਕਿ ਦਿੱਕਤ ਨਵੀਂ ਰਿਪੋਰਟ ਦੀ ਹੈ ਜਾਂ ਪੁਰਾਣੇ ਰਿਕਾਰਡ ਨਾਲ ਮੇਲ ਦੀ।",
+          "ਜੇ ਨਾਂ ਦੀ ਗ਼ਲਤੀ ਸਿਰਫ਼ ਕਾਰਡ ਉੱਤੇ ਹੈ ਤਾਂ ਪੁੱਛੋ ਕਿ ਅਸਲ ਸਰਟੀਫਿਕੇਟ ਵਿੱਚ ਕੀ ਦਰਜ ਹੈ। ਜੇ ਉੱਥੇ ਵੀ ਗ਼ਲਤੀ ਹੈ ਤਾਂ ਸਰਟੀਫਿਕੇਟ ਜਾਰੀ ਕਰਨ ਵਾਲੇ ਦਫ਼ਤਰ ਤੋਂ ਸੁਧਾਰ ਮੰਗੋ। ਜੇ ਸਰਟੀਫਿਕੇਟ ਸਹੀ ਪਰ ਪੈਨਸ਼ਨ ਦੀ ਰਸੀਦ ਉੱਤੇ ਨਾਂ ਗ਼ਲਤ ਹੈ ਤਾਂ ਹਸਪਤਾਲ ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਪੈਨਸ਼ਨ ਕੇਂਦਰ ਵਿੱਚ ਰਸੀਦ ਦਿਖਾਓ। ਸੋਧ ਦੀ ਰਸੀਦ ਉੱਤੇ ਨੰਬਰ ਵੇਖ ਕੇ ਅਗਲੀ ਵਾਰ ਉਹੀ ਨੰਬਰ ਦੱਸੋ।"
+        ]
+      },
+      {
+        "title": "ਘਰ ਤੋਂ ਦਫ਼ਤਰ ਜਾਣਾ ਔਖਾ ਹੋਵੇ",
+        "body": [
+          "ਫੋਨ ਉੱਤੇ ਪੁੱਛਣ ਵੇਲੇ ਅਰਜ਼ੀ ਦਾ ਪੜਾਅ ਦੱਸੋ। ਮਿਸਾਲ ਵਜੋਂ ਕਹੋ ਕਿ ਭੈਣ ਦਾ ਸਰਟੀਫਿਕੇਟ ਜਾਰੀ ਹੋ ਗਿਆ ਹੈ, ਪਹਿਲੀ ਵਾਰ ਪੈਨਸ਼ਨ ਲਗਵਾਉਣੀ ਹੈ ਅਤੇ ਉਸ ਨੂੰ ਪੌੜੀਆਂ ਚੜ੍ਹਨ ਵਿੱਚ ਮੁਸ਼ਕਲ ਹੈ। ਪੁੱਛੋ ਕਿ ਬਿਨਾਂ ਪੌੜੀਆਂ ਵਾਲਾ ਰਸਤਾ ਕਿਸ ਪਾਸੇ ਹੈ ਤੇ ਕਿਹੜੇ ਕਾਊਂਟਰ ਉੱਤੇ ਕੰਮ ਹੋਵੇਗਾ। ਜੇ ਸਹਾਇਕ ਨਾਲ ਜਾਣਾ ਹੈ ਤਾਂ ਪਤਾ ਕਰੋ ਕਿ ਸਹਾਇਕ ਨੂੰ ਕੀ ਪਛਾਣ ਵਿਖਾਉਣੀ ਹੋਵੇਗੀ। ਜੇ ਕੋਈ ਹੋਰ ਵਿਅਕਤੀ ਕਾਗਜ਼ ਲੈ ਕੇ ਜਾ ਸਕਦਾ ਹੈ ਤਾਂ ਪਹਿਲਾਂ ਉਸ ਦੀ ਇਜਾਜ਼ਤ ਦਾ ਤਰੀਕਾ ਪੁੱਛੋ।",
+          "ਜਿਸ ਵਿਅਕਤੀ ਲਈ ਅਰਜ਼ੀ ਹੈ ਉਸ ਨੂੰ ਸਮਝਾਓ ਕਿ ਫਾਰਮ ਵਿੱਚ ਕਿਹੜਾ ਖਾਤਾ ਅਤੇ ਕਿਹੜਾ ਮੋਬਾਈਲ ਲਿਖਿਆ ਜਾ ਰਿਹਾ ਹੈ। ਜੇ ਸੁਣਨ ਵਿੱਚ ਦਿੱਕਤ ਹੈ ਤਾਂ ਕਾਊਂਟਰ ਤੋਂ ਜਵਾਬ ਲਿਖ ਕੇ ਦੇਣ ਲਈ ਕਹੋ। ਜੇ ਲਿਖਤ ਪੜ੍ਹਨ ਵਿੱਚ ਮੁਸ਼ਕਲ ਹੈ ਤਾਂ ਭਰੋਸੇ ਵਾਲੇ ਸਾਥੀ ਤੋਂ ਘੋਸ਼ਣਾ ਪੜ੍ਹਵਾ ਕੇ ਸਮਝੋ। ਬੈਂਕ ਦਾ ਕੋਡ ਜਾਂ ਪਾਸਵਰਡ ਕਿਸੇ ਫਾਰਮ ਉੱਤੇ ਨਾ ਲਿਖੋ।",
+          "ਪਹਿਲੀ ਕਿਸ਼ਤ ਆਉਣ ਉੱਤੇ ਉਸ ਦਾ ਮਹੀਨਾ ਅਤੇ ਖਾਤੇ ਦੇ ਆਖਰੀ ਅੰਕ ਆਪਣੀ ਕਾਪੀ ਉੱਤੇ ਲਿਖ ਲਵੋ। ਅਗਲੀ ਵਾਰ ਕੋਈ ਦਿੱਕਤ ਆਵੇ ਤਾਂ ਇਹ ਪੁਰਾਣੀ ਐਂਟਰੀ ਦਫ਼ਤਰ ਨੂੰ ਸਹੀ ਰਿਕਾਰਡ ਲੱਭਣ ਵਿੱਚ ਮਦਦ ਦੇ ਸਕਦੀ ਹੈ। ਡਾਕਟਰੀ ਰਿਪੋਰਟ ਦੀ ਪੂਰੀ ਕਾਪੀ ਜਨਤਕ ਸ਼ਿਕਾਇਤ ਨਾਲ ਲਾਉਣ ਦੀ ਥਾਂ ਅਧਿਕਾਰੀ ਤੋਂ ਸੁਰੱਖਿਅਤ ਰਸਤਾ ਪੁੱਛੋ।",
+          "ਜੇ ਦਫ਼ਤਰ ਨੇ ਸਿਰਫ਼ ਸਰਟੀਫਿਕੇਟ ਦੀ ਮਿਆਦ ਪੁੱਛੀ ਹੈ ਤਾਂ ਉਸ ਸਫ਼ੇ ਦੀ ਪੜ੍ਹਨਯੋਗ ਕਾਪੀ ਭੇਜਣ ਬਾਰੇ ਪੁੱਛੋ ਜਿਸ ਉੱਤੇ ਜਾਰੀ ਹੋਣ ਅਤੇ ਮੁੱਕਣ ਦੀਆਂ ਤਾਰੀਖ਼ਾਂ ਹਨ। ਜੇ ਕੋਈ ਮਿਆਦ ਦਰਜ ਨਹੀਂ ਹੈ ਤਾਂ ਖ਼ੁਦ ਤਾਰੀਖ਼ ਭਰਨ ਦੀ ਥਾਂ ਜਾਰੀ ਕਰਨ ਵਾਲੇ ਬੋਰਡ ਤੋਂ ਇਸ ਦਾ ਮਤਲਬ ਪੁੱਛੋ।"
+        ]
+      }
+    ],
+    "link": {
+      "en": "If the child needs assistance because a parent has a disability, see",
+      "pa": "ਜੇ ਮਾਪਿਆਂ ਦੀ ਦਿਵਿਆਂਗਤਾ ਕਾਰਨ ਬੱਚੇ ਲਈ ਮਦਦ ਚਾਹੀਦੀ ਹੈ ਤਾਂ ਵੇਖੋ"
+    }
+  },
+  "widow-destitute-pension-punjab": {
+    "related": "national-family-benefit-scheme-punjab",
+    "en": [
+      {
+        "title": "Which record explains the change in family circumstances?",
+        "body": [
+          "A widow may have a death certificate in her husband’s full name and a bank account showing only his initials beside her name. Compare the husband’s name on the registered death entry with the relationship details on the family record. If the registrar misspelled a name, ask the registrar about correction. If the certificate is correct but the pension form contains a typing mistake, ask the receiving office to correct the application.",
+          "A missing spouse presents a different question. Give the office the date of the missing-person report and ask whether the police record needs an updated report or another supporting document. A missing-person entry records a report to the police. Do not describe it as a registered death. A woman living separately without a divorce order should explain her circumstances and ask which category can be considered before signing a declaration."
+        ]
+      },
+      {
+        "title": "If the family moved after the death",
+        "body": [
+          "Imagine that a woman moved from her marital village to her parents’ town. The death was registered where it occurred, while correspondence now goes to the new address. Write both locations beside the event they describe. Ask which office can verify present residence and where a local enquiry will be sent. If a field visit failed at the previous address, ask how to update the pending file and request a new visit.",
+          "If the husband was receiving his own pension, tell the paying office about the death and ask how it handles any later credits. Do not assume his beneficiary number will become the widow’s number. Keep the acknowledgement of the death report separately from the new claim. If the widow was already receiving another social benefit, disclose its name and ask whether a transfer or a fresh application is required."
+        ]
+      },
+      {
+        "title": "A returned file or an interrupted pension",
+        "body": [
+          "Ask the clerk to identify the evidence the reviewer could not establish. For a court order, was the final order missing, or was a page showing the parties unreadable? For disability of a spouse, is the concern the person named, the issuing authority or the certificate period? Write the answer beside the document. A clearer scan can solve a legibility problem but cannot replace a missing final order.",
+          "For an existing pension that stopped after a move, establish the last credited month and whether the payment office has changed. Ask the former office for the date the record was sent and the receiving office for its new reference. If both offices show an active record, tell them about the duplication and ask which file to follow. Keep the written reply with the latest pension entry."
+        ]
+      },
+      {
+        "title": "If a widow is approaching the old age threshold",
+        "body": [
+          "A woman receiving help under one category may later meet the age condition for old age pension. Before starting a fresh claim, ask the social security office whether it will move her existing case or needs a separate request. Give the date of birth already used for the widow claim and the existing beneficiary reference. If the two services show different birth years, ask which source document needs reconciliation.",
+          "Find out when the present category ends and when a replacement, if approved, would take effect. For instance, a woman who receives a credit just after her birthday might be seeing payment for the previous month. The entry date does not prove that her category has changed. Ask for the month covered and the scheme name against the credit.",
+          "If told to return with fresh age evidence, ask which document the existing file contains and why it was insufficient. That answer will help distinguish an unreadable copy from a genuine disagreement between records. Obtain the transfer acknowledgement if the office starts a change of category. Avoid cancelling the existing payment on your own in anticipation of another award."
+        ]
+      }
+    ],
+    "pa": [
+      {
+        "title": "ਪਰਿਵਾਰ ਦੀ ਹਾਲਤ ਵਿੱਚ ਬਦਲਾਅ ਦਾ ਸਬੂਤ ਕਿਹੜਾ ਹੈ",
+        "body": [
+          "ਜੇ ਮੌਤ ਦੇ ਸਰਟੀਫਿਕੇਟ ਉੱਤੇ ਪਤੀ ਦਾ ਪੂਰਾ ਨਾਂ ਹੈ ਪਰ ਪਾਸਬੁੱਕ ਵਿੱਚ ਛੋਟਾ ਨਾਂ ਲਿਖਿਆ ਹੈ ਤਾਂ ਪਰਿਵਾਰ ਵਾਲੇ ਰਿਕਾਰਡ ਨਾਲ ਮਿਲਾਓ। ਜੇ ਮੌਤ ਦਰਜ ਕਰਨ ਵੇਲੇ ਗ਼ਲਤੀ ਹੋਈ ਹੈ ਤਾਂ ਰਜਿਸਟਰਾਰ ਤੋਂ ਸੁਧਾਰ ਪੁੱਛੋ। ਜੇ ਸਰਟੀਫਿਕੇਟ ਸਹੀ ਹੈ ਤੇ ਪੈਨਸ਼ਨ ਫਾਰਮ ਭਰਨ ਵੇਲੇ ਨਾਂ ਗ਼ਲਤ ਚੜ੍ਹਿਆ ਹੈ ਤਾਂ ਅਰਜ਼ੀ ਲੈਣ ਵਾਲੇ ਦਫ਼ਤਰ ਵਿੱਚ ਸੁਧਾਰ ਕਰਵਾਓ।",
+          "ਜੇ ਪਤੀ ਲਾਪਤਾ ਹੈ ਤਾਂ ਰਿਪੋਰਟ ਦੀ ਤਾਰੀਖ਼ ਦੱਸ ਕੇ ਪੁੱਛੋ ਕਿ ਥਾਣੇ ਤੋਂ ਨਵੀਂ ਰਿਪੋਰਟ ਜਾਂ ਹੋਰ ਸਬੂਤ ਚਾਹੀਦਾ ਹੈ। ਗੁੰਮਸ਼ੁਦਗੀ ਦੀ ਰਿਪੋਰਟ ਨੂੰ ਮੌਤ ਦਾ ਸਰਟੀਫਿਕੇਟ ਨਾ ਲਿਖੋ। ਵੱਖ ਰਹਿ ਰਹੀ ਔਰਤ ਕੋਲ ਤਲਾਕ ਦਾ ਹੁਕਮ ਨਹੀਂ ਹੈ ਤਾਂ ਘੋਸ਼ਣਾ ਦੇਣ ਤੋਂ ਪਹਿਲਾਂ ਆਪਣੀ ਹਾਲਤ ਦੱਸ ਕੇ ਸਹੀ ਸ਼੍ਰੇਣੀ ਪੁੱਛੋ।"
+        ]
+      },
+      {
+        "title": "ਪਤੀ ਦੀ ਮੌਤ ਤੋਂ ਬਾਅਦ ਘਰ ਬਦਲਣ ਉੱਤੇ",
+        "body": [
+          "ਮੰਨ ਲਓ ਪਤੀ ਦੀ ਮੌਤ ਤੋਂ ਬਾਅਦ ਔਰਤ ਮਾਪਿਆਂ ਕੋਲ ਸ਼ਹਿਰ ਆ ਗਈ ਹੈ। ਮੌਤ ਜਿੱਥੇ ਹੋਈ ਉੱਥੇ ਦਰਜ ਹੈ ਪਰ ਚਿੱਠੀ ਹੁਣ ਨਵੇਂ ਪਤੇ ਉੱਤੇ ਆਉਣੀ ਹੈ। ਪੁੱਛੋ ਕਿ ਮੌਜੂਦਾ ਰਹਾਇਸ਼ ਦੀ ਪੜਤਾਲ ਕਿੱਥੇ ਹੋਵੇਗੀ। ਪੁਰਾਣੇ ਪਤੇ ਉੱਤੇ ਪੜਤਾਲ ਨਹੀਂ ਹੋ ਸਕੀ ਤਾਂ ਪਤਾ ਬਦਲਣ ਤੇ ਮੁੜ ਪੜਤਾਲ ਦੀ ਬੇਨਤੀ ਕਰੋ।",
+          "ਜੇ ਪਤੀ ਦੀ ਆਪਣੀ ਪੈਨਸ਼ਨ ਆਉਂਦੀ ਸੀ ਤਾਂ ਦਫ਼ਤਰ ਨੂੰ ਮੌਤ ਦੀ ਸੂਚਨਾ ਦਿਓ ਤੇ ਬਾਅਦ ਵਿੱਚ ਆਈ ਰਕਮ ਬਾਰੇ ਲਿਖਤੀ ਹਦਾਇਤ ਲਵੋ। ਪਤੀ ਦਾ ਨੰਬਰ ਆਪਣੇ ਆਪ ਪਤਨੀ ਦੇ ਨਾਂ ਨਹੀਂ ਹੋ ਜਾਂਦਾ। ਸੂਚਨਾ ਦੀ ਰਸੀਦ ਨਵੀਂ ਅਰਜ਼ੀ ਤੋਂ ਵੱਖ ਰੱਖੋ।"
+        ]
+      },
+      {
+        "title": "ਫਾਈਲ ਵਾਪਸ ਆਈ ਜਾਂ ਪੈਨਸ਼ਨ ਰੁਕ ਗਈ",
+        "body": [
+          "ਇਤਰਾਜ਼ ਸੁਣ ਕੇ ਲਿਖੋ ਕਿ ਕਿਹੜੀ ਗੱਲ ਸਾਬਤ ਨਹੀਂ ਹੋਈ। ਅਦਾਲਤੀ ਹੁਕਮ ਦਾ ਆਖਰੀ ਸਫ਼ਾ ਨਹੀਂ ਲੱਗਿਆ ਜਾਂ ਧਿਰਾਂ ਦੇ ਨਾਂ ਪੜ੍ਹੇ ਨਹੀਂ ਗਏ? ਜੇ ਪਤੀ ਦੀ ਦਿਵਿਆਂਗਤਾ ਦਾ ਸਰਟੀਫਿਕੇਟ ਹੈ ਤਾਂ ਇਤਰਾਜ਼ ਨਾਂ ਉੱਤੇ ਹੈ ਜਾਂ ਮਿਆਦ ਉੱਤੇ? ਸਾਫ਼ ਕਾਪੀ ਪੜ੍ਹਨ ਵਿੱਚ ਮਦਦ ਕਰਦੀ ਹੈ ਪਰ ਗੁੰਮ ਸਫ਼ੇ ਦੀ ਥਾਂ ਨਹੀਂ ਲੈ ਸਕਦੀ।",
+          "ਪਤਾ ਬਦਲਣ ਮਗਰੋਂ ਕਿਸ਼ਤ ਰੁਕੀ ਹੈ ਤਾਂ ਪੁਰਾਣੇ ਦਫ਼ਤਰ ਤੋਂ ਫਾਈਲ ਭੇਜਣ ਦੀ ਤਾਰੀਖ਼ ਤੇ ਨਵੇਂ ਦਫ਼ਤਰ ਤੋਂ ਮਿਲਿਆ ਨੰਬਰ ਲਵੋ। ਜੇ ਦੋਵਾਂ ਥਾਵਾਂ ਉੱਤੇ ਨਾਂ ਚੱਲਦਾ ਹੈ ਤਾਂ ਇਹ ਗੱਲ ਦੱਸ ਕੇ ਪੁੱਛੋ ਕਿ ਕਿਹੜੀ ਫਾਈਲ ਦਾ ਪਿੱਛਾ ਕਰਨਾ ਹੈ।"
+        ]
+      },
+      {
+        "title": "ਪੁਰਾਣੇ ਕਾਗਜ਼ ਵਿੱਚ ਪਤੀ ਦੇ ਨਾਂ ਦਾ ਫ਼ਰਕ",
+        "body": [
+          "ਕਈ ਪਰਿਵਾਰਾਂ ਵਿੱਚ ਘਰ ਦੇ ਜੀਅ ਨੂੰ ਪਿੰਡ ਵਿੱਚ ਕਿਸੇ ਹੋਰ ਨਾਂ ਨਾਲ ਬੁਲਾਇਆ ਜਾਂਦਾ ਹੈ। ਮਿਸਾਲ ਵਜੋਂ ਪੁਰਾਣੇ ਰਾਸ਼ਨ ਕਾਰਡ ਉੱਤੇ ਛੋਟਾ ਨਾਂ ਹੈ ਪਰ ਮੌਤ ਦੇ ਸਰਟੀਫਿਕੇਟ ਉੱਤੇ ਪੂਰਾ ਨਾਂ ਲਿਖਿਆ ਹੈ। ਵਿਧਵਾ ਪੈਨਸ਼ਨ ਦੀ ਅਰਜ਼ੀ ਵਿੱਚ ਸਵਾਲ ਇਹ ਆ ਸਕਦਾ ਹੈ ਕਿ ਦੋਵੇਂ ਨਾਂ ਇੱਕੋ ਵਿਅਕਤੀ ਦੇ ਹਨ ਜਾਂ ਨਹੀਂ। ਘਰ ਵਿੱਚ ਪਏ ਹੋਰ ਸਰਕਾਰੀ ਕਾਗਜ਼ ਵੇਖੋ ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਪਤੀ ਤੇ ਪਤਨੀ ਦੇ ਨਾਂ ਇਕੱਠੇ ਲਿਖੇ ਹਨ। ਜਿਹੜਾ ਸਬੂਤ ਪਹਿਲਾਂ ਹੀ ਮੌਜੂਦ ਹੈ ਉਹ ਵਿਖਾ ਕੇ ਪੁੱਛੋ ਕਿ ਰਿਸ਼ਤਾ ਸਾਬਤ ਕਰਨ ਲਈ ਹੋਰ ਕੀ ਚਾਹੀਦਾ ਹੈ।",
+          "ਜੇ ਮੌਤ ਕਿਸੇ ਹੋਰ ਸੂਬੇ ਵਿੱਚ ਹੋਈ ਸੀ ਤਾਂ ਮੌਤ ਦਰਜ ਕਰਨ ਵਾਲੀ ਥਾਂ ਦਾ ਨਾਂ ਅਤੇ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਨੰਬਰ ਲਿਖੋ। ਸਰਟੀਫਿਕੇਟ ਦੂਜੀ ਭਾਸ਼ਾ ਵਿੱਚ ਹੋਵੇ ਤਾਂ ਸੇਵਾ ਕੇਂਦਰ ਤੋਂ ਪੁੱਛੋ ਕਿ ਉਹ ਇਸ ਦੀ ਜਾਂਚ ਕਿਵੇਂ ਕਰਨਗੇ। ਅਨੁਵਾਦ ਉੱਤੇ ਪੈਸੇ ਖ਼ਰਚਣ ਤੋਂ ਪਹਿਲਾਂ ਪਤਾ ਕਰੋ ਕਿ ਅਨੁਵਾਦ ਮੰਗਿਆ ਵੀ ਹੈ ਜਾਂ ਨਹੀਂ ਤੇ ਜੇ ਮੰਗਿਆ ਹੈ ਤਾਂ ਕਿਸ ਦੀ ਤਸਦੀਕ ਚਾਹੀਦੀ ਹੈ। ਮੂਲ ਕਾਗਜ਼ ਉੱਤੇ ਆਪਣੇ ਹੱਥ ਨਾਲ ਨਾਂ ਜਾਂ ਤਾਰੀਖ਼ ਨਾ ਬਦਲੋ।"
+        ]
+      },
+      {
+        "title": "ਬੁਢਾਪਾ ਪੈਨਸ਼ਨ ਵਾਲੀ ਉਮਰ ਪੂਰੀ ਹੋਣ ਵੇਲੇ",
+        "body": [
+          "ਜੇ ਕਿਸੇ ਬੀਬੀ ਨੂੰ ਪਹਿਲਾਂ ਹੀ ਵਿਧਵਾ ਪੈਨਸ਼ਨ ਮਿਲ ਰਹੀ ਹੈ ਅਤੇ ਹੁਣ ਉਸ ਦੀ ਉਮਰ 58 ਸਾਲ ਪੂਰੀ ਹੋਣ ਵਾਲੀ ਹੈ ਤਾਂ ਪੁਰਾਣੀ ਪੈਨਸ਼ਨ ਦਾ ਨੰਬਰ ਨਾਲ ਲੈ ਕੇ ਸਮਾਜਿਕ ਸੁਰੱਖਿਆ ਦਫ਼ਤਰ ਵਿੱਚ ਪੁੱਛੋ ਕਿ ਸ਼੍ਰੇਣੀ ਬਦਲਣ ਲਈ ਕੀ ਕਾਰਵਾਈ ਹੈ। ਕੀ ਪੁਰਾਣੀ ਫਾਈਲ ਨਾਲ ਕੰਮ ਹੋ ਜਾਵੇਗਾ ਜਾਂ ਨਵੀਂ ਅਰਜ਼ੀ ਚਾਹੀਦੀ ਹੈ? ਪੁਰਾਣੀ ਪੈਨਸ਼ਨ ਕਿਹੜੇ ਮਹੀਨੇ ਤੱਕ ਮਿਲਣੀ ਹੈ? ਜੇ ਨਵੀਂ ਸ਼੍ਰੇਣੀ ਮਨਜ਼ੂਰ ਹੁੰਦੀ ਹੈ ਤਾਂ ਕਿਹੜੇ ਮਹੀਨੇ ਤੋਂ ਲਾਗੂ ਹੋਵੇਗੀ? ਇਨ੍ਹਾਂ ਗੱਲਾਂ ਦਾ ਜਵਾਬ ਲਿਖ ਕੇ ਰੱਖੋ।",
+          "ਮੰਨ ਲਓ ਜਨਮ ਦਿਨ ਤੋਂ ਅਗਲੇ ਹਫ਼ਤੇ ਖਾਤੇ ਵਿੱਚ ਪੈਸੇ ਆ ਗਏ। ਇਸ ਤੋਂ ਪਤਾ ਨਹੀਂ ਲੱਗਦਾ ਕਿ ਪੈਨਸ਼ਨ ਦੀ ਸ਼੍ਰੇਣੀ ਬਦਲ ਗਈ ਹੈ। ਰਕਮ ਪਿਛਲੇ ਮਹੀਨੇ ਦੀ ਵੀ ਹੋ ਸਕਦੀ ਹੈ। ਦਫ਼ਤਰ ਤੋਂ ਕਿਸ਼ਤ ਦਾ ਮਹੀਨਾ ਅਤੇ ਸਕੀਮ ਦਾ ਨਾਂ ਪੁੱਛੋ। ਜੇ ਉਮਰ ਦਾ ਨਵਾਂ ਸਬੂਤ ਮੰਗਿਆ ਜਾਵੇ ਤਾਂ ਪੁਰਾਣੀ ਫਾਈਲ ਵਿੱਚ ਲੱਗੇ ਕਾਗਜ਼ ਬਾਰੇ ਪੁੱਛੋ। ਕਈ ਵਾਰ ਕਾਪੀ ਪੜ੍ਹੀ ਨਹੀਂ ਜਾਂਦੀ ਤੇ ਕਈ ਵਾਰ ਜਨਮ ਸਾਲ ਸੱਚਮੁੱਚ ਵੱਖਰਾ ਦਰਜ ਹੁੰਦਾ ਹੈ। ਦੋਵਾਂ ਦਾ ਹੱਲ ਵੱਖਰਾ ਹੈ।"
+        ]
+      },
+      {
+        "title": "ਜੇ ਰਸੀਦ ਗੁੰਮ ਹੋ ਗਈ ਹੈ",
+        "body": [
+          "ਪੁਰਾਣੇ ਫੋਨ ਵਿੱਚ ਉਹ ਸੁਨੇਹਾ ਲੱਭੋ ਜੋ ਸੇਵਾ ਕੇਂਦਰ ਜਾਣ ਵਾਲੇ ਦਿਨ ਆਇਆ ਸੀ। ਘਰ ਦੇ ਕਿਸੇ ਹੋਰ ਜੀਅ ਦਾ ਨੰਬਰ ਦਿੱਤਾ ਸੀ ਤਾਂ ਉਸ ਤੋਂ ਵੀ ਪੁੱਛੋ। ਸੁਨੇਹਾ ਨਾ ਮਿਲੇ ਤਾਂ ਅਰਜ਼ੀ ਦੇਣ ਦਾ ਮਹੀਨਾ, ਕੇਂਦਰ ਦਾ ਨਾਂ ਅਤੇ ਉਸ ਸਮੇਂ ਵਾਲਾ ਪਤਾ ਲਿਖ ਕੇ ਕੇਂਦਰ ਵਿੱਚ ਪੁੱਛੋ ਕਿ ਪਛਾਣ ਦੀ ਤਸਦੀਕ ਮਗਰੋਂ ਰਸੀਦ ਦੀ ਕਾਪੀ ਮਿਲ ਸਕਦੀ ਹੈ ਜਾਂ ਨਹੀਂ। ਜੇ ਪਹਿਲਾਂ ਕਿਸ਼ਤ ਆਉਂਦੀ ਰਹੀ ਹੈ ਤਾਂ ਆਖਰੀ ਕਿਸ਼ਤ ਦੀ ਤਾਰੀਖ਼ ਨਾਲ ਲੈ ਕੇ ਜਾਓ। ਇਸ ਨਾਲ ਕਰਮਚਾਰੀ ਨੂੰ ਸਮਝ ਆਵੇਗੀ ਕਿ ਪਹਿਲਾਂ ਤੋਂ ਚੱਲਦੀ ਪੈਨਸ਼ਨ ਦਾ ਰਿਕਾਰਡ ਲੱਭਣਾ ਹੈ।",
+          "ਜੇ ਕਿਸੇ ਹੋਰ ਨੇ ਤੁਹਾਡੇ ਵੱਲੋਂ ਕਾਗਜ਼ ਲੈਣ ਜਾਣਾ ਹੈ ਤਾਂ ਪਹਿਲਾਂ ਪੁੱਛੋ ਕਿ ਕਿਸ ਤਰ੍ਹਾਂ ਦੀ ਸਹਿਮਤੀ ਦੀ ਲੋੜ ਹੋਵੇਗੀ। ਬੈਂਕ ਦੀ ਗੁਪਤ ਜਾਣਕਾਰੀ ਜਾਂ ਮੋਬਾਈਲ ਉੱਤੇ ਆਇਆ ਕੋਡ ਕਿਸੇ ਨੂੰ ਰਸੀਦ ਲੱਭਣ ਲਈ ਨਾ ਦਿਓ।",
+          "ਕੇਂਦਰ ਤੋਂ ਨਵੀਂ ਕਾਪੀ ਮਿਲਣ ਉੱਤੇ ਵਿਧਵਾ ਪੈਨਸ਼ਨ ਦਾ ਪੁਰਾਣਾ ਨੰਬਰ ਮਿਲਾਓ ਤੇ ਘਰ ਵਿੱਚ ਸੁਰੱਖਿਅਤ ਰੱਖੋ।"
+        ]
+      }
+    ],
+    "link": {
+      "en": "If the person who died was the household’s main earner, separately check",
+      "pa": "ਜੇ ਘਰ ਦਾ ਮੁੱਖ ਕਮਾਊ ਜੀਅ ਚਲਾਣਾ ਕਰ ਗਿਆ ਹੈ ਤਾਂ ਇਹ ਵੀ ਵੇਖੋ"
+    }
+  },
+  "dependent-children-pension-punjab": {
+    "related": "widow-destitute-pension-punjab",
+    "en": [
+      {
+        "title": "One household, two children and a guardian",
+        "body": [
+          "Make a short list with one line for each child. Write the date of birth, the name of the person currently providing care and the parental circumstance on which the request is based. A grandparent caring for siblings may hold both birth certificates and a single parental death certificate. Ask the officer how the common evidence should be attached and whether each child receives a separate application reference.",
+          "Consider a mother applying after the father’s death. The mother’s identity document establishes who is making the request. The child’s birth entry helps establish the relationship. The father’s death certificate records the event. Check the spelling of the father’s name across the latter two papers. If one record gives only a first name, ask which additional relationship evidence the office will accept before paying for a correction."
+        ]
+      },
+      {
+        "title": "When a parent has a disability",
+        "body": [
+          "Identify the person named in the medical assessment. If the request concerns a child dependent on a parent with a disability, the relevant certificate describes the parent. A certificate issued to the child answers another question. Ask the office which parental circumstance applies, whose assessment it needs and whether it requires a current validity date. A hospital prescription alone may not contain an assessed percentage or the issuing board’s decision.",
+          "If a parent cannot travel, describe the mobility issue when contacting the service centre. Ask who may submit papers, which original must be shown and whether the person must attend a later verification. Record the answer before arranging transport. A relative delivering papers should be able to explain who is authorised to sign and who will receive communications concerning the child."
+        ]
+      },
+      {
+        "title": "Only one sibling received a payment",
+        "body": [
+          "Compare the two approval records before comparing bank entries. Look for each child’s effective date and whether the older child has reached a review point. If a payment was sent for only one child, ask the office to locate the second child by name and date of birth. If it confirms two transfers, obtain the dates and references separately so the bank can trace them.",
+          "If care has moved from a grandparent to an aunt, ask how to record that change while preserving the child’s existing reference. Bring the previous acknowledgement and the evidence explaining the new arrangement. Ask where the next notice will go and whether the existing payment instructions remain valid. Avoid circulating the child’s birth record in public groups while trying to locate an official."
+        ]
+      },
+      {
+        "title": "A child changes school or moves to another village",
+        "body": [
+          "A school transfer can change the spelling of a name or introduce a surname missing from the original birth record. Before a local enquiry, write down the exact spelling used on the pension record and the transfer certificate. Ask whether the discrepancy affects the verification and which issuing authority should address it. Where two siblings changed schools on the same day, retain separate leaving records so that a request concerning one child can be answered independently.",
+          "If a relative kept the child temporarily during a school term, explain where the child normally lives and where correspondence can be received. Ask whether the office needs an address update, a change of representative or only a contact number. Custody, financial responsibility and the address used for school transport can involve different adults.",
+          "For a child nearing the end of an approved period, ask for the final eligible month and the reason the period ends. A payment posted after that month may settle an earlier entitlement. If a sibling continues to receive support, check that the review has been applied to the correct child. Request an explanation of any recovery notice before making a payment, including the child named, the months counted and the original order relied on. Keep the explanation with the payment record for that child."
+        ]
+      }
+    ],
+    "pa": [
+      {
+        "title": "ਇੱਕ ਪਰਿਵਾਰ ਵਿੱਚ ਦੋ ਬੱਚੇ ਅਤੇ ਸਰਪ੍ਰਸਤ",
+        "body": [
+          "ਹਰ ਬੱਚੇ ਲਈ ਵੱਖਰੀ ਸਤਰ ਵਿੱਚ ਜਨਮ ਤਾਰੀਖ਼, ਸੰਭਾਲ ਕਰਨ ਵਾਲੇ ਦਾ ਨਾਂ ਅਤੇ ਮਾਪਿਆਂ ਦੀ ਹਾਲਤ ਲਿਖੋ। ਜੇ ਦਾਦਾ ਜਾਂ ਨਾਨਾ ਦੋ ਬੱਚਿਆਂ ਦੀ ਦੇਖਭਾਲ ਕਰਦਾ ਹੈ ਤਾਂ ਦੋ ਜਨਮ ਸਰਟੀਫਿਕੇਟ ਅਤੇ ਮਾਪਿਆਂ ਵਿੱਚੋਂ ਕਿਸੇ ਇੱਕ ਦੀ ਮੌਤ ਦਾ ਸਾਂਝਾ ਸਰਟੀਫਿਕੇਟ ਹੋ ਸਕਦਾ ਹੈ। ਪੁੱਛੋ ਕਿ ਸਾਂਝਾ ਕਾਗਜ਼ ਦੋਵਾਂ ਨਾਲ ਕਿਵੇਂ ਲਾਉਣਾ ਹੈ ਤੇ ਨੰਬਰ ਵੱਖਰੇ ਮਿਲਣਗੇ ਜਾਂ ਨਹੀਂ।",
+          "ਪਿਤਾ ਦੀ ਮੌਤ ਮਗਰੋਂ ਮਾਂ ਅਰਜ਼ੀ ਦੇ ਰਹੀ ਹੈ ਤਾਂ ਮਾਂ ਦਾ ਪਛਾਣ ਪੱਤਰ ਬਿਨੈਕਾਰ ਬਾਰੇ ਦੱਸਦਾ ਹੈ। ਬੱਚੇ ਦਾ ਜਨਮ ਰਿਕਾਰਡ ਰਿਸ਼ਤਾ ਜੋੜਦਾ ਹੈ ਅਤੇ ਮੌਤ ਦਾ ਸਰਟੀਫਿਕੇਟ ਘਟਨਾ ਦਾ ਸਬੂਤ ਹੈ। ਆਖਰੀ ਦੋ ਕਾਗਜ਼ਾਂ ਉੱਤੇ ਪਿਤਾ ਦਾ ਨਾਂ ਮਿਲਾਓ। ਜੇ ਇੱਕ ਉੱਤੇ ਅਧੂਰਾ ਨਾਂ ਹੈ ਤਾਂ ਹੋਰ ਕਿਹੜੇ ਸਬੂਤ ਨਾਲ ਰਿਸ਼ਤਾ ਸਾਬਤ ਹੋ ਸਕਦਾ ਹੈ, ਇਹ ਪੁੱਛੋ।"
+        ]
+      },
+      {
+        "title": "ਜਦੋਂ ਮਾਪਿਆਂ ਵਿੱਚੋਂ ਕਿਸੇ ਦੀ ਦਿਵਿਆਂਗਤਾ ਹੋਵੇ",
+        "body": [
+          "ਜਿਸ ਵਿਅਕਤੀ ਦੀ ਜਾਂਚ ਹੋਈ ਹੈ ਉਸ ਦਾ ਨਾਂ ਵੇਖੋ। ਜੇ ਬੱਚਾ ਦਿਵਿਆਂਗ ਮਾਪੇ ਉੱਤੇ ਨਿਰਭਰ ਹੈ ਤਾਂ ਉਸ ਮਾਪੇ ਦਾ ਸਰਟੀਫਿਕੇਟ ਵੇਖਣਾ ਪਵੇਗਾ। ਬੱਚੇ ਦੇ ਆਪਣੇ ਨਾਂ ਦਾ ਸਰਟੀਫਿਕੇਟ ਵੱਖਰੀ ਗੱਲ ਦੱਸਦਾ ਹੈ। ਪੁੱਛੋ ਕਿ ਕਿਸ ਦੀ ਜਾਂਚ ਅਤੇ ਕਿਹੜੀ ਮਿਆਦ ਵਾਲਾ ਸਬੂਤ ਚਾਹੀਦਾ ਹੈ। ਦਵਾਈ ਦੀ ਪਰਚੀ ਉੱਤੇ ਡਾਕਟਰੀ ਬੋਰਡ ਦਾ ਫ਼ੈਸਲਾ ਹੋਣਾ ਜ਼ਰੂਰੀ ਨਹੀਂ।",
+          "ਜੇ ਮਾਪੇ ਸਫ਼ਰ ਨਹੀਂ ਕਰ ਸਕਦੇ ਤਾਂ ਸੇਵਾ ਕੇਂਦਰ ਨੂੰ ਪਹਿਲਾਂ ਦੱਸੋ। ਪੁੱਛੋ ਕਿ ਕਾਗਜ਼ ਕੌਣ ਦੇ ਸਕਦਾ ਹੈ, ਅਸਲ ਕਿਹੜਾ ਵਿਖਾਉਣਾ ਹੈ ਅਤੇ ਬਾਅਦ ਦੀ ਪੜਤਾਲ ਲਈ ਕਿਸ ਦਾ ਆਉਣਾ ਜ਼ਰੂਰੀ ਹੈ। ਸਵਾਰੀ ਦਾ ਪ੍ਰਬੰਧ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਇਹ ਗੱਲ ਪੱਕੀ ਕਰੋ।"
+        ]
+      },
+      {
+        "title": "ਇੱਕੋ ਬੱਚੇ ਦੀ ਰਕਮ ਆਈ ਹੈ",
+        "body": [
+          "ਬੈਂਕ ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਦੋਵੇਂ ਮਨਜ਼ੂਰੀਆਂ ਵੇਖੋ। ਕਿਸ ਤਾਰੀਖ਼ ਤੋਂ ਲਾਭ ਲੱਗਿਆ ਹੈ ਅਤੇ ਵੱਡੇ ਬੱਚੇ ਦੀ ਉਮਰ ਕਰਕੇ ਪੜਤਾਲ ਤਾਂ ਨਹੀਂ ਬਣਦੀ, ਇਹ ਪੁੱਛੋ। ਦੋਵੇਂ ਰਕਮਾਂ ਭੇਜੀਆਂ ਗਈਆਂ ਹਨ ਤਾਂ ਵੱਖਰੇ ਨੰਬਰ ਤੇ ਤਾਰੀਖ਼ਾਂ ਲੈ ਕੇ ਬੈਂਕ ਜਾਓ।",
+          "ਜੇ ਪਹਿਲਾਂ ਦਾਦੀ ਸੰਭਾਲ ਕਰਦੀ ਸੀ ਅਤੇ ਹੁਣ ਭੂਆ ਕੋਲ ਬੱਚਾ ਰਹਿੰਦਾ ਹੈ ਤਾਂ ਪੁਰਾਣਾ ਨੰਬਰ ਦੱਸ ਕੇ ਤਬਦੀਲੀ ਦਰਜ ਕਰਵਾਉਣ ਦਾ ਤਰੀਕਾ ਪੁੱਛੋ। ਅਗਲੀ ਚਿੱਠੀ ਕਿੱਥੇ ਆਵੇਗੀ ਅਤੇ ਪੁਰਾਣਾ ਖਾਤਾ ਚੱਲੇਗਾ ਜਾਂ ਨਹੀਂ, ਇਹ ਵੀ ਪੁੱਛੋ। ਬੱਚੇ ਦਾ ਜਨਮ ਰਿਕਾਰਡ ਜਨਤਕ ਗਰੁੱਪ ਵਿੱਚ ਨਾ ਪਾਓ।"
+        ]
+      },
+      {
+        "title": "ਬੱਚੇ ਦੇ ਸਕੂਲ ਅਤੇ ਜਨਮ ਰਿਕਾਰਡ ਵਿੱਚ ਨਾਂ ਵੱਖਰਾ ਹੈ",
+        "body": [
+          "ਮਿਸਾਲ ਵਜੋਂ ਜਨਮ ਵੇਲੇ ਬੱਚੀ ਦਾ ਨਾਂ ਦਰਜ ਨਹੀਂ ਹੋਇਆ ਸੀ ਤੇ ਸਰਟੀਫਿਕੇਟ ਉੱਤੇ ਸਿਰਫ਼ ਮਾਤਾ ਪਿਤਾ ਦੇ ਨਾਂ ਹਨ। ਸਕੂਲ ਵਿੱਚ ਦਾਖ਼ਲੇ ਵੇਲੇ ਪੂਰਾ ਨਾਂ ਲਿਖਿਆ ਗਿਆ। ਪੈਨਸ਼ਨ ਦੀ ਪੜਤਾਲ ਵੇਲੇ ਦੋਵੇਂ ਕਾਗਜ਼ ਇਕੱਠੇ ਲੈ ਕੇ ਜਾਓ। ਪੁੱਛੋ ਕਿ ਜਨਮ ਦੇ ਰਿਕਾਰਡ ਵਿੱਚ ਨਾਂ ਦਰਜ ਕਰਵਾਉਣਾ ਪਵੇਗਾ ਜਾਂ ਕਿਸੇ ਹੋਰ ਮੰਨੇ ਹੋਏ ਕਾਗਜ਼ ਨਾਲ ਪਛਾਣ ਮਿਲ ਸਕਦੀ ਹੈ। ਜੇ ਨਵੀਂ ਕਾਪੀ ਬਣਦੀ ਹੈ ਤਾਂ ਉਸ ਉੱਤੇ ਪੁਰਾਣਾ ਜਨਮ ਨੰਬਰ ਮਿਲਾਓ।",
+          "ਮਾਪਿਆਂ ਵਿੱਚੋਂ ਕਿਸੇ ਦੀ ਮੌਤ ਵੇਲੇ ਬੱਚਾ ਬਹੁਤ ਛੋਟਾ ਸੀ ਤਾਂ ਘਰ ਦੇ ਵੱਡਿਆਂ ਕੋਲ ਪੁਰਾਣੇ ਕਾਗਜ਼ ਹੋ ਸਕਦੇ ਹਨ। ਜਿਸ ਰਿਸ਼ਤੇਦਾਰ ਨੇ ਪਹਿਲਾਂ ਕਾਗਜ਼ ਦਿੱਤੇ ਸਨ ਉਸ ਤੋਂ ਪਿੰਡ ਦਾ ਨਾਂ ਅਤੇ ਦਫ਼ਤਰ ਪੁੱਛੋ। ਜੇ ਪੁਰਾਣੇ ਪਿੰਡ ਦੀ ਸੂਚੀ ਵਿੱਚ ਬੱਚੇ ਦੀ ਐਂਟਰੀ ਮਿਲਦੀ ਹੈ ਤਾਂ ਉਸ ਦੀ ਹਾਲਤ ਪਤਾ ਕਰੋ। ਨਵੇਂ ਪਿੰਡ ਵਿੱਚ ਦੂਜੀ ਅਰਜ਼ੀ ਦੇਣ ਤੋਂ ਪਹਿਲਾਂ ਪੁਰਾਣੀ ਫਾਈਲ ਬਦਲਵਾਉਣ ਦਾ ਤਰੀਕਾ ਸਮਝੋ।"
+        ]
+      },
+      {
+        "title": "ਸਰਪ੍ਰਸਤ ਬਦਲਣ ਵੇਲੇ ਬੈਂਕ ਦੀ ਪੜਤਾਲ",
+        "body": [
+          "ਦਾਦੀ ਦੇ ਨਾਲ ਬੱਚੇ ਦਾ ਖਾਤਾ ਚੱਲਦਾ ਸੀ ਤੇ ਹੁਣ ਬੱਚਾ ਮਾਸੀ ਕੋਲ ਰਹਿੰਦਾ ਹੈ। ਇਸ ਮਿਸਾਲ ਵਿੱਚ ਬੱਚੇ ਨੂੰ ਘਰ ਰੱਖਣ ਵਾਲਾ ਜੀਅ, ਸਕੂਲ ਵਿੱਚ ਦਸਤਖ਼ਤ ਕਰਨ ਵਾਲਾ ਜੀਅ ਤੇ ਬੈਂਕ ਵਿੱਚ ਖਾਤਾ ਚਲਾਉਣ ਦਾ ਹੱਕ ਰੱਖਣ ਵਾਲਾ ਜੀਅ ਵੱਖਰੇ ਹੋ ਸਕਦੇ ਹਨ। ਬੈਂਕ ਨੂੰ ਦੱਸੋ ਕਿ ਮੌਜੂਦਾ ਖਾਤਾ ਕਿਸ ਦੇ ਨਾਂ ਹੈ ਤੇ ਹੁਣ ਕੀ ਬਦਲਿਆ ਹੈ। ਫਿਰ ਪੈਨਸ਼ਨ ਦਫ਼ਤਰ ਤੋਂ ਪੁੱਛੋ ਕਿ ਜਦੋਂ ਤੱਕ ਬੈਂਕ ਦੀ ਕਾਰਵਾਈ ਪੂਰੀ ਹੁੰਦੀ ਹੈ, ਫਾਈਲ ਵਿੱਚ ਕਿਹੜਾ ਪਤਾ ਅਤੇ ਫੋਨ ਨੰਬਰ ਰੱਖਿਆ ਜਾਵੇ।",
+          "ਜੇ ਬੱਚਾ ਕੁਝ ਮਹੀਨਿਆਂ ਲਈ ਹੀ ਰਿਸ਼ਤੇਦਾਰ ਕੋਲ ਰਹਿ ਰਿਹਾ ਹੈ ਤਾਂ ਇਹ ਗੱਲ ਸਾਫ਼ ਦੱਸੋ। ਛੁੱਟੀਆਂ ਕੱਟਣ ਵਾਲਾ ਪਤਾ ਪੱਕਾ ਪਤਾ ਸਮਝ ਕੇ ਦਰਜ ਹੋਣ ਨਾਲ ਪੜਤਾਲ ਦੀ ਚਿੱਠੀ ਗ਼ਲਤ ਥਾਂ ਜਾ ਸਕਦੀ ਹੈ। ਜੇ ਪੱਕਾ ਪਤਾ ਬਦਲ ਗਿਆ ਹੈ ਤਾਂ ਪੁਰਾਣਾ ਤੇ ਨਵਾਂ ਪਤਾ ਤਾਰੀਖ਼ ਸਮੇਤ ਲਿਖੋ। ਦਫ਼ਤਰ ਤੋਂ ਪਤਾ ਕਰੋ ਕਿ ਘਰ ਦੀ ਪੜਤਾਲ ਕਿਹੜੇ ਪਿੰਡ ਵਿੱਚ ਕਰਵਾਈ ਜਾਵੇਗੀ।"
+        ]
+      },
+      {
+        "title": "ਉਮਰ ਦੀ ਪੜਤਾਲ ਮਗਰੋਂ ਰਕਮ ਰੁਕ ਜਾਵੇ",
+        "body": [
+          "ਬੱਚੇ ਦੀ ਜਨਮ ਤਾਰੀਖ਼ ਅਤੇ ਪਹਿਲੀ ਮਨਜ਼ੂਰੀ ਦਾ ਕਾਗਜ਼ ਇਕੱਠੇ ਵੇਖੋ। ਦਫ਼ਤਰ ਤੋਂ ਪੁੱਛੋ ਕਿ ਮਨਜ਼ੂਰ ਮਿਆਦ ਕਿਹੜੇ ਮਹੀਨੇ ਤੱਕ ਸੀ। ਜੇ ਬੱਚਾ ਹਾਲੇ ਸਕੂਲ ਜਾਂਦਾ ਹੈ ਤਾਂ ਇਹ ਵੀ ਪੁੱਛੋ ਕਿ ਪੜ੍ਹਾਈ ਦਾ ਤਾਜ਼ਾ ਸਬੂਤ ਲੋੜੀਂਦਾ ਹੈ ਜਾਂ ਉਮਰ ਦੀ ਸ਼ਰਤ ਕਰਕੇ ਮਿਆਦ ਮੁੱਕ ਗਈ ਹੈ। ਪਹਿਲਾਂ ਕਾਰਨ ਸਮਝਣ ਨਾਲ ਸਕੂਲ ਵਿੱਚੋਂ ਬਿਨਾਂ ਲੋੜ ਕਾਗਜ਼ ਕਢਾਉਣ ਦਾ ਸਮਾਂ ਬਚ ਸਕਦਾ ਹੈ।",
+          "ਜੇ ਵੱਧ ਰਕਮ ਵਾਪਸ ਕਰਨ ਬਾਰੇ ਚਿੱਠੀ ਆਈ ਹੈ ਤਾਂ ਉਸ ਉੱਤੇ ਬੱਚੇ ਦਾ ਨਾਂ, ਗਿਣੇ ਗਏ ਮਹੀਨੇ ਅਤੇ ਰਕਮ ਦਾ ਹਿਸਾਬ ਵੇਖੋ। ਦੋ ਬੱਚਿਆਂ ਦੀਆਂ ਕਿਸ਼ਤਾਂ ਇੱਕ ਖਾਤੇ ਵਿੱਚ ਆਉਂਦੀਆਂ ਸਨ ਤਾਂ ਦੋਵੇਂ ਮਨਜ਼ੂਰੀਆਂ ਨਾਲ ਲੈ ਜਾਓ। ਕਿਹੜੀ ਐਂਟਰੀ ਕਿਸ ਬੱਚੇ ਦੀ ਹੈ, ਦਫ਼ਤਰ ਤੋਂ ਵੱਖਰੀ ਲਿਖਵਾ ਕੇ ਮਿਲਾਓ। ਅਣਜਾਣ ਵਿਅਕਤੀ ਦੇ ਨਿੱਜੀ ਖਾਤੇ ਵਿੱਚ ਪੈਸੇ ਭੇਜਣ ਤੋਂ ਪਹਿਲਾਂ ਸਬੰਧਤ ਵਿਭਾਗ ਤੋਂ ਚਿੱਠੀ ਦੀ ਪੁਸ਼ਟੀ ਕਰਵਾਓ।",
+          "ਜੇ ਇਕੱਲੇ ਸਰਪ੍ਰਸਤ ਲਈ ਦੋਵਾਂ ਬੱਚਿਆਂ ਨਾਲ ਸਫ਼ਰ ਕਰਨਾ ਔਖਾ ਹੈ ਤਾਂ ਕੇਂਦਰ ਤੋਂ ਪੁੱਛੋ ਕਿ ਕੀ ਦੋਵੇਂ ਫਾਈਲਾਂ ਦੀ ਪੜਤਾਲ ਇੱਕੋ ਦਿਨ ਹੋ ਸਕਦੀ ਹੈ। ਬੱਚਿਆਂ ਨੂੰ ਸਕੂਲੋਂ ਛੁੱਟੀ ਦਿਵਾਉਣ ਤੋਂ ਪਹਿਲਾਂ ਉਨ੍ਹਾਂ ਦੀ ਹਾਜ਼ਰੀ ਦੀ ਲੋੜ ਪੱਕੀ ਕਰੋ।",
+          "ਜੇ ਦੋਵਾਂ ਬੱਚਿਆਂ ਦੇ ਸਕੂਲ ਵੱਖਰੇ ਹਨ ਤਾਂ ਦੋਵਾਂ ਨੂੰ ਵੱਖਰਾ ਸੁਨੇਹਾ ਦਿਓ ਕਿ ਕਿਹੜੀ ਤਾਰੀਖ਼ ਨੂੰ ਪੜਤਾਲ ਹੈ। ਜੇ ਸਕੂਲ ਤੋਂ ਕੋਈ ਖ਼ਾਸ ਤਸਦੀਕ ਚਾਹੀਦੀ ਹੈ ਤਾਂ ਦਫ਼ਤਰ ਤੋਂ ਉਸ ਦੇ ਸ਼ਬਦ ਲਿਖਵਾ ਲਵੋ ਤਾਂ ਜੋ ਸਹੀ ਸਬੂਤ ਪਹਿਲੀ ਵਾਰ ਹੀ ਬਣ ਜਾਵੇ।"
+        ]
+      }
+    ],
+    "link": {
+      "en": "A surviving mother may also need to check her own position under",
+      "pa": "ਮਾਂ ਆਪਣੇ ਲਈ ਇਹ ਸਕੀਮ ਵੀ ਵੇਖ ਸਕਦੀ ਹੈ"
+    }
+  },
+  "national-family-benefit-scheme-punjab": {
+    "related": "dependent-children-pension-punjab",
+    "en": [
+      {
+        "title": "Who was the main earner?",
+        "body": [
+          "The name at the top of a household card may belong to an older relative while a younger person paid most of the household bills. Explain what the deceased person earned and which expenses depended on that income. Ask which declaration or verification the local office accepts for informal work. If the family relied on seasonal labour, describe the working season and the support provided between jobs.",
+          "Check the age of the deceased on the date of death. A delayed death registration may show a later issue date. If the recorded age differs from an earlier document, show both to the receiving office and ask which record it will rely on. Ask separately how the household’s below-poverty-line status will be checked if the deceased member has already been removed from the current family record."
+        ]
+      },
+      {
+        "title": "A family member applied in another district",
+        "body": [
+          "Find out whether the other office issued an acknowledgement or only explained the service. Because this is a one-time household claim, disclose the earlier approach and ask where the file is being handled. If a transfer is needed, request the sending date and receiving reference. Keep any recurring widow or child pension requests separate when discussing the missing payment."
+        ]
+      }
+    ],
+    "pa": [
+      {
+        "title": "ਪਰਿਵਾਰ ਦੀ ਮੁੱਖ ਕਮਾਈ ਕਿਸ ਤੋਂ ਸੀ",
+        "body": [
+          "ਪਰਿਵਾਰ ਦੇ ਕਾਰਡ ਉੱਤੇ ਘਰ ਦੇ ਵੱਡੇ ਜੀਅ ਦਾ ਨਾਂ ਹੋ ਸਕਦਾ ਹੈ ਜਦਕਿ ਖ਼ਰਚਾ ਧੀ ਜਾਂ ਪੁੱਤਰ ਦੀ ਕਮਾਈ ਨਾਲ ਚੱਲਦਾ ਸੀ। ਦੱਸੋ ਕਿ ਮ੍ਰਿਤਕ ਕੀ ਕੰਮ ਕਰਦਾ ਸੀ ਤੇ ਕਿਹੜੇ ਖ਼ਰਚੇ ਉਸ ਦੀ ਕਮਾਈ ਵਿੱਚੋਂ ਹੁੰਦੇ ਸਨ। ਦਿਹਾੜੀ ਜਾਂ ਮੌਸਮੀ ਕੰਮ ਲਈ ਕਿਹੜੀ ਘੋਸ਼ਣਾ ਜਾਂ ਪੜਤਾਲ ਮੰਨੀ ਜਾਵੇਗੀ, ਦਫ਼ਤਰ ਤੋਂ ਪੁੱਛੋ।",
+          "ਉਮਰ ਮੌਤ ਵਾਲੇ ਦਿਨ ਦੀ ਵੇਖੋ। ਜੇ ਮੌਤ ਦੇਰ ਨਾਲ ਦਰਜ ਹੋਈ ਹੈ ਤਾਂ ਸਰਟੀਫਿਕੇਟ ਦੀ ਤਾਰੀਖ਼ ਬਾਅਦ ਦੀ ਹੋਵੇਗੀ। ਉਮਰ ਵੱਖਰੀ ਲਿਖੀ ਹੋਵੇ ਤਾਂ ਦੋਵੇਂ ਸਬੂਤ ਵਿਖਾਓ। ਜੇ ਮ੍ਰਿਤਕ ਦਾ ਨਾਂ ਪਰਿਵਾਰਕ ਸੂਚੀ ਵਿੱਚੋਂ ਕੱਟਿਆ ਜਾ ਚੁੱਕਾ ਹੈ ਤਾਂ ਗ਼ਰੀਬੀ ਰੇਖਾ ਹੇਠਲੇ ਪਰਿਵਾਰ ਦੀ ਪੜਤਾਲ ਲਈ ਕਿਹੜਾ ਪੁਰਾਣਾ ਰਿਕਾਰਡ ਲੋੜੀਂਦਾ ਹੈ, ਇਹ ਵੀ ਪੁੱਛੋ।"
+        ]
+      },
+      {
+        "title": "ਦੂਜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਅਰਜ਼ੀ ਦਿੱਤੀ ਸੀ",
+        "body": [
+          "ਪਹਿਲੇ ਜ਼ਿਲ੍ਹੇ ਤੋਂ ਰਸੀਦ ਮਿਲੀ ਸੀ ਜਾਂ ਸਿਰਫ਼ ਜਾਣਕਾਰੀ ਲਈ ਸੀ, ਇਹ ਪਤਾ ਕਰੋ। ਇਹ ਪਰਿਵਾਰ ਦੀ ਇੱਕ ਵਾਰ ਵਾਲੀ ਮਦਦ ਹੈ। ਪੁਰਾਣੀ ਅਰਜ਼ੀ ਬਾਰੇ ਦੱਸ ਕੇ ਪੁੱਛੋ ਕਿ ਫਾਈਲ ਕਿੱਥੇ ਹੈ। ਫਾਈਲ ਭੇਜੀ ਗਈ ਹੈ ਤਾਂ ਭੇਜਣ ਦੀ ਤਾਰੀਖ਼ ਅਤੇ ਮਿਲਣ ਦਾ ਨੰਬਰ ਲਵੋ। ਵਿਧਵਾ ਜਾਂ ਬੱਚਿਆਂ ਦੀ ਮਹੀਨਾਵਾਰ ਪੈਨਸ਼ਨ ਦੀ ਰਸੀਦ ਵੱਖ ਰੱਖੋ।"
+        ]
+      },
+      {
+        "title": "ਕਮਾਈ ਦਾ ਪੱਕਾ ਵੇਤਨ ਪੱਤਰ ਨਾ ਹੋਵੇ ਤਾਂ ਕੀ ਦੱਸੀਏ",
+        "body": [
+          "ਮੰਨ ਲਓ ਪਰਿਵਾਰ ਦੀ ਮੁੱਖ ਕਮਾਈ ਖੇਤਾਂ ਵਿੱਚ ਕੰਮ ਕਰਨ ਵਾਲੀ ਔਰਤ ਦੀ ਦਿਹਾੜੀ ਤੋਂ ਹੁੰਦੀ ਸੀ। ਉਸ ਦੇ ਪਤੀ ਨੂੰ ਕਦੇ ਕਦਾਈਂ ਮਜ਼ਦੂਰੀ ਮਿਲਦੀ ਸੀ। ਰਾਸ਼ਨ ਕਾਰਡ ਉੱਤੇ ਮੁਖੀ ਦਾ ਨਾਂ ਪਤੀ ਦਾ ਹੈ। ਅਜਿਹੇ ਮਾਮਲੇ ਵਿੱਚ ਘਰ ਦਾ ਖ਼ਰਚਾ ਅਸਲ ਵਿੱਚ ਕਿਸ ਦੀ ਕਮਾਈ ਨਾਲ ਚੱਲਦਾ ਸੀ, ਇਹ ਗੱਲ ਸਮਝਾਉਣੀ ਪਵੇਗੀ। ਸਾਲ ਵਿੱਚ ਕਿਹੜੇ ਮਹੀਨੇ ਕੰਮ ਮਿਲਦਾ ਸੀ, ਰੋਜ਼ ਦੇ ਖ਼ਰਚੇ ਕੌਣ ਕਰਦਾ ਸੀ ਅਤੇ ਘਰ ਦੇ ਕਿੰਨੇ ਜੀਅ ਉਸ ਕਮਾਈ ਉੱਤੇ ਨਿਰਭਰ ਸਨ, ਇਹ ਗੱਲਾਂ ਲਿਖ ਲਵੋ।",
+          "ਜੇ ਮਜ਼ਦੂਰੀ ਕਦੇ ਖਾਤੇ ਵਿੱਚ ਆਉਂਦੀ ਸੀ ਤੇ ਕਦੇ ਨਕਦ ਮਿਲਦੀ ਸੀ ਤਾਂ ਦੋਵੇਂ ਤਰੀਕੇ ਦੱਸੋ। ਜਿੰਨੇ ਦਿਨਾਂ ਦਾ ਪੱਕਾ ਹਿਸਾਬ ਹੈ ਉਹ ਵੱਖਰਾ ਲਿਖੋ। ਜਿਹੜੀ ਕਮਾਈ ਦਾ ਕਾਗਜ਼ ਨਹੀਂ ਹੈ ਉਸ ਬਾਰੇ ਸਾਫ਼ ਦੱਸੋ। ਪਿੰਡ ਦੀ ਪੜਤਾਲ, ਕੰਮ ਦੇਣ ਵਾਲੇ ਦਾ ਬਿਆਨ ਜਾਂ ਹੋਰ ਸਬੂਤ ਵਿੱਚੋਂ ਕੀ ਮੰਨਿਆ ਜਾ ਸਕਦਾ ਹੈ ਇਹ ਸਬੰਧਤ ਦਫ਼ਤਰ ਤੋਂ ਪੁੱਛੋ। ਆਪਣੇ ਅੰਦਾਜ਼ੇ ਨੂੰ ਪੱਕੀ ਤਨਖ਼ਾਹ ਵਜੋਂ ਦਰਜ ਨਾ ਕਰੋ।"
+        ]
+      },
+      {
+        "title": "ਮੌਤ ਦੀ ਤਾਰੀਖ਼ ਅਤੇ ਉਮਰ ਦਾ ਮੇਲ",
+        "body": [
+          "ਕਈ ਵਾਰ ਮੌਤ ਦੇ ਸਰਟੀਫਿਕੇਟ ਉੱਤੇ ਸਿਰਫ਼ ਉਮਰ ਲਿਖੀ ਹੁੰਦੀ ਹੈ ਜਦਕਿ ਪੁਰਾਣੇ ਪਛਾਣ ਪੱਤਰ ਉੱਤੇ ਪੂਰੀ ਜਨਮ ਤਾਰੀਖ਼ ਹੁੰਦੀ ਹੈ। ਮੌਤ ਵੇਲੇ ਉਸ ਸਾਲ ਦਾ ਜਨਮ ਦਿਨ ਲੰਘ ਚੁੱਕਾ ਸੀ ਜਾਂ ਹਾਲੇ ਆਉਣਾ ਸੀ, ਇਹ ਮਿਲਾਓ। ਸਿਰਫ਼ ਮੌਤ ਵਾਲੇ ਸਾਲ ਵਿੱਚੋਂ ਜਨਮ ਦਾ ਸਾਲ ਘਟਾਉਣ ਨਾਲ ਇੱਕ ਸਾਲ ਦਾ ਫ਼ਰਕ ਪੈ ਸਕਦਾ ਹੈ। ਜੇ ਉਮਰ ਹੱਦ ਦੇ ਨੇੜੇ ਸੀ ਤਾਂ ਕਿਸ ਸਬੂਤ ਉੱਤੇ ਫ਼ੈਸਲਾ ਕੀਤਾ ਜਾਵੇਗਾ, ਇਹ ਪੁੱਛਣਾ ਖ਼ਾਸ ਜ਼ਰੂਰੀ ਹੈ।",
+          "ਜੇ ਹਸਪਤਾਲ ਦੀ ਪਰਚੀ ਉੱਤੇ ਇੱਕ ਤਾਰੀਖ਼ ਹੈ ਤੇ ਰਜਿਸਟਰਾਰ ਦੀ ਕਾਪੀ ਉੱਤੇ ਦੂਜੀ ਤਾਂ ਪਹਿਲਾਂ ਦੋਵੇਂ ਸਿਰਲੇਖ ਪੜ੍ਹੋ। ਹਸਪਤਾਲ ਵਿੱਚ ਦਾਖ਼ਲੇ ਦਾ ਦਿਨ, ਮੌਤ ਦਾ ਦਿਨ ਅਤੇ ਮੌਤ ਦਰਜ ਕਰਨ ਦਾ ਦਿਨ ਵੱਖਰੇ ਹੋ ਸਕਦੇ ਹਨ। ਜੇ ਦੋਵਾਂ ਉੱਤੇ ਮੌਤ ਦਾ ਦਿਨ ਹੀ ਵੱਖਰਾ ਲਿਖਿਆ ਹੈ ਤਾਂ ਰਜਿਸਟਰਾਰ ਕੋਲ ਰਿਕਾਰਡ ਦੀ ਜਾਂਚ ਲਈ ਪੁੱਛੋ। ਸੁਧਾਰ ਦੀ ਬੇਨਤੀ ਕੀਤੀ ਹੈ ਤਾਂ ਉਸ ਦੀ ਰਸੀਦ ਲੈ ਕੇ ਭਲਾਈ ਦਫ਼ਤਰ ਤੋਂ ਮਿਆਦ ਬਾਰੇ ਵੀ ਪਤਾ ਕਰੋ।"
+        ]
+      },
+      {
+        "title": "ਪਰਿਵਾਰਕ ਸੂਚੀ ਵਿੱਚੋਂ ਨਾਂ ਕੱਟਿਆ ਗਿਆ ਹੈ",
+        "body": [
+          "ਜੇ ਰਾਸ਼ਨ ਦੀ ਸੂਚੀ ਨਵੀਂ ਬਣ ਚੁੱਕੀ ਹੈ ਤਾਂ ਪੁਰਾਣੀ ਤੇ ਨਵੀਂ ਕਾਪੀ ਦੀਆਂ ਤਾਰੀਖ਼ਾਂ ਲਿਖੋ। ਮ੍ਰਿਤਕ ਦਾ ਨਾਂ ਪੁਰਾਣੀ ਸੂਚੀ ਵਿੱਚ ਸੀ ਤਾਂ ਉਸ ਦਾ ਮੈਂਬਰ ਨੰਬਰ ਵੀ ਲੱਭੋ। ਪੁੱਛੋ ਕਿ ਮੌਤ ਵਾਲੇ ਦਿਨ ਪਰਿਵਾਰ ਦੀ ਹਾਲਤ ਵੇਖਣ ਲਈ ਕਿਹੜੀ ਸਰਕਾਰੀ ਸੂਚੀ ਵਰਤੀ ਜਾਵੇਗੀ। ਰਾਸ਼ਨ ਮਿਲਣ ਦੀ ਪਰਚੀ ਨੂੰ ਆਪਣੇ ਆਪ ਇਸ ਸਕੀਮ ਲਈ ਗ਼ਰੀਬੀ ਰੇਖਾ ਹੇਠ ਹੋਣ ਦਾ ਪੱਕਾ ਫ਼ੈਸਲਾ ਨਾ ਸਮਝੋ।",
+          "ਜੇ ਪਰਿਵਾਰ ਵੰਡਿਆ ਗਿਆ ਹੈ ਤਾਂ ਵੰਡ ਦਾ ਦਿਨ ਅਤੇ ਵੱਖਰੇ ਹੋਏ ਮੈਂਬਰਾਂ ਦਾ ਵੇਰਵਾ ਦੱਸੋ। ਮੌਤ ਤੋਂ ਪਹਿਲਾਂ ਇਕੱਠੇ ਰਹਿੰਦੇ ਸੀ ਜਾਂ ਬਾਅਦ ਵਿੱਚ ਘਰ ਬਦਲਿਆ, ਇਹ ਗੱਲ ਪੜਤਾਲ ਵਿੱਚ ਕੰਮ ਆ ਸਕਦੀ ਹੈ। ਜੇ ਭੈਣ ਤੇ ਭਰਾ ਦੋਵਾਂ ਨੇ ਵੱਖਰੇ ਦਫ਼ਤਰਾਂ ਵਿੱਚ ਜਾਣਕਾਰੀ ਲਈ ਹੈ ਤਾਂ ਪਤਾ ਕਰੋ ਕਿ ਅਰਜ਼ੀ ਅਸਲ ਵਿੱਚ ਕਿਸ ਨੇ ਦਿੱਤੀ ਸੀ। ਇੱਕੋ ਘਟਨਾ ਬਾਰੇ ਦੋ ਫਾਈਲਾਂ ਬਣ ਗਈਆਂ ਹਨ ਤਾਂ ਦੋਵੇਂ ਨੰਬਰ ਦੱਸ ਕੇ ਲਿਖਤੀ ਹਦਾਇਤ ਲਵੋ।"
+        ]
+      },
+      {
+        "title": "ਇੱਕ ਵਾਰ ਮਿਲਣ ਵਾਲੀ ਮਦਦ ਦਾ ਪਤਾ",
+        "body": [
+          "ਪਰਿਵਾਰ ਨੂੰ ਮਹੀਨਾਵਾਰ ਪੈਨਸ਼ਨ ਵੀ ਆਉਂਦੀ ਹੈ ਤਾਂ ਖਾਤੇ ਦੀ ਵੱਡੀ ਐਂਟਰੀ ਵੇਖ ਕੇ ਇਹ ਨਾ ਮੰਨੋ ਕਿ ਪਰਿਵਾਰਕ ਲਾਭ ਮਿਲ ਗਿਆ ਹੈ। ਕਈ ਮਹੀਨਿਆਂ ਦੀ ਪੈਨਸ਼ਨ ਇਕੱਠੀ ਵੀ ਆ ਸਕਦੀ ਹੈ। ਮਨਜ਼ੂਰੀ ਦੇ ਪੱਤਰ ਉੱਤੇ ਸਕੀਮ ਦਾ ਨਾਂ, ਰਕਮ ਅਤੇ ਜਿਸ ਜੀਅ ਦੇ ਖਾਤੇ ਵਿੱਚ ਪੈਸੇ ਭੇਜਣੇ ਹਨ ਉਸ ਦਾ ਨਾਂ ਮਿਲਾਓ। ਜੇ ਖਾਤਾ ਉਸ ਵਿਅਕਤੀ ਦਾ ਨਿਕਲੇ ਜੋ ਹੁਣ ਜੀਵਿਤ ਨਹੀਂ ਤਾਂ ਦਫ਼ਤਰ ਨੂੰ ਤੁਰੰਤ ਦੱਸੋ ਅਤੇ ਸਹੀ ਲਾਭਪਾਤਰੀ ਦਰਜ ਕਰਨ ਦਾ ਤਰੀਕਾ ਪੁੱਛੋ।",
+          "ਰਕਮ ਆ ਜਾਣ ਉੱਤੇ ਬੈਂਕ ਦੀ ਐਂਟਰੀ ਅਤੇ ਮਨਜ਼ੂਰੀ ਦਾ ਕਾਗਜ਼ ਇਕੱਠੇ ਰੱਖੋ। ਜੇ ਬਾਅਦ ਵਿੱਚ ਉਸੇ ਘਟਨਾ ਲਈ ਹੋਰ ਅਰਜ਼ੀ ਬਾਰੇ ਪੁੱਛਿਆ ਜਾਵੇ ਤਾਂ ਪਹਿਲੀ ਮਨਜ਼ੂਰੀ ਦੀ ਤਾਰੀਖ਼ ਅਤੇ ਹਵਾਲਾ ਦੱਸ ਸਕੋਗੇ।",
+          "ਮਹੀਨਾਵਾਰ ਪੈਨਸ਼ਨ ਦੀ ਫਾਈਲ ਵਿੱਚ ਇਸ ਰਕਮ ਬਾਰੇ ਕੋਈ ਸਵਾਲ ਆਵੇ ਤਾਂ ਇੱਕ ਵਾਰ ਮਿਲੀ ਮਦਦ ਦਾ ਹੁਕਮ ਵਿਖਾਉਣਾ ਵੀ ਸੌਖਾ ਹੋਵੇਗਾ।"
+        ]
+      }
+    ],
+    "link": {
+      "en": "If the family includes dependent children, compare",
+      "pa": "ਜੇ ਘਰ ਵਿੱਚ ਆਸ਼ਰਿਤ ਬੱਚੇ ਹਨ ਤਾਂ ਵੇਖੋ"
+    }
+  },
+  "construction-worker-shagun-scheme-punjab": {
+    "related": "aashirwad-scheme-punjab",
+    "en": [
+      {
+        "title": "Whose registration supports Form 35?",
+        "body": [
+          "Establish whether the bride is herself a registered worker or the daughter of one. Write the worker’s name and Board number on one line and the bride’s name and relationship on another. Where both parents are registered, disclose both records and ask which one should support the marriage. Two active registrations do not establish entitlement to two payments for the same event.",
+          "For a second daughter’s marriage, retrieve any earlier sanction letter. The Board may need to distinguish an earlier claim for her sister from a previous application for this bride. Compare dates of birth and marriage dates. If the sisters have similar names, point out the difference on the supporting records before the operator selects a family member."
+        ]
+      },
+      {
+        "title": "Marriage registration is still pending",
+        "body": [
+          "Prepare a timeline using the ceremony date, the date you applied to register the marriage and the expected certificate date. Ask the Board which date controls the claim period and how to lodge a timely request if the certificate has not arrived. A registration appointment slip can help explain a delay. Only the Board can say whether it will accept that slip for a particular purpose.",
+          "The photograph of the bride and a photograph of the marriage illustrate different things. Check which picture the form requests in each place. If an objection mentions the ceremony, ask whether the issue is identification, date or local confirmation. Sending a second portrait is unlikely to resolve a request about evidence of the marriage itself."
+        ]
+      },
+      {
+        "title": "Payment delayed after renewal",
+        "body": [
+          "Compare the contribution period with the date of the wedding. The card shown today may have been renewed after a gap. Ask the Board to confirm which membership period it used and whether the earlier contributions were linked to the same registration. If a worker changed districts, supply the older record number as well as the new receipt.",
+          "If a separate marriage assistance request was made through the welfare department, take its acknowledgement too. Tell the Board whether it is pending, rejected or paid. Request a decision on overlapping benefits before signing any declaration about previous help. Record which application must be withdrawn or corrected if the office identifies a conflict, and obtain confirmation when that change is processed."
+        ]
+      },
+      {
+        "title": "The registration is in an earlier surname",
+        "body": [
+          "A woman who registered as a worker before marriage may still have her maiden name on the labour card while her bank account has been updated. Write down the name on the worker register, the marriage entry and the account. Ask the Board which name appears on the claim sent for verification. If it matches the old register, find out whether the register must be amended before the payment instruction can be changed.",
+          "An earlier surname is also relevant when a daughter’s birth certificate names her mother differently from the current membership record. Show the sequence of records to the office and ask which document establishes the relationship. A photograph can help identify a person but cannot explain a change in a legal name by itself.",
+          "Once the office acknowledges the link, ask whether the correction is visible on the marriage application as well as the worker profile. A profile corrected after filing may leave an older copy attached to the pending claim. Request confirmation against the actual Form 35 reference."
+        ]
+      }
+    ],
+    "pa": [
+      {
+        "title": "ਫਾਰਮ 35 ਵਿੱਚ ਕਿਸ ਦੀ ਮੈਂਬਰਸ਼ਿਪ ਲਿਖਣੀ ਹੈ",
+        "body": [
+          "ਪਹਿਲਾਂ ਵੇਖੋ ਕਿ ਲਾੜੀ ਆਪ ਬੋਰਡ ਦੀ ਮੈਂਬਰ ਹੈ ਜਾਂ ਕਿਸੇ ਮੈਂਬਰ ਦੀ ਧੀ। ਇੱਕ ਸਤਰ ਵਿੱਚ ਕਾਮੇ ਦਾ ਨਾਂ ਤੇ ਬੋਰਡ ਨੰਬਰ ਅਤੇ ਦੂਜੀ ਵਿੱਚ ਲਾੜੀ ਦਾ ਨਾਂ ਤੇ ਰਿਸ਼ਤਾ ਲਿਖੋ। ਜੇ ਮਾਂ ਤੇ ਪਿਤਾ ਦੋਵੇਂ ਮੈਂਬਰ ਹਨ ਤਾਂ ਦੋਵੇਂ ਨੰਬਰ ਦੱਸ ਕੇ ਪੁੱਛੋ ਕਿ ਦਾਅਵਾ ਕਿਸ ਦੇ ਨਾਂ ਉੱਤੇ ਕਰਨਾ ਹੈ। ਦੋ ਕਾਰਡ ਹੋਣ ਨਾਲ ਇੱਕ ਵਿਆਹ ਦੀਆਂ ਦੋ ਰਕਮਾਂ ਮਿਲਣੀਆਂ ਤੈਅ ਨਹੀਂ ਹੁੰਦੀਆਂ।",
+          "ਦੂਜੀ ਧੀ ਦੇ ਵਿਆਹ ਵੇਲੇ ਪਹਿਲੀ ਧੀ ਦੀ ਮਨਜ਼ੂਰੀ ਦਾ ਪੱਤਰ ਲੱਭੋ। ਦੋਵੇਂ ਭੈਣਾਂ ਦੇ ਨਾਂ ਮਿਲਦੇ ਹਨ ਤਾਂ ਜਨਮ ਤੇ ਵਿਆਹ ਦੀਆਂ ਤਾਰੀਖ਼ਾਂ ਦਾ ਫ਼ਰਕ ਫਾਰਮ ਭਰਨ ਤੋਂ ਪਹਿਲਾਂ ਦੱਸੋ। ਇਸ ਤਰ੍ਹਾਂ ਪੁਰਾਣੀ ਰਕਮ ਕਿਸ ਧੀ ਲਈ ਮਿਲੀ ਸੀ, ਉਹ ਸਪਸ਼ਟ ਹੋਵੇਗਾ।"
+        ]
+      },
+      {
+        "title": "ਵਿਆਹ ਦੀ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਬਾਕੀ ਹੈ",
+        "body": [
+          "ਵਿਆਹ ਦਾ ਦਿਨ, ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਲਈ ਅਰਜ਼ੀ ਦੇਣ ਦਾ ਦਿਨ ਅਤੇ ਸਰਟੀਫਿਕੇਟ ਮਿਲਣ ਦੀ ਆਸ ਵਾਲੀ ਤਾਰੀਖ਼ ਲਿਖੋ। ਬੋਰਡ ਤੋਂ ਪੁੱਛੋ ਕਿ ਮਿਆਦ ਕਿੱਥੋਂ ਗਿਣੀ ਜਾਵੇਗੀ। ਮੁਲਾਕਾਤ ਦੀ ਪਰਚੀ ਦੇਰੀ ਸਮਝਾਉਣ ਵਿੱਚ ਮਦਦ ਕਰਦੀ ਹੈ। ਇਸ ਨੂੰ ਫਿਲਹਾਲ ਸਬੂਤ ਵਜੋਂ ਮੰਨਿਆ ਜਾਵੇਗਾ ਜਾਂ ਨਹੀਂ, ਬੋਰਡ ਤੋਂ ਪੁੱਛੋ।",
+          "ਲਾੜੀ ਦੀ ਇਕੱਲੀ ਫੋਟੋ ਤੇ ਵਿਆਹ ਦੀ ਫੋਟੋ ਵੱਖਰੇ ਕੰਮ ਆਉਂਦੀਆਂ ਹਨ। ਜੇ ਇਤਰਾਜ਼ ਵਿਆਹ ਦੀ ਤਸਦੀਕ ਉੱਤੇ ਹੈ ਤਾਂ ਪੁੱਛੋ ਕਿ ਤਾਰੀਖ਼, ਪਛਾਣ ਜਾਂ ਪਿੰਡ ਦੀ ਤਸਦੀਕ ਵਿੱਚੋਂ ਕੀ ਬਾਕੀ ਹੈ। ਇਕੱਲੀ ਫੋਟੋ ਮੁੜ ਦੇਣ ਨਾਲ ਵਿਆਹ ਦਾ ਸਬੂਤ ਪੂਰਾ ਨਹੀਂ ਹੋਵੇਗਾ।"
+        ]
+      },
+      {
+        "title": "ਕਾਰਡ ਨਵਿਆਉਣ ਮਗਰੋਂ ਵੀ ਰਕਮ ਨਹੀਂ ਆਈ",
+        "body": [
+          "ਵਿਆਹ ਵਾਲੀ ਤਾਰੀਖ਼ ਨੂੰ ਚੰਦਾ ਕਦੋਂ ਤੱਕ ਭਰਿਆ ਸੀ ਇਹ ਵੇਖੋ। ਅੱਜ ਦਾ ਕਾਰਡ ਵਿਚਾਲੇ ਵਕਫ਼ਾ ਪੈਣ ਤੋਂ ਬਾਅਦ ਨਵਿਆਇਆ ਹੋ ਸਕਦਾ ਹੈ। ਜ਼ਿਲ੍ਹਾ ਬਦਲਿਆ ਹੈ ਤਾਂ ਪੁਰਾਣਾ ਨੰਬਰ ਤੇ ਨਵੀਂ ਰਸੀਦ ਦੋਵੇਂ ਦੇ ਕੇ ਪੁੱਛੋ ਕਿ ਚੰਦਾ ਇਕੱਠਾ ਦਿਸਦਾ ਹੈ ਜਾਂ ਨਹੀਂ।",
+          "ਜੇ ਭਲਾਈ ਵਿਭਾਗ ਵਿੱਚ ਵੀ ਇਸੇ ਵਿਆਹ ਦੀ ਅਰਜ਼ੀ ਦਿੱਤੀ ਹੈ ਤਾਂ ਉਸ ਦੀ ਰਸੀਦ ਨਾਲ ਲਿਜਾਓ। ਦੱਸੋ ਕਿ ਅਰਜ਼ੀ ਬਾਕੀ ਹੈ, ਰੱਦ ਹੋਈ ਹੈ ਜਾਂ ਰਕਮ ਮਿਲ ਗਈ ਹੈ। ਪਹਿਲਾਂ ਮਿਲੀ ਮਦਦ ਬਾਰੇ ਘੋਸ਼ਣਾ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਦੋਵੇਂ ਸਕੀਮਾਂ ਦੇ ਨਿਯਮ ਪਤਾ ਕਰੋ।"
+        ]
+      },
+      {
+        "title": "ਧੀ ਦਾ ਵਿਆਹ ਦੂਜੇ ਸੂਬੇ ਵਿੱਚ ਹੋਇਆ ਹੈ",
+        "body": [
+          "ਜੇ ਮਜ਼ਦੂਰ ਦੀ ਮੈਂਬਰਸ਼ਿਪ ਪੰਜਾਬ ਵਿੱਚ ਹੈ ਪਰ ਧੀ ਦਾ ਵਿਆਹ ਕਿਸੇ ਹੋਰ ਸੂਬੇ ਵਿੱਚ ਦਰਜ ਹੋਇਆ ਹੈ ਤਾਂ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਵਾਲੀ ਥਾਂ ਅਤੇ ਪੱਕੇ ਪਤੇ ਦਾ ਫ਼ਰਕ ਸਮਝਾਓ। ਪਹਿਲਾਂ ਬੋਰਡ ਦੇ ਦਫ਼ਤਰ ਤੋਂ ਪੁੱਛੋ ਕਿ ਬਾਹਰਲੇ ਸੂਬੇ ਦਾ ਸਰਟੀਫਿਕੇਟ ਕਿਵੇਂ ਜਾਂਚਿਆ ਜਾਵੇਗਾ। ਪਿੰਡ ਦੇ ਸਰਪੰਚ ਤੋਂ ਕਿਹੜੀ ਗੱਲ ਦੀ ਤਸਦੀਕ ਚਾਹੀਦੀ ਹੈ, ਇਹ ਵੀ ਪੁੱਛੋ। ਵਿਆਹ ਕਿੱਥੇ ਹੋਇਆ, ਕਿੱਥੇ ਦਰਜ ਹੋਇਆ ਅਤੇ ਕਾਮਾ ਕਿੱਥੇ ਰਹਿੰਦਾ ਹੈ, ਤਿੰਨਾਂ ਸਵਾਲਾਂ ਦੇ ਜਵਾਬ ਵੱਖਰੇ ਹੋ ਸਕਦੇ ਹਨ।",
+          "ਮਿਸਾਲ ਵਜੋਂ ਧੀ ਦੇ ਪੇਕੇ ਹੁਸ਼ਿਆਰਪੁਰ ਹਨ, ਵਿਆਹ ਜਲੰਧਰ ਵਿੱਚ ਹੋਇਆ ਅਤੇ ਜੋੜੇ ਨੇ ਬਾਅਦ ਵਿੱਚ ਵਿਆਹ ਦੀ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਕਰਵਾਈ। ਜੇ ਫਾਰਮ ਵਿੱਚ ਵਿਆਹ ਵਾਲੀ ਥਾਂ ਪੁੱਛੀ ਹੈ ਤਾਂ ਪੇਕਿਆਂ ਦਾ ਪਤਾ ਲਿਖਣ ਤੋਂ ਪਹਿਲਾਂ ਕਾਗਜ਼ ਵੇਖੋ। ਜੇ ਦਫ਼ਤਰ ਨੂੰ ਪਤੇ ਕਰਕੇ ਇਤਰਾਜ਼ ਹੈ ਤਾਂ ਪੁੱਛੋ ਕਿ ਇਤਰਾਜ਼ ਕਾਮੇ ਦੇ ਪਤੇ ਉੱਤੇ ਹੈ ਜਾਂ ਵਿਆਹ ਵਾਲੀ ਥਾਂ ਉੱਤੇ। ਸਹੀ ਸਵਾਲ ਪੁੱਛਣ ਨਾਲ ਪਤਾ ਲੱਗੇਗਾ ਕਿ ਕਿਹੜੇ ਦਫ਼ਤਰ ਤੋਂ ਸਬੂਤ ਲੈਣਾ ਹੈ।"
+        ]
+      },
+      {
+        "title": "ਲਾੜੀ ਆਪ ਉਸਾਰੀ ਬੋਰਡ ਦੀ ਮੈਂਬਰ ਹੈ",
+        "body": [
+          "ਜੇ ਵਿਆਹ ਤੋਂ ਪਹਿਲਾਂ ਔਰਤ ਨੇ ਆਪਣੇ ਨਾਂ ਉੱਤੇ ਕਾਮੇ ਦਾ ਕਾਰਡ ਬਣਾਇਆ ਸੀ ਤੇ ਹੁਣ ਬੈਂਕ ਵਿੱਚ ਨਾਂ ਬਦਲ ਗਿਆ ਹੈ ਤਾਂ ਤਿੰਨ ਨਾਂ ਨਾਲੋ ਨਾਲ ਲਿਖੋ। ਪਹਿਲਾ ਬੋਰਡ ਦੇ ਰਜਿਸਟਰ ਵਾਲਾ, ਦੂਜਾ ਵਿਆਹ ਦੇ ਸਰਟੀਫਿਕੇਟ ਵਾਲਾ ਤੇ ਤੀਜਾ ਬੈਂਕ ਖਾਤੇ ਵਾਲਾ। ਪਤਾ ਕਰੋ ਕਿ ਅਰਜ਼ੀ ਭਰਨ ਵੇਲੇ ਸਕਰੀਨ ਉੱਤੇ ਕਿਹੜਾ ਨਾਂ ਆਪਣੇ ਆਪ ਆਇਆ ਸੀ। ਜੇ ਪੁਰਾਣਾ ਨਾਂ ਆਇਆ ਸੀ ਤਾਂ ਪੁੱਛੋ ਕਿ ਪਹਿਲਾਂ ਮੈਂਬਰਸ਼ਿਪ ਵਿੱਚ ਸੁਧਾਰ ਹੋਵੇਗਾ ਜਾਂ ਅਰਜ਼ੀ ਵਿੱਚ ਸਬੂਤ ਜੋੜਿਆ ਜਾ ਸਕਦਾ ਹੈ।",
+          "ਜੇ ਕਾਰਡ ਵਿੱਚ ਸੋਧ ਕਰਵਾ ਲਈ ਹੈ ਤਾਂ ਪੁਰਾਣੀ ਅਰਜ਼ੀ ਖੁਲ੍ਹਵਾ ਕੇ ਵੇਖੋ ਕਿ ਉੱਥੇ ਵੀ ਸੋਧ ਦਿਸਦੀ ਹੈ ਜਾਂ ਅਜੇ ਪਹਿਲਾ ਨਾਂ ਹੀ ਹੈ। ਭੁਗਤਾਨ ਪਹਿਲਾਂ ਮੋੜਿਆ ਗਿਆ ਸੀ ਤਾਂ ਬੈਂਕ ਦਾ ਕਾਰਨ ਅਤੇ ਤਾਰੀਖ਼ ਲੈ ਕੇ ਬੋਰਡ ਨਾਲ ਗੱਲ ਕਰੋ। ਨਵੇਂ ਨਾਂ ਨਾਲ ਬਿਲਕੁਲ ਨਵੀਂ ਅਰਜ਼ੀ ਪਾਉਣ ਤੋਂ ਪਹਿਲਾਂ ਪੁੱਛੋ ਕਿ ਪਹਿਲਾ ਦਾਅਵਾ ਕਿਵੇਂ ਨਿਪਟਾਇਆ ਜਾਵੇਗਾ।"
+        ]
+      },
+      {
+        "title": "ਇੱਕ ਵਿਆਹ ਲਈ ਦੋ ਫਾਰਮ ਭਰੇ ਗਏ ਹਨ",
+        "body": [
+          "ਮੁਮਕਿਨ ਹੈ ਕਿ ਪਿਤਾ ਨੇ ਲੇਬਰ ਬੋਰਡ ਵਿੱਚ ਸ਼ਗਨ ਦਾ ਫਾਰਮ ਭਰਿਆ ਹੋਵੇ ਅਤੇ ਧੀ ਨੇ ਕਿਸੇ ਕੇਂਦਰ ਤੋਂ ਆਸ਼ੀਰਵਾਦ ਦੀ ਅਰਜ਼ੀ ਦੇ ਦਿੱਤੀ ਹੋਵੇ। ਪਹਿਲਾਂ ਰਸੀਦਾਂ ਦੇ ਸਿਰਲੇਖ ਵੇਖੋ। ਦੋਵੇਂ ਨੰਬਰ ਇੱਕ ਕਾਗਜ਼ ਉੱਤੇ ਲਿਖੋ ਤੇ ਹਰ ਨੰਬਰ ਅੱਗੇ ਤਾਰੀਖ਼ ਅਤੇ ਅਰਜ਼ੀ ਦੀ ਮੌਜੂਦਾ ਸਥਿਤੀ ਲਿਖੋ। ਜੇ ਇੱਕ ਦੀ ਰਕਮ ਆ ਗਈ ਹੈ ਤਾਂ ਦੂਜੇ ਦਫ਼ਤਰ ਨੂੰ ਉਸ ਦੀ ਤਾਰੀਖ਼ ਅਤੇ ਰਕਮ ਜ਼ਰੂਰ ਦੱਸੋ।",
+          "ਜੇ ਇੱਕ ਅਰਜ਼ੀ ਵਾਪਸ ਲੈਣ ਲਈ ਕਿਹਾ ਜਾਂਦਾ ਹੈ ਤਾਂ ਪਹਿਲਾਂ ਪੁੱਛੋ ਕਿ ਕਿਹੜੀ ਸ਼ਰਤ ਕਰਕੇ ਅਜਿਹਾ ਕਰਨਾ ਹੈ ਅਤੇ ਬਾਕੀ ਅਰਜ਼ੀ ਉੱਤੇ ਇਸ ਦਾ ਕੀ ਅਸਰ ਪਵੇਗਾ। ਵਾਪਸ ਲੈਣ ਦੀ ਬੇਨਤੀ ਉੱਤੇ ਸਕੀਮ ਦਾ ਪੂਰਾ ਨਾਂ ਅਤੇ ਸਹੀ ਨੰਬਰ ਲਿਖੋ। ਜਮ੍ਹਾਂ ਹੋਣ ਦੀ ਰਸੀਦ ਰੱਖੋ ਤਾਂ ਜੋ ਬਾਅਦ ਵਿੱਚ ਦੋਹਰੇ ਦਾਅਵੇ ਦਾ ਸਵਾਲ ਆਉਣ ਵੇਲੇ ਜਵਾਬ ਦਿੱਤਾ ਜਾ ਸਕੇ।",
+          "ਜੇ ਦੋਵਾਂ ਫਾਰਮਾਂ ਵਿੱਚੋਂ ਇੱਕ ਸਿਰਫ਼ ਮੋਬਾਈਲ ਵਿੱਚ ਸੰਭਾਲੀ ਕਾਪੀ ਹੈ ਅਤੇ ਉਸ ਦਾ ਕੋਈ ਜਮ੍ਹਾਂ ਨੰਬਰ ਨਹੀਂ ਹੈ ਤਾਂ ਫਾਰਮ ਭਰਨ ਵਾਲੇ ਕੇਂਦਰ ਤੋਂ ਪੁੱਛੋ ਕਿ ਉਹ ਕਾਪੀ ਵਿਭਾਗ ਨੂੰ ਭੇਜੀ ਵੀ ਸੀ ਜਾਂ ਨਹੀਂ। ਕਈ ਵਾਰ ਤਿਆਰੀ ਵਾਲੇ ਕਾਗਜ਼ ਨੂੰ ਪਰਿਵਾਰ ਅਰਜ਼ੀ ਸਮਝ ਲੈਂਦਾ ਹੈ।",
+          "ਜੇ ਧੀ ਦਾ ਵਿਆਹ ਹਾਲੇ ਹੋਣਾ ਹੈ ਅਤੇ ਇੱਕ ਕੇਂਦਰ ਨੇ ਸਿਰਫ਼ ਕਾਗਜ਼ ਤਿਆਰ ਕਰਕੇ ਦਿੱਤੇ ਹਨ ਤਾਂ ਅਸਲ ਜਮ੍ਹਾਂ ਤਾਰੀਖ਼ ਬਾਰੇ ਜ਼ਰੂਰ ਪੁੱਛੋ। ਕਾਗਜ਼ ਤਿਆਰ ਕਰਨ ਵਾਲੇ ਦਿਨ ਤੋਂ ਦਾਅਵੇ ਦਾ ਸਮਾਂ ਗਿਣਣ ਨਾਲ ਗ਼ਲਤੀ ਹੋ ਸਕਦੀ ਹੈ। ਬੋਰਡ ਦੇ ਨੋਟਿਸ ਵਾਲੀ ਤਾਰੀਖ਼ ਨਾਲ ਆਪਣੀ ਸਥਿਤੀ ਮਿਲਾਓ।"
+        ]
+      }
+    ],
+    "link": {
+      "en": "For the welfare department’s separate marriage assistance route, read",
+      "pa": "ਭਲਾਈ ਵਿਭਾਗ ਦੀ ਵੱਖਰੀ ਸਹਾਇਤਾ ਲਈ ਪੜ੍ਹੋ"
+    }
+  },
+  "construction-worker-maternity-benefit-punjab": {
+    "related": "construction-worker-scholarship-punjab",
+    "en": [
+      {
+        "title": "Count membership from the Board record",
+        "body": [
+          "Draw a timeline with the registration date accepted by the Board, each renewal period and the date of delivery. The date a worker first joined a building site may be years earlier than registration. A replacement card may show a much later printing date. Ask for the actual membership history where these dates differ. The period before the birth is the one to discuss with the officer.",
+          "For example, a worker may have joined the Board in January, received the card in March and registered the child’s birth in August. The child may actually have been born in June. Using March and August would compare the printing and registration events. Ask the Board to confirm the applicable dates before concluding that the qualifying period was met."
+        ]
+      },
+      {
+        "title": "The baby’s name was added later",
+        "body": [
+          "Compare the registration number on the original birth entry and the later named certificate. If they refer to the same birth, show both when asking the office to update the pending claim. If a hospital discharge paper uses a temporary description such as baby of the mother, ask whether a revised registrar’s copy is required. A hospital record and a registered birth entry have different issuers.",
+          "For twins, keep each child’s registration entry distinct. Ask how the current order counts births and children, especially if an earlier claim was already paid. Do not calculate the payment by multiplying a headline figure. Ask for the rule that applies to the family’s circumstances and retain the reference for each child included in the decision."
+        ]
+      },
+      {
+        "title": "Both parents are construction workers",
+        "body": [
+          "The rate described in older Board material depends on the registered applicant. A woman who is herself registered should make that fact clear even if the father normally handles the family’s paperwork. Ask which record the office used and whether earlier claims by either parent affect this request. Confirm the name of the approved account holder before asking the bank to trace payment.",
+          "A family may receive a contribution receipt while maternity assistance remains under review. Ask for the Form 46 claim reference and the last recorded objection. If the local confirmation was returned because the family moved, ask which authority can now certify the event. Give the place of birth and the present residence separately so the enquiry reaches the right office."
+        ]
+      },
+      {
+        "title": "The place of delivery and home village differ",
+        "body": [
+          "A worker living in a village may have travelled to a city hospital for delivery. The hospital paperwork will name the city. Local confirmation may refer to the home village. When the two addresses are queried, identify which document records the place of delivery and which establishes the worker’s residence. A permanent address need not describe the location of the maternity ward.",
+          "If the family stayed with relatives after discharge, explain where a verification visit can take place. Ask whether the officer requires evidence of residence on the date of birth or at the time of filing. If the worker has returned home, make sure the contact number on the request still reaches the family. This is particularly useful if a hospital attendant or a relative provided the original phone number."
+        ]
+      }
+    ],
+    "pa": [
+      {
+        "title": "ਮੈਂਬਰਸ਼ਿਪ ਦਾ ਸਮਾਂ ਕਿੱਥੋਂ ਗਿਣੀਏ",
+        "body": [
+          "ਬੋਰਡ ਦੀ ਮੈਂਬਰਸ਼ਿਪ ਸ਼ੁਰੂ ਹੋਣ ਦੀ ਤਾਰੀਖ਼, ਨਵਿਆਉਣ ਦੀਆਂ ਤਾਰੀਖ਼ਾਂ ਤੇ ਬੱਚੇ ਦਾ ਜਨਮ ਦਿਨ ਲਿਖੋ। ਕੰਮ ਉੱਤੇ ਲੱਗਣ ਦੀ ਤਾਰੀਖ਼ ਕਈ ਸਾਲ ਪਹਿਲਾਂ ਦੀ ਹੋ ਸਕਦੀ ਹੈ ਅਤੇ ਨਵਾਂ ਕਾਰਡ ਬਾਅਦ ਵਿੱਚ ਛਪਿਆ ਹੋ ਸਕਦਾ ਹੈ। ਬੋਰਡ ਤੋਂ ਅਸਲ ਮੈਂਬਰਸ਼ਿਪ ਦਾ ਵੇਰਵਾ ਮੰਗੋ। ਜਨਮ ਤੋਂ ਪਹਿਲਾਂ ਦਾ ਸਮਾਂ ਖ਼ਾਸ ਤੌਰ ਉੱਤੇ ਵੇਖੋ।",
+          "ਮਿਸਾਲ ਵਜੋਂ ਮੈਂਬਰਸ਼ਿਪ ਜਨਵਰੀ ਵਿੱਚ ਮਿਲੀ, ਕਾਰਡ ਮਾਰਚ ਵਿੱਚ ਆਇਆ ਤੇ ਬੱਚੇ ਦਾ ਜਨਮ ਅਗਸਤ ਵਿੱਚ ਦਰਜ ਹੋਇਆ। ਅਸਲ ਜਨਮ ਜੂਨ ਦਾ ਹੋ ਸਕਦਾ ਹੈ। ਮਾਰਚ ਅਤੇ ਅਗਸਤ ਵਿਚਕਾਰਲਾ ਸਮਾਂ ਗਿਣਨ ਨਾਲ ਗ਼ਲਤੀ ਹੋ ਸਕਦੀ ਹੈ। ਬੋਰਡ ਤੋਂ ਲਾਗੂ ਤਾਰੀਖ਼ਾਂ ਦੀ ਪੁਸ਼ਟੀ ਕਰਵਾਓ।"
+        ]
+      },
+      {
+        "title": "ਬੱਚੇ ਦਾ ਨਾਂ ਬਾਅਦ ਵਿੱਚ ਦਰਜ ਹੋਇਆ",
+        "body": [
+          "ਪੁਰਾਣੇ ਜਨਮ ਰਿਕਾਰਡ ਤੇ ਨਾਂ ਵਾਲੇ ਨਵੇਂ ਸਰਟੀਫਿਕੇਟ ਦਾ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਨੰਬਰ ਮਿਲਾਓ। ਜੇ ਜਨਮ ਇੱਕੋ ਹੈ ਤਾਂ ਪੁਰਾਣੀ ਫਾਈਲ ਵਿੱਚ ਨਾਂ ਦਰਜ ਕਰਵਾਉਣ ਲਈ ਦੋਵੇਂ ਕਾਪੀਆਂ ਵਿਖਾਓ। ਹਸਪਤਾਲ ਦੀ ਪਰਚੀ ਉੱਤੇ ਸਿਰਫ਼ ਮਾਂ ਦਾ ਨਾਂ ਹੋਵੇ ਤਾਂ ਰਜਿਸਟਰਾਰ ਤੋਂ ਸੋਧੀ ਕਾਪੀ ਲੈਣ ਬਾਰੇ ਪੁੱਛੋ।",
+          "ਜੁੜਵਾਂ ਬੱਚਿਆਂ ਦੇ ਜਨਮ ਨੰਬਰ ਵੱਖਰੇ ਰੱਖੋ। ਪਹਿਲਾਂ ਵੀ ਮਦਦ ਲਈ ਹੋਵੇ ਤਾਂ ਪੁੱਛੋ ਕਿ ਹੁਣ ਬੱਚਿਆਂ ਦੀ ਗਿਣਤੀ ਕਿਵੇਂ ਕੀਤੀ ਜਾਵੇਗੀ। ਆਪਣੇ ਆਪ ਰਕਮ ਦੁੱਗਣੀ ਨਾ ਗਿਣੋ। ਫ਼ੈਸਲੇ ਵਿੱਚ ਸ਼ਾਮਲ ਹਰ ਬੱਚੇ ਦਾ ਵੇਰਵਾ ਲਵੋ।"
+        ]
+      },
+      {
+        "title": "ਦੋਵੇਂ ਮਾਪੇ ਉਸਾਰੀ ਕਾਮੇ ਹਨ",
+        "body": [
+          "ਜੇ ਮਾਂ ਆਪ ਮੈਂਬਰ ਹੈ ਤਾਂ ਇਹ ਗੱਲ ਜ਼ਰੂਰ ਦੱਸੋ ਭਾਵੇਂ ਕਾਗਜ਼ ਪਿਤਾ ਭਰਵਾਉਂਦਾ ਹੋਵੇ। ਪੁੱਛੋ ਕਿ ਕਿਸ ਦੀ ਮੈਂਬਰਸ਼ਿਪ ਵਰਤੀ ਹੈ ਤੇ ਪਹਿਲੀ ਵਾਰ ਲਈ ਰਕਮ ਦਾ ਅਸਰ ਕੀ ਪਵੇਗਾ। ਬੈਂਕ ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਮਨਜ਼ੂਰ ਖਾਤੇ ਦਾ ਨਾਂ ਪੁੱਛੋ।",
+          "ਚੰਦੇ ਦੀ ਰਸੀਦ ਆਉਣ ਮਗਰੋਂ ਵੀ ਜਣੇਪੇ ਦਾ ਦਾਅਵਾ ਬਾਕੀ ਹੋ ਸਕਦਾ ਹੈ। ਫਾਰਮ 46 ਦਾ ਨੰਬਰ ਤੇ ਆਖਰੀ ਇਤਰਾਜ਼ ਪੁੱਛੋ। ਘਰ ਬਦਲਿਆ ਹੈ ਤਾਂ ਜਨਮ ਵਾਲੀ ਥਾਂ ਅਤੇ ਅੱਜ ਦਾ ਪਤਾ ਵੱਖਰੇ ਦੱਸੋ ਤਾਂ ਜੋ ਤਸਦੀਕ ਸਹੀ ਥਾਂ ਹੋਵੇ।"
+        ]
+      },
+      {
+        "title": "ਮਾਂ ਤੇ ਬੱਚੇ ਦਾ ਨਾਂ ਕਿਵੇਂ ਮਿਲਾਈਏ",
+        "body": [
+          "ਮੰਨ ਲਓ ਹਸਪਤਾਲ ਵਿੱਚ ਦਾਖ਼ਲ ਹੋਣ ਵੇਲੇ ਮਾਂ ਦਾ ਨਾਂ ਉਹ ਲਿਖਿਆ ਗਿਆ ਸੀ ਜੋ ਪੇਕਿਆਂ ਦੇ ਪਛਾਣ ਪੱਤਰ ਉੱਤੇ ਸੀ। ਬੈਂਕ ਵਿੱਚ ਵਿਆਹ ਤੋਂ ਬਾਅਦ ਵਾਲਾ ਨਾਂ ਚੱਲਦਾ ਹੈ। ਬੱਚੇ ਦੇ ਜਨਮ ਸਰਟੀਫਿਕੇਟ ਉੱਤੇ ਮਾਂ ਦਾ ਨਾਂ ਪੜ੍ਹ ਕੇ ਮਜ਼ਦੂਰ ਦੇ ਰਿਕਾਰਡ ਨਾਲ ਮਿਲਾਓ। ਜੇ ਇੱਕ ਥਾਂ ਉਪਨਾਮ ਛੁੱਟਿਆ ਹੈ ਤਾਂ ਪਹਿਲਾਂ ਪੁੱਛੋ ਕਿ ਇਸ ਫ਼ਰਕ ਕਰਕੇ ਰਿਸ਼ਤੇ ਦੀ ਪੜਤਾਲ ਰੁਕੀ ਹੈ ਜਾਂ ਭੁਗਤਾਨ ਦੀ। ਦੋਵਾਂ ਕੰਮਾਂ ਲਈ ਵੱਖਰੇ ਸਬੂਤ ਚਾਹੀਦੇ ਹੋ ਸਕਦੇ ਹਨ।",
+          "ਜੇ ਜਨਮ ਦਾ ਰਿਕਾਰਡ ਠੀਕ ਹੈ ਤੇ ਕਾਮੇ ਦਾ ਕਾਰਡ ਪੁਰਾਣਾ ਹੈ ਤਾਂ ਬੋਰਡ ਨੂੰ ਪੁਰਾਣਾ ਨੰਬਰ ਦੱਸ ਕੇ ਸਹੀ ਨਾਂ ਜੋੜਨ ਦੀ ਬੇਨਤੀ ਕਰੋ। ਜੇ ਰਜਿਸਟਰਾਰ ਵਾਲੀ ਕਾਪੀ ਵਿੱਚ ਗ਼ਲਤੀ ਹੈ ਤਾਂ ਜਨਮ ਦਰਜ ਕਰਨ ਵਾਲੇ ਦਫ਼ਤਰ ਤੋਂ ਪੁੱਛੋ ਕਿ ਕਿਹੜੇ ਸਬੂਤ ਨਾਲ ਸੋਧ ਹੋ ਸਕਦੀ ਹੈ। ਜੇ ਬੱਚੇ ਦਾ ਨਾਂ ਬਾਅਦ ਵਿੱਚ ਰੱਖਿਆ ਹੈ ਤਾਂ ਪਹਿਲੀ ਐਂਟਰੀ ਦੀ ਤਾਰੀਖ਼ ਅਤੇ ਨਾਂ ਜੁੜਨ ਦੀ ਤਾਰੀਖ਼ ਵੱਖਰੀ ਲਿਖੋ।"
+        ]
+      },
+      {
+        "title": "ਚੰਦਾ ਭਰਿਆ ਸੀ ਪਰ ਪੁਰਾਣੇ ਮਹੀਨੇ ਨਹੀਂ ਦਿਸਦੇ",
+        "body": [
+          "ਕਈ ਕਾਮੇ ਇੱਕ ਠੇਕੇ ਤੋਂ ਦੂਜੇ ਠੇਕੇ ਉੱਤੇ ਜਾਣ ਵੇਲੇ ਪਿੰਡ ਜਾਂ ਸ਼ਹਿਰ ਬਦਲ ਲੈਂਦੇ ਹਨ। ਜੇ ਪਹਿਲੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਚੰਦਾ ਭਰਿਆ ਸੀ ਅਤੇ ਦੂਜੇ ਵਿੱਚ ਨਵਾਂ ਕਾਰਡ ਛਪਿਆ ਹੈ ਤਾਂ ਦੋਵਾਂ ਰਸੀਦਾਂ ਦੇ ਨੰਬਰ ਮਿਲਾਓ। ਚੰਦਾ ਕਦੋਂ ਭਰਿਆ ਸੀ ਤੇ ਕਿਹੜੇ ਮਹੀਨਿਆਂ ਲਈ ਭਰਿਆ ਸੀ, ਦੋਵੇਂ ਗੱਲਾਂ ਵੱਖਰੀਆਂ ਹਨ। ਬੱਚੇ ਦੇ ਜਨਮ ਤੋਂ ਪਹਿਲਾਂ ਵਾਲੇ ਸਮੇਂ ਦੀ ਪੜਤਾਲ ਲਈ ਹਰ ਰਸੀਦ ਅੱਗੇ ਉਸ ਦੀ ਸ਼ੁਰੂ ਅਤੇ ਅੰਤ ਦੀ ਤਾਰੀਖ਼ ਲਿਖੋ।",
+          "ਜੇ ਕੋਈ ਮਹੀਨਾ ਦੋ ਵਾਰ ਦਿਸਦਾ ਹੈ ਅਤੇ ਅਗਲਾ ਮਹੀਨਾ ਖਾਲੀ ਹੈ ਤਾਂ ਦਫ਼ਤਰ ਤੋਂ ਚੰਦੇ ਦਾ ਖਾਤਾ ਖੁਲ੍ਹਵਾ ਕੇ ਮਿਲਾਓ। ਰਸੀਦ ਗੁੰਮ ਹੈ ਪਰ ਬੈਂਕ ਵਿੱਚ ਭੁਗਤਾਨ ਦੀ ਐਂਟਰੀ ਹੈ ਤਾਂ ਉਸ ਦਾ ਹਵਾਲਾ ਦੇ ਕੇ ਪੁੱਛੋ ਕਿ ਬੋਰਡ ਦੀ ਰਸੀਦ ਲੱਭੀ ਜਾ ਸਕਦੀ ਹੈ ਜਾਂ ਨਹੀਂ। ਜੇ ਮਿਆਦ ਵਿੱਚ ਸੱਚਮੁੱਚ ਵਕਫ਼ਾ ਪਿਆ ਸੀ ਤਾਂ ਉਸ ਦਾ ਅਸਰ ਜਾਣਨ ਲਈ ਮੌਜੂਦਾ ਨਿਯਮ ਪੁੱਛੋ। ਪਿਛਲੀ ਤਾਰੀਖ਼ ਦੀ ਗ਼ਲਤ ਰਸੀਦ ਬਣਵਾਉਣ ਨਾਲ ਦਾਅਵੇ ਵਿੱਚ ਹੋਰ ਮੁਸ਼ਕਲ ਆ ਸਕਦੀ ਹੈ।"
+        ]
+      },
+      {
+        "title": "ਜਨਮ ਪਿੰਡ ਤੋਂ ਬਾਹਰ ਹੋਇਆ ਹੋਵੇ",
+        "body": [
+          "ਕਈ ਵਾਰ ਜਣੇਪੇ ਲਈ ਮਾਂ ਆਪਣੇ ਪੇਕੇ ਜਾਂ ਸ਼ਹਿਰ ਦੇ ਹਸਪਤਾਲ ਜਾਂਦੀ ਹੈ। ਹਸਪਤਾਲ ਦੀ ਪਰਚੀ ਸ਼ਹਿਰ ਦੀ ਹੋ ਸਕਦੀ ਹੈ ਅਤੇ ਕਾਮੇ ਦਾ ਪੱਕਾ ਪਤਾ ਪਿੰਡ ਦਾ ਹੋ ਸਕਦਾ ਹੈ। ਜੇ ਸਰਪੰਚ ਤੋਂ ਸਬੂਤ ਮੰਗਿਆ ਹੈ ਤਾਂ ਪਤਾ ਕਰੋ ਕਿ ਘਰ ਦੀ ਰਹਾਇਸ਼ ਦੀ ਤਸਦੀਕ ਕਰਨੀ ਹੈ ਜਾਂ ਪਰਿਵਾਰ ਬਾਰੇ ਕੋਈ ਹੋਰ ਵੇਰਵਾ ਦੇਣਾ ਹੈ। ਜਨਮ ਦਾ ਸਰਟੀਫਿਕੇਟ ਕਿੱਥੋਂ ਜਾਰੀ ਹੋਇਆ ਹੈ, ਇਹ ਗੱਲ ਵੀ ਨਾਲ ਦੱਸੋ।",
+          "ਜੇ ਮਾਂ ਬੱਚੇ ਨਾਲ ਕੁਝ ਹਫ਼ਤੇ ਹੋਰ ਪੇਕੇ ਰਹਿਣ ਵਾਲੀ ਹੈ ਤਾਂ ਪੜਤਾਲ ਲਈ ਸੰਪਰਕ ਦਾ ਸਹੀ ਨੰਬਰ ਦਿਓ। ਜੇ ਫੋਨ ਹਸਪਤਾਲ ਵਿੱਚ ਕਿਸੇ ਰਿਸ਼ਤੇਦਾਰ ਦਾ ਲਿਖਿਆ ਸੀ ਤਾਂ ਅਰਜ਼ੀ ਦੀ ਰਸੀਦ ਉੱਤੇ ਵੇਖੋ ਕਿ ਹੁਣ ਵੀ ਉਹੀ ਨੰਬਰ ਤਾਂ ਨਹੀਂ ਹੈ। ਜੇ ਸਰਕਾਰੀ ਸੁਨੇਹਾ ਉਸ ਨੰਬਰ ਉੱਤੇ ਪਹੁੰਚਿਆ ਹੈ ਤਾਂ ਮਿਤੀ ਤੇ ਇਤਰਾਜ਼ ਦਾ ਵੇਰਵਾ ਲਵੋ।",
+          "ਮਾਂ ਜਾਂ ਬੱਚੇ ਨੂੰ ਦਫ਼ਤਰ ਲੈ ਕੇ ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਪੁੱਛੋ ਕਿ ਹਾਜ਼ਰੀ ਕਿਸ ਦੀ ਮੰਗੀ ਗਈ ਹੈ। ਜੇ ਸਿਰਫ਼ ਜਨਮ ਦੀ ਕਾਪੀ ਪੜ੍ਹੀ ਨਹੀਂ ਜਾ ਰਹੀ ਤਾਂ ਸਾਫ਼ ਕਾਪੀ ਕਿਵੇਂ ਭੇਜਣੀ ਹੈ, ਇਹ ਜਾਣ ਲਵੋ। ਬੱਚੇ ਦੀ ਪੂਰੀ ਡਾਕਟਰੀ ਫਾਈਲ ਕਿਸੇ ਅਣਜਾਣ ਨੰਬਰ ਉੱਤੇ ਨਾ ਭੇਜੋ।",
+          "ਜੇ ਹਸਪਤਾਲ ਵਿੱਚ ਦਾਖ਼ਲੇ ਅਤੇ ਬੱਚੇ ਦੇ ਜਨਮ ਦੀਆਂ ਤਾਰੀਖ਼ਾਂ ਵਿੱਚ ਕਈ ਦਿਨਾਂ ਦਾ ਫ਼ਰਕ ਹੈ ਤਾਂ ਫਾਰਮ ਵਿੱਚ ਜਨਮ ਵਾਲੇ ਖਾਨੇ ਲਈ ਰਜਿਸਟਰਾਰ ਦੀ ਐਂਟਰੀ ਵੇਖੋ। ਛੁੱਟੀ ਮਿਲਣ ਵਾਲਾ ਦਿਨ ਵੱਖਰਾ ਹੋ ਸਕਦਾ ਹੈ। ਜੇ ਦੋ ਬੱਚੇ ਵੱਖਰੇ ਦਿਨ ਜੰਮੇ ਹਨ ਤਾਂ ਦੋਵਾਂ ਦੇ ਸਰਟੀਫਿਕੇਟਾਂ ਦੀਆਂ ਤਾਰੀਖ਼ਾਂ ਵੱਖਰੀਆਂ ਮਿਲਾਓ।"
+        ]
+      }
+    ],
+    "link": {
+      "en": "For an older child already attending school, see",
+      "pa": "ਵੱਡਾ ਬੱਚਾ ਸਕੂਲ ਜਾਂਦਾ ਹੈ ਤਾਂ ਵੇਖੋ"
+    }
+  },
+  "construction-worker-tools-kit-punjab": {
+    "related": "construction-worker-scholarship-punjab",
+    "en": [
+      {
+        "title": "Before buying tools, match the trade to the training",
+        "body": [
+          "Take the completion certificate and identify the trade printed on it. A mason considering a spirit level and trowels can explain how the items relate to masonry. A power tool intended for a different trade may need a separate explanation. Ask the Board whether the particular course, training provider and proposed items qualify before committing money. A dealer’s assurance cannot settle that question.",
+          "Check the difference between attendance and completion. If you have an enrolment slip for Recognition of Prior Learning and are waiting for an assessment result, ask the training centre when the final record will be issued. Ask the Board whether the purchase must be made after that date. A dated invoice may establish exactly when you bought an item, even if you submit the claim much later."
+        ]
+      },
+      {
+        "title": "How much of a mixed bill could count?",
+        "body": [
+          "Suppose a bill totals ₹6,200. It includes ₹4,400 for trade tools and ₹1,800 for unrelated household goods. If only the tools qualify, the relevant purchase value is ₹4,400 before any further restriction. A published ceiling of ₹5,000 would not turn the unrelated goods into eligible expenditure. The actual decision depends on the current Board order and the accepted items.",
+          "Ask the seller to describe each item, quantity and price accurately. If a tool was returned, retain the credit note and the replacement invoice. If you paid digitally, keep the payment reference beside the invoice number. A bank transfer to a hardware shop shows who received money but does not identify which tools were supplied."
+        ]
+      },
+      {
+        "title": "A previous claim is blocking the new one",
+        "body": [
+          "Locate the previous purchase date, application date, sanction date and payment date. The interval described in older scheme material is useful only once the Board confirms which event starts the clock. A worker who purchased tools in December but received reimbursement the following March can reach different conclusions depending on that choice. Ask the Board for the earliest eligible purchase date in writing.",
+          "If a previous submission was rejected and no payment arrived, ask whether the record is closed or still pending correction. A duplicate warning may relate to that earlier file. Provide its number and the rejection reason. Ask whether to correct the old invoice entry or submit a new claim for a later purchase. Never ask a supplier to backdate a bill to fit a claim period."
+        ]
+      },
+      {
+        "title": "When a supplier replaces a faulty tool",
+        "body": [
+          "Suppose a drill bought in May failed in June. The shop supplied a replacement without charging again. A new invoice showing a later serial number could look like another purchase unless the replacement record explains it. Keep the original bill, the warranty exchange note and the updated product description together. Tell the reviewing officer which transaction involved payment.",
+          "If the replacement model cost more, identify the amount paid originally and the extra amount separately. Ask whether the Board considers the original purchase or the final retained equipment when assessing the bill. If the shop instead issued a refund, disclose the amount returned. An application based on a cancelled purchase can overstate what the worker actually spent.",
+          "When a group of workers bought equipment together, ask the Board whether a joint invoice can support individual claims and how ownership must be shown. Do not submit the entire group bill as one person’s expenditure or divide the figure without confirmation."
+        ]
+      }
+    ],
+    "pa": [
+      {
+        "title": "ਔਜ਼ਾਰ ਖਰੀਦਣ ਤੋਂ ਪਹਿਲਾਂ ਸਿਖਲਾਈ ਨਾਲ ਮਿਲਾਓ",
+        "body": [
+          "ਸਿਖਲਾਈ ਦੇ ਸਰਟੀਫਿਕੇਟ ਉੱਤੇ ਕੰਮ ਦਾ ਨਾਂ ਵੇਖੋ। ਰਾਜ ਮਿਸਤਰੀ ਕਰੰਡੀ ਤੇ ਲੈਵਲ ਦਾ ਆਪਣੇ ਕੰਮ ਨਾਲ ਸਬੰਧ ਦੱਸ ਸਕਦਾ ਹੈ। ਕਿਸੇ ਹੋਰ ਕੰਮ ਦੀ ਬਿਜਲੀ ਵਾਲੀ ਮਸ਼ੀਨ ਲੈਣੀ ਹੈ ਤਾਂ ਪਹਿਲਾਂ ਪੁੱਛੋ ਕਿ ਇਹ ਮੰਨੀ ਜਾਵੇਗੀ ਜਾਂ ਨਹੀਂ। ਕੋਰਸ, ਸਿਖਲਾਈ ਕੇਂਦਰ ਅਤੇ ਔਜ਼ਾਰਾਂ ਦੀ ਸੂਚੀ ਬੋਰਡ ਤੋਂ ਪੱਕੀ ਕਰਵਾਓ। ਦੁਕਾਨਦਾਰ ਦੇ ਕਹਿਣ ਉੱਤੇ ਖ਼ਰਚਾ ਨਾ ਕਰੋ।",
+          "ਸਿਖਲਾਈ ਵਿੱਚ ਨਾਂ ਲਿਖਵਾਉਣਾ ਅਤੇ ਕੋਰਸ ਪੂਰਾ ਕਰਨਾ ਵੱਖਰੇ ਪੜਾਅ ਹਨ। ਜੇ ਪੁਰਾਣੇ ਹੁਨਰ ਦੀ ਜਾਂਚ ਦਾ ਨਤੀਜਾ ਆਉਣਾ ਬਾਕੀ ਹੈ ਤਾਂ ਕੇਂਦਰ ਤੋਂ ਅੰਤਿਮ ਸਬੂਤ ਦੀ ਤਾਰੀਖ਼ ਪੁੱਛੋ। ਬੋਰਡ ਤੋਂ ਪਤਾ ਕਰੋ ਕਿ ਖਰੀਦ ਉਸ ਤੋਂ ਬਾਅਦ ਹੀ ਕਰਨੀ ਹੈ ਜਾਂ ਨਹੀਂ। ਬਿੱਲ ਦੀ ਤਾਰੀਖ਼ ਹੀ ਖਰੀਦ ਦਾ ਦਿਨ ਦੱਸੇਗੀ।"
+        ]
+      },
+      {
+        "title": "ਇੱਕੋ ਬਿੱਲ ਵਿੱਚ ਵੱਖਰੀਆਂ ਚੀਜ਼ਾਂ ਦਾ ਹਿਸਾਬ",
+        "body": [
+          "ਮੰਨ ਲਓ ਬਿੱਲ ₹6,200 ਦਾ ਹੈ। ਕੰਮ ਦੇ ਔਜ਼ਾਰ ₹4,400 ਦੇ ਅਤੇ ਘਰ ਦਾ ਹੋਰ ਸਮਾਨ ₹1,800 ਦਾ ਹੈ। ਜੇ ਸਿਰਫ਼ ਔਜ਼ਾਰ ਮੰਨੇ ਗਏ ਤਾਂ ਅੱਗੇ ਹਿਸਾਬ ₹4,400 ਤੋਂ ਬਣੇਗਾ। ₹5,000 ਦੀ ਹੱਦ ਲਿਖੀ ਹੋਣ ਨਾਲ ਘਰ ਦਾ ਸਮਾਨ ਯੋਗ ਨਹੀਂ ਬਣ ਜਾਂਦਾ। ਅੰਤਿਮ ਰਕਮ ਬੋਰਡ ਵੱਲੋਂ ਮੰਨੀਆਂ ਚੀਜ਼ਾਂ ਉੱਤੇ ਨਿਰਭਰ ਕਰੇਗੀ।",
+          "ਦੁਕਾਨਦਾਰ ਤੋਂ ਹਰ ਚੀਜ਼ ਦਾ ਨਾਂ, ਗਿਣਤੀ ਤੇ ਕੀਮਤ ਵੱਖਰੀ ਲਿਖਵਾਓ। ਔਜ਼ਾਰ ਵਾਪਸ ਕੀਤਾ ਹੈ ਤਾਂ ਵਾਪਸੀ ਦੀ ਪਰਚੀ ਅਤੇ ਨਵਾਂ ਬਿੱਲ ਰੱਖੋ। ਆਨਲਾਈਨ ਭੁਗਤਾਨ ਦਾ ਨੰਬਰ ਨਾਲ ਲਿਖੋ। ਬੈਂਕ ਦੀ ਐਂਟਰੀ ਤੋਂ ਪੈਸੇ ਲੈਣ ਵਾਲੇ ਦਾ ਪਤਾ ਲੱਗਦਾ ਹੈ ਪਰ ਔਜ਼ਾਰਾਂ ਦਾ ਨਹੀਂ।"
+        ]
+      },
+      {
+        "title": "ਪੁਰਾਣੇ ਦਾਅਵੇ ਕਰਕੇ ਨਵੀਂ ਅਰਜ਼ੀ ਰੁਕੀ ਹੈ",
+        "body": [
+          "ਪੁਰਾਣੀ ਖਰੀਦ, ਅਰਜ਼ੀ, ਮਨਜ਼ੂਰੀ ਅਤੇ ਰਕਮ ਆਉਣ ਦੀਆਂ ਤਾਰੀਖ਼ਾਂ ਲੱਭੋ। ਜੇ ਖਰੀਦ ਦਸੰਬਰ ਦੀ ਅਤੇ ਰਕਮ ਅਗਲੇ ਮਾਰਚ ਵਿੱਚ ਆਈ ਸੀ ਤਾਂ ਅਗਲੀ ਮਿਆਦ ਕਿਸ ਦਿਨ ਤੋਂ ਗਿਣੀ ਜਾਵੇਗੀ, ਇਹ ਲਿਖਤੀ ਪੁੱਛੋ। ਫਿਰ ਹੀ ਨਵੀਂ ਖਰੀਦ ਕਰੋ।",
+          "ਜੇ ਪਹਿਲੀ ਅਰਜ਼ੀ ਰੱਦ ਹੋਈ ਅਤੇ ਪੈਸੇ ਨਹੀਂ ਮਿਲੇ ਤਾਂ ਪੁੱਛੋ ਕਿ ਫਾਈਲ ਬੰਦ ਹੈ ਜਾਂ ਸੁਧਾਰ ਲਈ ਖੁੱਲ੍ਹੀ ਹੈ। ਪੁਰਾਣਾ ਨੰਬਰ ਤੇ ਰੱਦ ਹੋਣ ਦਾ ਕਾਰਨ ਦੱਸੋ। ਬਿੱਲ ਉੱਤੇ ਪੁਰਾਣੀ ਤਾਰੀਖ਼ ਪਵਾਉਣ ਦੀ ਕੋਸ਼ਿਸ਼ ਨਾ ਕਰੋ।"
+        ]
+      },
+      {
+        "title": "ਔਜ਼ਾਰ ਖ਼ਰਾਬ ਹੋਣ ਕਰਕੇ ਦੁਕਾਨ ਤੋਂ ਬਦਲਿਆ ਹੋਵੇ",
+        "body": [
+          "ਮੰਨ ਲਓ ਮਈ ਵਿੱਚ ਮਸ਼ੀਨ ਖਰੀਦੀ ਤੇ ਜੂਨ ਵਿੱਚ ਖ਼ਰਾਬ ਹੋ ਗਈ। ਦੁਕਾਨ ਨੇ ਗਾਰੰਟੀ ਵਿੱਚ ਬਿਨਾਂ ਹੋਰ ਪੈਸੇ ਲਏ ਮਸ਼ੀਨ ਬਦਲ ਦਿੱਤੀ। ਹੁਣ ਪਹਿਲੇ ਬਿੱਲ ਉੱਤੇ ਮਸ਼ੀਨ ਦਾ ਨੰਬਰ ਹੋਰ ਹੈ ਅਤੇ ਘਰ ਵਿੱਚ ਪਈ ਮਸ਼ੀਨ ਦਾ ਨੰਬਰ ਹੋਰ ਹੈ। ਦੁਕਾਨ ਦੀ ਬਦਲੀ ਵਾਲੀ ਪਰਚੀ ਨੂੰ ਪਹਿਲੇ ਬਿੱਲ ਨਾਲ ਜੋੜੋ। ਜੇ ਨਵੀਂ ਪਰਚੀ ਉੱਤੇ ਪੁਰਾਣੇ ਬਿੱਲ ਦਾ ਨੰਬਰ ਹੈ ਤਾਂ ਪੜਤਾਲ ਵੇਲੇ ਉਹ ਨੰਬਰ ਵਿਖਾਓ। ਇੱਕੋ ਖ਼ਰਚੇ ਨੂੰ ਦੋ ਵੱਖਰੀਆਂ ਖਰੀਦਾਂ ਵਜੋਂ ਨਾ ਲਿਖੋ।",
+          "ਜੇ ਬਦਲੀ ਵੇਲੇ ਵੱਧ ਕੀਮਤ ਵਾਲੀ ਮਸ਼ੀਨ ਲਈ ਹੈ ਤਾਂ ਪਹਿਲਾਂ ਦਿੱਤੀ ਰਕਮ ਤੇ ਬਾਅਦ ਵਿੱਚ ਦਿੱਤਾ ਫ਼ਰਕ ਵੱਖਰੇ ਲਿਖੋ। ਜੇ ਦੁਕਾਨਦਾਰ ਨੇ ਕੁਝ ਰਕਮ ਵਾਪਸ ਕੀਤੀ ਹੈ ਤਾਂ ਵਾਪਸੀ ਦੀ ਤਾਰੀਖ਼ ਅਤੇ ਰਕਮ ਵੀ ਦੱਸੋ। ਬੋਰਡ ਤੋਂ ਪਤਾ ਕਰੋ ਕਿ ਮੰਨਿਆ ਖ਼ਰਚਾ ਗਿਣਨ ਵੇਲੇ ਕਿਹੜਾ ਬਿੱਲ ਅਤੇ ਕਿਹੜੀ ਤਾਰੀਖ਼ ਵਰਤੀ ਜਾਵੇਗੀ। ਖ਼ਾਸ ਕਰਕੇ ਜਦੋਂ ਪੁਰਾਣੇ ਦਾਅਵੇ ਤੋਂ ਬਾਅਦ ਵਾਲੀ ਮਿਆਦ ਨੇੜੇ ਆਉਂਦੀ ਹੋਵੇ ਤਾਂ ਇਹ ਫ਼ਰਕ ਅਹਿਮ ਹੋ ਸਕਦਾ ਹੈ।"
+        ]
+      },
+      {
+        "title": "ਇਕੱਠੇ ਕੰਮ ਕਰਨ ਵਾਲਿਆਂ ਨੇ ਸਾਂਝੀ ਖਰੀਦ ਕੀਤੀ ਹੋਵੇ",
+        "body": [
+          "ਇੱਕੋ ਥਾਂ ਕੰਮ ਕਰਦੇ ਤਿੰਨ ਮਿਸਤਰੀਆਂ ਨੇ ਦੁਕਾਨ ਤੋਂ ਇਕੱਠੇ ਸਮਾਨ ਲਿਆ। ਸਾਰਾ ਬਿੱਲ ਪਹਿਲੇ ਮਿਸਤਰੀ ਦੇ ਨਾਂ ਬਣ ਗਿਆ ਪਰ ਤਿੰਨਾਂ ਨੇ ਆਪਣਾ ਹਿੱਸਾ ਵੱਖਰਾ ਦਿੱਤਾ। ਅਜਿਹੇ ਕੇਸ ਵਿੱਚ ਬੋਰਡ ਨੂੰ ਅਸਲ ਗੱਲ ਦੱਸ ਕੇ ਪੁੱਛੋ ਕਿ ਸਾਂਝਾ ਬਿੱਲ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਜਾਂ ਨਹੀਂ। ਜੇ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਤਾਂ ਕਿਸ ਦੇ ਹਿੱਸੇ ਕਿਹੜਾ ਔਜ਼ਾਰ ਆਇਆ ਅਤੇ ਕਿਸ ਨੇ ਕਿੰਨੇ ਪੈਸੇ ਦਿੱਤੇ, ਇਸ ਦਾ ਸਬੂਤ ਕਿਵੇਂ ਦੇਣਾ ਹੈ ਇਹ ਪੁੱਛੋ।",
+          "ਕੁੱਲ ਰਕਮ ਨੂੰ ਤਿੰਨ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡਣਾ ਹਮੇਸ਼ਾ ਸਹੀ ਹਿਸਾਬ ਨਹੀਂ ਬਣਾਉਂਦਾ। ਕਿਸੇ ਨੇ ਛੋਟਾ ਔਜ਼ਾਰ ਲਿਆ ਹੋ ਸਕਦਾ ਹੈ ਤੇ ਦੂਜੇ ਨੇ ਮਹਿੰਗੀ ਮਸ਼ੀਨ। ਜੇ ਅਗਲੀ ਵਾਰ ਸਾਂਝੀ ਖਰੀਦ ਕਰਨੀ ਹੈ ਤਾਂ ਖਰੀਦ ਤੋਂ ਪਹਿਲਾਂ ਹਰ ਕਾਮੇ ਦੇ ਨਾਂ ਉੱਤੇ ਉਸ ਦੇ ਸਮਾਨ ਦਾ ਵੱਖਰਾ ਬਿੱਲ ਬਣ ਸਕਣ ਬਾਰੇ ਦੁਕਾਨਦਾਰ ਤੋਂ ਪੁੱਛੋ। ਪੁਰਾਣਾ ਬਿੱਲ ਆਪਣੀ ਮਰਜ਼ੀ ਨਾਲ ਕੱਟ ਕੇ ਨਾਂ ਬਦਲਣਾ ਠੀਕ ਨਹੀਂ।"
+        ]
+      },
+      {
+        "title": "ਸਿਖਲਾਈ ਵਾਲਾ ਕੰਮ ਹੁਣ ਬਦਲ ਗਿਆ ਹੈ",
+        "body": [
+          "ਜੇ ਕਿਸੇ ਨੇ ਤਰਖਾਣ ਦਾ ਕੰਮ ਸਿੱਖਿਆ ਸੀ ਪਰ ਹੁਣ ਟਾਈਲਾਂ ਲਾਉਣ ਦਾ ਕੰਮ ਕਰਦਾ ਹੈ ਤਾਂ ਨਵੇਂ ਕੰਮ ਲਈ ਲੋੜੀਂਦੇ ਔਜ਼ਾਰਾਂ ਦੀ ਸੂਚੀ ਬਣਾ ਲਵੋ। ਸਿਖਲਾਈ ਸਰਟੀਫਿਕੇਟ ਉੱਤੇ ਲਿਖੇ ਕੰਮ ਨਾਲ ਸੂਚੀ ਮਿਲਾਓ। ਜੇ ਕੋਈ ਔਜ਼ਾਰ ਦੋਵੇਂ ਕੰਮਾਂ ਵਿੱਚ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ ਤਾਂ ਬੋਰਡ ਨੂੰ ਉਸ ਦੀ ਵਰਤੋਂ ਸਮਝਾਓ। ਜੇ ਕੰਮ ਬਿਲਕੁਲ ਬਦਲ ਗਿਆ ਹੈ ਤਾਂ ਪੁੱਛੋ ਕਿ ਕੀ ਨਵੀਂ ਸਿਖਲਾਈ ਜਾਂ ਹੁਨਰ ਦੀ ਪਛਾਣ ਵਾਲੀ ਜਾਂਚ ਲੋੜੀਂਦੀ ਹੈ।",
+          "ਦੁਕਾਨ ਤੋਂ ਪਹਿਲਾਂ ਸਿਰਫ਼ ਕੀਮਤ ਦਾ ਅੰਦਾਜ਼ਾ ਲਿਆ ਹੈ ਤਾਂ ਉਸ ਕਾਗਜ਼ ਨੂੰ ਅਸਲ ਖਰੀਦ ਦਾ ਸਬੂਤ ਨਾ ਮੰਨੋ। ਜੇ ਅਗਾਊਂ ਕੁਝ ਪੈਸੇ ਦਿੱਤੇ ਹਨ ਤਾਂ ਅਗਾਊਂ ਰਸੀਦ ਤੇ ਅੰਤਿਮ ਬਿੱਲ ਦੋਵੇਂ ਰੱਖੋ। ਸਮਾਨ ਮਿਲਣ ਵੇਲੇ ਨਾਂ, ਗਿਣਤੀ ਤੇ ਕੀਮਤ ਮਿਲਾ ਕੇ ਹੀ ਦਾਅਵਾ ਭਰੋ। ਜੇ ਕੋਈ ਚੀਜ਼ ਹਾਲੇ ਮਿਲੀ ਨਹੀਂ ਤਾਂ ਉਸ ਦਾ ਖ਼ਰਚਾ ਕਦੋਂ ਦਰਜ ਕਰਨਾ ਹੈ, ਬੋਰਡ ਤੋਂ ਪੱਕਾ ਕਰੋ।",
+          "ਜੇ ਦੁਕਾਨਦਾਰ ਨੇ ਸਾਰਾ ਸਮਾਨ ਇੱਕੋ ਵਾਰ ਦਿਖਾਇਆ ਹੈ ਪਰ ਅਸਲ ਸਪਲਾਈ ਦੋ ਵਾਰ ਹੋਈ ਹੈ ਤਾਂ ਦੋਵੇਂ ਪਰਚੀਆਂ ਬਿੱਲ ਨਾਲ ਰੱਖੋ। ਜਿਸ ਚੀਜ਼ ਦੀ ਸਪਲਾਈ ਰੱਦ ਹੋ ਗਈ ਹੈ ਉਸ ਦੀ ਵਾਪਸੀ ਦੀ ਐਂਟਰੀ ਵੀ ਵੇਖੋ। ਦਾਅਵੇ ਵਿੱਚ ਉਹੀ ਸਮਾਨ ਦੱਸੋ ਜੋ ਅਸਲ ਵਿੱਚ ਆਪਣੇ ਕੰਮ ਲਈ ਖਰੀਦਿਆ ਤੇ ਰੱਖਿਆ ਹੈ।"
+        ]
+      }
+    ],
+    "link": {
+      "en": "For a child’s education costs under the same Board, see",
+      "pa": "ਇਸੇ ਬੋਰਡ ਤੋਂ ਬੱਚਿਆਂ ਦੀ ਪੜ੍ਹਾਈ ਦੀ ਮਦਦ ਲਈ ਵੇਖੋ"
+    }
+  },
+  "punjab-5-marla-plot-scheme": {
+    "related": "national-family-benefit-scheme-punjab",
+    "en": [
+      {
+        "title": "Is the village list a final allotment?",
+        "body": [
+          "Ask which meeting produced the list, whether objections are still invited and whether a specific plot has been identified for your household. Record the resolution date and the authority handling any remaining approval. If two households share a name, check the family details privately with the Panchayat before assuming a particular entry refers to you."
+        ]
+      }
+    ],
+    "pa": [
+      {
+        "title": "ਕੀ ਪਿੰਡ ਦੀ ਸੂਚੀ ਨਾਲ ਪਲਾਟ ਮਿਲ ਗਿਆ ਹੈ",
+        "body": [
+          "ਪੰਚਾਇਤ ਤੋਂ ਪੁੱਛੋ ਕਿ ਸੂਚੀ ਕਿਹੜੀ ਮੀਟਿੰਗ ਵਿੱਚ ਬਣੀ ਸੀ, ਇਤਰਾਜ਼ ਦੇਣ ਦਾ ਸਮਾਂ ਬਾਕੀ ਹੈ ਜਾਂ ਨਹੀਂ ਅਤੇ ਤੁਹਾਡੇ ਪਰਿਵਾਰ ਲਈ ਕੋਈ ਖ਼ਾਸ ਪਲਾਟ ਦਰਜ ਹੋਇਆ ਹੈ ਜਾਂ ਨਹੀਂ। ਮਤੇ ਦੀ ਤਾਰੀਖ਼ ਅਤੇ ਅਗਲੀ ਮਨਜ਼ੂਰੀ ਵਾਲਾ ਦਫ਼ਤਰ ਲਿਖੋ। ਇੱਕੋ ਨਾਂ ਵਾਲੇ ਦੋ ਪਰਿਵਾਰ ਹੋਣ ਤਾਂ ਪੰਚਾਇਤ ਕੋਲ ਜਾ ਕੇ ਆਪਣਾ ਵੇਰਵਾ ਮਿਲਾਓ।"
+        ]
+      }
+    ],
+    "link": {
+      "en": "If a household has also lost its principal earner, check the separate conditions for",
+      "pa": "ਜੇ ਪਰਿਵਾਰ ਦੇ ਮੁੱਖ ਕਮਾਊ ਜੀਅ ਦੀ ਮੌਤ ਹੋਈ ਹੈ ਤਾਂ ਵੱਖਰੀ ਮਦਦ ਲਈ ਵੇਖੋ"
+    }
+  }
+}
