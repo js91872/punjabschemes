@@ -9,7 +9,7 @@
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "content:check": "node scripts/verify-content.mjs",
-    "check": "npm run lint && npm run typecheck && npm run content:check && npm run build"
+    "check": "npm run lint && npm run typecheck && npm run content:check && npm run build && node scripts/check-scheme-html.mjs"
   },
   "dependencies": {
     "next": "16.4.6",
