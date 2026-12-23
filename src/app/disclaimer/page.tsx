@@ -4,6 +4,8 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Disclaimer",
   description: "Important limitations, independent-site disclosure and user responsibilities when using PunjabSchemes.com.",
+  openGraph: { type: "website", title: "Disclaimer", description: "Important limitations, independent-site disclosure and user responsibilities when using PunjabSchemes.com.", url: "/disclaimer" },
+  twitter: { card: "summary", title: "Disclaimer", description: "Important limitations, independent-site disclosure and user responsibilities when using PunjabSchemes.com." },
   alternates: { canonical: "/disclaimer" },
 };
 

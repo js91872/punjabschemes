@@ -65,28 +65,29 @@ export const schemes: Scheme[] = [
     lastReviewed: "2026-08-18",
   },
   {
-    slug: "old-age-pension-punjab",
-    name: "Old Age Pension Scheme - Punjab",
-    summary: "Punjab's social-security pension service for eligible older residents, with official application routes and receipt-based guidance for checking an application or beneficiary status.",
-    category: "Pensions",
-    beneficiaries: "Older Punjab residents whose applications satisfy the department's current income, residence, age and property-verification rules.",
-    officialUrl: "https://punjab.gov.in/wp-content/uploads/2025/09/Old-Age-Pension-Scheme.pdf",
-    department: "Department of Social Security and Women & Child Development, Government of Punjab",
-    fee: "The current service sheet lists no government or facilitation fee.",
-    documents: [
+    "slug": "old-age-pension-punjab",
+    "name": "Old Age Pension Scheme - Punjab",
+    "summary": "Punjab’s old age pension pays ₹1,500 a month to eligible permanent residents. Women qualify by age from 58 and men from 65. Annual income must be ₹60,000 or less. Land limits are 2.5 acres for Nehri or Chahi land and 5 acres for Barani or waterlogged land.",
+    "category": "Pensions",
+    "beneficiaries": "The age and income limits include the boundary values. Ask the local office to classify mixed or jointly held land before drawing a conclusion.",
+    "officialUrl": "https://punjab.gov.in/wp-content/uploads/2025/09/Old-Age-Pension-Scheme.pdf",
+    "department": "Department of Social Security and Women & Child Development, Government of Punjab",
+    "fee": "The current service sheet lists no government or facilitation fee.",
+    "documents": [
       "An accepted identity proof",
       "An accepted address proof",
       "Proof of date of birth or age",
-      "Bank passbook",
+      "Self-declaration and the first page of the bank passbook",
+      "Rural applicants should check the Patwari land report. Urban applicants should check municipal property verification."
     ],
-    applicationMethods: [
+    "applicationMethods": [
       "Apply online through the Punjab Connect Portal",
       "Visit a Punjab Sewa Kendra",
       "Call 1076 for doorstep service guidance",
-      "Keep the acknowledgement or application number and use it when asking Punjab Connect, a Sewa Kendra or the department for status",
+      "Keep the acknowledgement or application number and use it when asking Punjab Connect, a Sewa Kendra or the department for status"
     ],
-    importantNote: "The official service sheet does not state the pension amount, full eligibility thresholds or a separate public beneficiary-status lookup. Confirm these with the department and use your acknowledgement for status enquiries rather than trusting an unofficial pension-check website.",
-    lastReviewed: "2026-08-18",
+    "importantNote": "The Punjab service sheet explains paperwork and fees. The pension amount and eligibility criteria come from the Government of India’s myScheme listing. The department decides individual cases.",
+    "lastReviewed": "2026-12-23"
   },
   {
     slug: "widow-destitute-pension-punjab",
@@ -220,31 +221,31 @@ export const schemes: Scheme[] = [
     lastReviewed: "2026-08-18",
   },
   {
-    slug: "bebe-nanki-laadli-beti-kalyan-scheme",
-    name: "Bebe Nanki Laadli Beti Kalyan Scheme",
-    summary: "A Punjab girl-child welfare scheme that remains listed by the responsible department, although its current enrolment status, benefit schedule and application route require direct official confirmation.",
-    category: "Women & Children",
-    beneficiaries: "The scheme was introduced for eligible girls from economically disadvantaged Punjab families as a measure connected with improving the child sex ratio and supporting the girl child. Current detailed eligibility—including birth-date, income, family-size and category conditions—was not published in the official sources available for this review and must be confirmed before an application is attempted.",
-    officialUrl: "https://punjab.gov.in/government/departments/social-security1/",
-    department: "Department of Social Security and Women & Child Development, Government of Punjab",
-    fee: "No current official application form or fee schedule was located during this review. Do not pay an agent or submit personal documents through an unofficial website claiming to enrol beneficiaries.",
-    documents: [
+    "slug": "bebe-nanki-laadli-beti-kalyan-scheme",
+    "name": "Bebe Nanki Laadli Beti Kalyan Scheme",
+    "summary": "UMANG describes ₹61,000 in stages up to age 18 under Bebe Nanki Laadli Beti. We could not confirm a fresh Punjab enrolment window. Existing families should ask about the next milestone using their original reference.",
+    "category": "Women & Children",
+    "beneficiaries": "The UMANG description covers girls born in Punjab from 1 January 2011 in families earning less than ₹30,000 a year. These published details alone do not establish that new applications are being accepted.",
+    "officialUrl": "https://punjab.gov.in/government/departments/social-security1/",
+    "department": "Department of Social Security and Women & Child Development, Government of Punjab",
+    "fee": "No current official application form or fee schedule was located during this review. Do not pay an agent or submit personal documents through an unofficial website claiming to enrol beneficiaries.",
+    "documents": [
       "Girl child's registered birth certificate",
       "Parent or guardian identity and Punjab residence evidence",
       "Family-income evidence in the form currently accepted by the department",
       "Family or household record requested by the current process",
       "Girl child's or guardian's bank or payment details, only if an authorized office requests them",
-      "Any category or priority evidence required under the currently operative instructions",
+      "Any category or priority evidence required under the currently operative instructions"
     ],
-    applicationMethods: [
+    "applicationMethods": [
       "Contact the District Social Security Officer or authorized Punjab Sewa Kendra before preparing an application",
       "Ask whether fresh enrolment under the scheme is presently open in the girl's district",
       "Request the current eligibility order, benefit schedule, form and authorized submission channel",
       "Submit documents only after the government office confirms the applicable process",
-      "Obtain a dated acknowledgement if an application is accepted",
+      "Obtain a dated acknowledgement if an application is accepted"
     ],
-    importantNote: "Punjab's official department page lists Bebe Nanki Ladli Beti Kalyan Scheme as a service, and a CAG audit confirms that it operated as a state-funded scheme during 2009–14. These sources do not establish that fresh applications are open in 2026 or confirm a current ₹61,000 benefit schedule. Verify the scheme's present operational status directly with the department.",
-    lastReviewed: "2026-08-18",
+    "importantNote": "Punjab's official department page lists Bebe Nanki Ladli Beti Kalyan Scheme as a service, and a CAG audit confirms that it operated as a state-funded scheme during 2009–14. These sources do not establish that fresh applications are open in 2026 or confirm a current ₹61,000 benefit schedule. Verify the scheme's present operational status directly with the department.",
+    "lastReviewed": "2026-08-18"
   },
   {
     slug: "construction-worker-shagun-scheme-punjab",

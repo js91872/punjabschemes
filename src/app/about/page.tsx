@@ -4,12 +4,17 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "About PunjabSchemes.com",
   description: "Learn why PunjabSchemes.com exists, how its independent scheme guides are researched and what the website does not provide.",
+  openGraph: { type: "website", title: "About PunjabSchemes.com", description: "Learn why PunjabSchemes.com exists, how its independent scheme guides are researched and what the website does not provide.", url: "/about" },
+  twitter: { card: "summary", title: "About PunjabSchemes.com", description: "Learn why PunjabSchemes.com exists, how its independent scheme guides are researched and what the website does not provide." },
   alternates: { canonical: "/about" },
 };
 
 export default function AboutPage() {
   return <article className="container section narrow info-page">
     <p className="eyebrow green">About the portal</p><h1>Making Punjab scheme information easier to use</h1>
+    <h2 id="editor">Jaspal Singh, publisher</h2>
+    <p>Jaspal Singh is based in Hoshiarpur, Punjab. His background is in technical documentation, training and after-sales service. At PunjabSchemes.com the aim is to make official instructions easier to follow, especially when a family needs to work out which document or office can resolve a problem.</p>
+    <p>Our <Link href="/editorial-policy">editorial process</Link> compares department notices, application forms and government service listings. A form can establish which papers to bring without confirming a current benefit amount. Where sources leave a question open, we identify what to confirm with the responsible office. Jaspal does not decide eligibility or provide government, medical or legal advice.</p>
     <p className="lead">PunjabSchemes.com is an independent information website that helps Punjab residents discover and understand government schemes, pensions, scholarships and welfare benefits.</p>
     <div className="scheme-alert"><strong>Important:</strong> PunjabSchemes.com is not affiliated with, authorized by or operated by the Government of Punjab or the Government of India.</div>
 
