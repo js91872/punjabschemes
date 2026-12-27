@@ -13,7 +13,7 @@ export default function DisclaimerPage() {
   return <article className="container section narrow info-page">
     <p className="eyebrow green">Important information</p><h1>Disclaimer</h1>
     <p className="lead">PunjabSchemes.com provides independent educational information about government schemes. It is not a government website and does not provide official decisions or individualized professional advice.</p>
-    <p className="policy-date">Last updated: 18 August 2026</p>
+    <p className="policy-date">Last updated 27 December 2026</p>
 
     <h2>No government affiliation</h2>
     <p>PunjabSchemes.com is not affiliated with, endorsed by, authorized by or operated on behalf of the Government of Punjab, Government of India, any government department, Sewa Kendra, welfare board or public authority. Government names, programme names and source links are used only to identify and explain public schemes.</p>
@@ -26,6 +26,11 @@ export default function DisclaimerPage() {
 
     <h2>No application or fee collection</h2>
     <p>We do not accept scheme applications, identity documents, application fees, facilitation charges or payments on behalf of any authority. Do not send us Aadhaar details, bank information, OTPs, PINs, passwords, medical records or document scans. Apply only through the official channel confirmed by the responsible department.</p>
+
+    <h2>Advertisements and application links</h2>
+    <p>You can read our guides and download our preparation sheets for free. You never need to click an ad to get a form, check a payment or apply for a scheme. An advertiser cannot speed up approval. Use the department link in the guide and check the website address before sharing any details.</p>
+    <p lang="pa">ਫਾਰਮ ਲੈਣ, ਅਰਜ਼ੀ ਦੇਣ ਜਾਂ ਭੁਗਤਾਨ ਦੀ ਸਥਿਤੀ ਵੇਖਣ ਲਈ ਕਿਸੇ ਇਸ਼ਤਿਹਾਰ ਉੱਤੇ ਕਲਿੱਕ ਕਰਨ ਦੀ ਲੋੜ ਨਹੀਂ। ਲੇਖ ਵਿੱਚ ਦਿੱਤੇ ਸਰਕਾਰੀ ਵਿਭਾਗ ਦੇ ਲਿੰਕ ਦੀ ਵਰਤੋਂ ਕਰੋ।</p>
+    <p><Link href="/privacy-policy#advertising">Review your advertising choices</Link> or <Link href="/contact">report a misleading ad</Link>.</p>
 
     <h2>External links</h2>
     <p>Our pages link to government and other external websites for verification and application guidance. Those websites are controlled by their respective operators. We are not responsible for their availability, security, content, privacy practices or later changes. Check the destination domain before entering personal information.</p>
