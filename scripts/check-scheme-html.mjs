@@ -8,7 +8,7 @@ function meta(html, property) {
   assert(result, "Missing " + property);
   return result;
 }
-for (const page of ["about", "privacy-policy", "editorial-policy", "contact", "disclaimer"]) {
+for (const page of ["about", "privacy-policy", "editorial-policy", "contact", "disclaimer", "terms-of-use"]) {
   const html = read(page);
   assert.equal(new URL(meta(html,"og:url")).pathname, "/" + page);
   assert.equal(meta(html,"og:title"), meta(html,"twitter:title"));
@@ -30,3 +30,17 @@ for (const [slug, item] of Object.entries(help)) {
   }
 }
 console.log("Verified bilingual scheme pages and information page metadata in the production build.");
+
+const ads = readFileSync("public/ads.txt", "utf8").trim();
+assert.match(ads, /^google\.com, pub-\d{16}, DIRECT, f08c47fec0942fa0$/);
+const publisher = ads.split(", ")[1];
+for (const page of ["index", "pa"]) {
+  const html = read(page);
+  assert.equal(meta(html.split("</head>")[0], "google-adsense-account"), "ca-" + publisher);
+  for (const link of ["/terms-of-use", "/privacy-policy#advertising", "/privacy-policy#advertising-pa"]) {
+    assert(html.includes('href="' + link + '"'), page + " missing " + link);
+  }
+}
+for (const anchor of ["advertising", "advertising-pa"]) {
+  assert(read("privacy-policy").includes('id="' + anchor + '"'));
+}

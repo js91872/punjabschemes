@@ -12,6 +12,7 @@ export const metadata: Metadata = {
   verification: {
   other: {
     "msvalidate.01": "6D321C11DD86042A7ABBC4EA63387AC3",
+    "google-adsense-account": "ca-pub-9025398782962067",
   },
 },
   icons: {

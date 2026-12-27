@@ -33,6 +33,9 @@ export default function ContactPage() {
     <h2>Government departments and official notices</h2>
     <p>If you represent a government department or have an authoritative correction, please identify your department and provide a publicly accessible official source. We will verify the material under our <Link href="/editorial-policy">editorial policy</Link>.</p>
 
+    <h2>Report a misleading ad</h2>
+    <p>Email us the page address, the approximate time you saw the ad and what it promised. A cropped screenshot can help. Hide personal details first. You can report the ad without opening it. For personalisation settings, see <Link href="/privacy-policy#advertising">your advertising choices</Link>.</p>
+
     <h2>Advertising and partnerships</h2>
     <p>Commercial enquiries may use the same email address. Advertising or a partnership cannot purchase a favourable eligibility statement, alter an official-source conclusion or influence whether a scheme is described as current.</p>
   </article>;

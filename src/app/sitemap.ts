@@ -14,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/contact",
     "/disclaimer",
     "/privacy-policy",
+    "/terms-of-use",
   ];
 
   const categories = Object.keys(categoryConfig).filter((slug) =>
