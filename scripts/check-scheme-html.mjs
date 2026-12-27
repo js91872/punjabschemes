@@ -37,6 +37,13 @@ const publisher = ads.split(", ")[1];
 for (const page of ["index", "pa"]) {
   const html = read(page);
   assert.equal(meta(html.split("</head>")[0], "google-adsense-account"), "ca-" + publisher);
+  const adScripts = (html.match(/<script\b[^>]*>/gi) ?? []).filter(tag => tag.includes("adsbygoogle.js"));
+  assert.equal(adScripts.length, 1, page + " needs one AdSense script");
+  const [script] = adScripts;
+  assert(html.split("</head>")[0].includes(script), page + " needs AdSense in head");
+  assert(script.includes('src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-' + publisher + '"'));
+  assert.match(script, /\sasync(?:=""|\s|>)/i);
+  assert.match(script, /\scrossorigin="anonymous"/i);
   for (const link of ["/terms-of-use", "/privacy-policy#advertising", "/privacy-policy#advertising-pa"]) {
     assert(html.includes('href="' + link + '"'), page + " missing " + link);
   }
