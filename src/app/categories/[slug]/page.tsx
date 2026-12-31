@@ -33,6 +33,15 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, "\\u003c") }} />
       <nav className="breadcrumbs" aria-label="Breadcrumb"><Link href="/">Home</Link><span>›</span><span>{category.name}</span></nav>
       <p className="eyebrow green">Scheme category</p><h1>{category.title}</h1><p className="lead">{category.intro}</p>
+      {slug === "construction-workers" && <section>
+        <h2>Which Punjab BOCW status do you need?</h2>
+        <p>In Punjab Kirti Sahayak, open BOCW and choose the option that matches your receipt. The <a className="text-link" href="https://cdnbbsr.s3waas.gov.in/s3f8bf09f5fceaea80e1f864a1b48938bf/uploads/2021/09/2025051340.pdf#page=95">NIC Punjab illustrated guide (PDF, page 95)</a> shows these options. The current screen may differ.</p>
+        <ul>
+          <li><strong>Worker or labour card</strong> — choose Registration Status to check membership. For an approaching expiry, see <Link className="text-link" href="/guides/punjab-bocw-registration-renewal">registration and renewal instructions</Link>.</li>
+          <li><strong>Benefit application</strong> — choose Check Status for Beneficiary Schemes. Match the scheme and application date to the receipt. For education claims, see <Link className="text-link" href="/schemes/construction-worker-scholarship-punjab">scholarship status by academic session</Link>.</li>
+          <li><strong>DiGi Punjab receipt</strong> — use the Application ID with <a className="text-link" href="https://digi.punjab.gov.in/applicationDetail">Track Service</a>. Keep the worker number for membership enquiries.</li>
+        </ul>
+      </section>}
       {matchingSchemes.length === 0 ? <div className="empty-state">Verified guides are coming soon. We do not publish a scheme until its official source and current status have been checked.</div> : <>
         <section><h2>Compare verified guides</h2><div className="comparison-wrap"><table className="comparison-table"><thead><tr><th>Scheme or service</th><th>Who it may help</th><th>Guide</th></tr></thead><tbody>{matchingSchemes.map((scheme) => <tr key={scheme.slug}><td>{scheme.name}</td><td>{scheme.beneficiaries}</td><td><Link className="text-link" href={`/schemes/${scheme.slug}`}>View guide →</Link></td></tr>)}{services.map(guide => (
           <tr key={guide.slug}><td>{guide.en.title}</td><td>{guide.en.description}</td>
