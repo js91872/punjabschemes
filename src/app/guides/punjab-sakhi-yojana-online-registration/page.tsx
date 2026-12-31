@@ -40,6 +40,8 @@ export default function SakhiGuide() {
         <figcaption>Illustration created for PunjabSchemes.com to show how a Satkar Sakhi helps with registration.</figcaption>
       </figure>
       <p><a className="text-link" href="#benefits">Go to the ₹1,000 and ₹1,500 application steps ↓</a></p>
+      <h2>Does a Sakhi app login mean registration is open?</h2>
+      <p>A sign-in screen alone does not tell you who can apply. If a link asks for an assigned ID, ask your local Anganwadi centre whether it is for volunteers already selected in your ward. Before uploading documents, match the app name and link with the current selection notice. We could not confirm a statewide public app link for new Satkar Sakhi applicants.</p>
       <h2>What does a Mahila Satkar Sakhi do?</h2>
       <p>A Satkar Sakhi helps women enrol in Punjab’s Mukh Mantri Mawan Dheeyan Satkar Yojana. For example, if a woman has changed her name after marriage and her voter ID and Aadhaar show different names, a Sakhi can help her identify which details need checking before she visits a registration centre. The department decides whether to approve the application.</p>
       <h2>How to ask about Satkar Sakhi registration in Punjab</h2>

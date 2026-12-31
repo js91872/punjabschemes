@@ -32,6 +32,8 @@ export default function Page() {
     <p>Keep your application receipt, identity and address evidence, and existing household card details if applicable. Ask the district office to check your record before submitting another application. If the recorded address or family details are incorrect, request the authorized correction procedure. Do not assume that a missing online entry means rejection.</p>
     <h2>Is a new beneficiary list available?</h2>
     <p>We have not verified a public, statewide name-by-name list for the November expansion. Use the official channels rather than downloading lists from unknown websites. Never pay anyone to add your name or disclose an OTP to a person claiming to approve your card.</p>
+    <h2>What if a Punjab ration card message says you are on a waiting list?</h2>
+    <p>First match the scheme and reference number in the message to your receipt. Ask the district food supplies office whether the application is still under consideration, whether you need to correct anything and where it will publish the next decision. Keep the dated reply. A forwarded merit list without an issuing office, date or matching reference cannot confirm a place in the queue or a date for receiving ration.</p>
     {additionalSections.slice(0, 8).map(([heading, body]) => <section key={heading}><h2>{heading}</h2><p>{body}</p></section>)}
     <h2>Frequently asked questions</h2>
     {additionalSections.slice(8).map(([question, answer]) => <details key={question}><summary>{question}</summary><p>{answer}</p></details>)}
