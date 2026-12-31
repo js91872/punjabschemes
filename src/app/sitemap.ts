@@ -31,6 +31,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
   });
 
   return [
+    ...["/guides/punjab-bocw-registration-renewal", "/pa/guides/punjab-bocw-registration-renewal"].map(path => ({
+      url: siteConfig.url + path,
+      alternates: languageAlternates("/guides/punjab-bocw-registration-renewal", "/pa/guides/punjab-bocw-registration-renewal"),
+    })),
     ...serviceGuides.flatMap(({ slug }) => {
       const en = `/guides/${slug}`;
       return [en, `/pa${en}`].map(path => ({

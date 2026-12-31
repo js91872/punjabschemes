@@ -3,9 +3,25 @@
     "related": "disabled-person-pension-punjab",
     "en": [
       {
-        "title": "SHA Punjab beneficiary search",
+        "title": "SHA Punjab beneficiary search and eligibility check",
         "body": [
-          "Start with the family record on the State Health Agency site. If a family member already has a card, use that family’s details before starting another registration. The available search options can include a family ID, health card number, mobile number or Aadhaar. Enter the identifier only on the official service. A search result for the head of the household does not confirm that every relative has been added.",
+          "Open the Punjab State Health Agency link above and look for the beneficiary search for the scheme printed on your receipt. If the search offers Aadhaar, enter it privately on the official page. If the field asks for a family ID, use that ID. Putting an Aadhaar number in a family ID field can leave you looking at an empty result.",
+          "No match? Check the scheme and identifier on the original acknowledgement. If another search option is offered, try the identifier printed on your card. An empty result alone cannot tell you whether you are ineligible. Take the receipt to your enrolment centre and ask which record it can locate.",
+          "If the family appears, open the entry for the person who needs care. For example, if a mother appears but her son is missing, ask the centre to check his link to the family. If his name appears, ask whether his card is active. For a planned admission, the hospital desk can check the specific treatment separately."
+        ]
+      },
+      {
+        "title": "Which SHA Punjab login should a family use?",
+        "body": [
+          "For a Punjab health card, start at the State Health Agency link above and look for the public beneficiary service for your scheme. If the screen asks for a CSC operator ID or hospital credentials, go back. A family checking its record does not need to obtain staff credentials.",
+          "If a centre registered you, take the acknowledgement to that centre and ask the operator to locate the patient in the existing family record. Ask whether the patient is listed, whether identity verification is complete and whether the card has been issued. These are three separate questions.",
+          "If your paperwork says Ayushman Bharat PM-JAY, the National Health Authority offers a beneficiary portal for eligibility checks and e-KYC. A result there does not establish the status of a separate Punjab MMSY registration. Check the scheme name before opening a second application."
+        ]
+      },
+      {
+        "title": "How to download the right family member’s card",
+        "body": [
+          "If you have several cards saved on the same phone, check the patient’s details inside each file before requesting another copy.",
           "Select the patient and compare the name, age and photograph with the person who needs care. If a download is available, complete the portal’s authentication on the registered phone and save the PDF privately. Check the name inside the saved file before printing it. A screenshot of the family list may show several members and disclose their details to anyone you send it to."
         ]
       },
@@ -19,9 +35,25 @@
     ],
     "pa": [
       {
-        "title": "ਪੰਜਾਬ ਸਿਹਤ ਕਾਰਡ ਦੀ ਸੂਚੀ ਵਿੱਚ ਆਪਣਾ ਨਾਂ ਕਿਵੇਂ ਲੱਭੀਏ",
+        "title": "ਪੰਜਾਬ ਸਿਹਤ ਕਾਰਡ ਦੀ ਸੂਚੀ ਵਿੱਚ ਨਾਂ ਅਤੇ ਯੋਗਤਾ ਕਿਵੇਂ ਵੇਖੀਏ?",
         "body": [
-          "ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਰਾਜ ਸਿਹਤ ਏਜੰਸੀ ਦੀ ਵੈੱਬਸਾਈਟ ਉੱਤੇ ਪਰਿਵਾਰ ਦਾ ਰਿਕਾਰਡ ਲੱਭੋ। ਜੇ ਘਰ ਵਿੱਚ ਕਿਸੇ ਦਾ ਕਾਰਡ ਪਹਿਲਾਂ ਹੀ ਬਣਿਆ ਹੋਇਆ ਹੈ ਤਾਂ ਉਸ ਕਾਰਡ ਉੱਤੇ ਪਰਿਵਾਰ ਦਾ ਨੰਬਰ ਵੇਖੋ। ਖੋਜ ਲਈ ਜੋ ਚੋਣਾਂ ਦਿੱਤੀਆਂ ਹੋਣ ਉਨ੍ਹਾਂ ਵਿੱਚੋਂ ਪਰਿਵਾਰ ਦਾ ਨੰਬਰ, ਸਿਹਤ ਕਾਰਡ ਨੰਬਰ, ਮੋਬਾਈਲ ਜਾਂ ਆਧਾਰ ਵਰਤ ਸਕਦੇ ਹੋ। ਇਹ ਵੇਰਵੇ ਸਿਰਫ਼ ਸਰਕਾਰੀ ਸੇਵਾ ਉੱਤੇ ਭਰੋ। ਘਰ ਦੇ ਮੁਖੀ ਦਾ ਨਾਂ ਦਿਸਣ ਮਗਰੋਂ ਉਸ ਜੀਅ ਦਾ ਨਾਂ ਵੱਖਰਾ ਵੇਖੋ ਜਿਸ ਨੇ ਇਲਾਜ ਕਰਵਾਉਣਾ ਹੈ।",
+          "ਉੱਪਰ ਦਿੱਤੇ ਪੰਜਾਬ ਰਾਜ ਸਿਹਤ ਏਜੰਸੀ ਦੇ ਲਿੰਕ ਤੋਂ ਆਪਣੀ ਰਸੀਦ ਵਾਲੀ ਯੋਜਨਾ ਚੁਣੋ। ਜੇ ਆਧਾਰ ਨਾਲ ਖੋਜ ਦੀ ਸਹੂਲਤ ਹੈ ਤਾਂ ਨੰਬਰ ਸਰਕਾਰੀ ਪੰਨੇ ਉੱਤੇ ਆਪ ਭਰੋ। ਜੇ ਪਰਿਵਾਰ ਦੀ ਆਈਡੀ ਮੰਗੀ ਹੈ ਤਾਂ ਉਹੀ ਭਰੋ। ਉਸ ਥਾਂ ਆਧਾਰ ਨੰਬਰ ਭਰਨ ਨਾਲ ਰਿਕਾਰਡ ਲੱਭਣ ਵਿੱਚ ਦਿੱਕਤ ਆ ਸਕਦੀ ਹੈ।",
+          "ਨਾਂ ਨਹੀਂ ਮਿਲਿਆ? ਰਸੀਦ ਉੱਤੇ ਯੋਜਨਾ ਦਾ ਨਾਂ ਤੇ ਨੰਬਰ ਮਿਲਾਓ। ਜੇ ਕਾਰਡ ਨੰਬਰ ਨਾਲ ਖੋਜ ਦਾ ਵਿਕਲਪ ਹੈ ਤਾਂ ਉਹ ਵਰਤੋ। ਖ਼ਾਲੀ ਨਤੀਜੇ ਤੋਂ ਇਹ ਫ਼ੈਸਲਾ ਨਹੀਂ ਹੋ ਸਕਦਾ ਕਿ ਤੁਸੀਂ ਯੋਗ ਨਹੀਂ ਹੋ। ਰਸੀਦ ਲੈ ਕੇ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਕੇਂਦਰ ਤੋਂ ਰਿਕਾਰਡ ਲੱਭਵਾਓ।",
+          "ਜੇ ਪਰਿਵਾਰ ਦਿਸਦਾ ਹੈ ਤਾਂ ਮਰੀਜ਼ ਦਾ ਨਾਂ ਵੇਖੋ। ਮਿਸਾਲ ਵਜੋਂ ਜੇ ਮਾਂ ਦਾ ਨਾਂ ਹੈ ਪਰ ਪੁੱਤਰ ਦਾ ਨਹੀਂ ਤਾਂ ਕੇਂਦਰ ਤੋਂ ਪੁੱਛੋ ਕਿ ਪੁੱਤਰ ਦਾ ਰਿਕਾਰਡ ਪਰਿਵਾਰ ਨਾਲ ਜੁੜਿਆ ਹੈ ਜਾਂ ਨਹੀਂ। ਨਾਂ ਦਿਸਦਾ ਹੈ ਤਾਂ ਕਾਰਡ ਚਾਲੂ ਹੋਣ ਦੀ ਪੁਸ਼ਟੀ ਕਰਵਾਓ। ਦਾਖ਼ਲੇ ਤੋਂ ਪਹਿਲਾਂ ਹਸਪਤਾਲ ਤੋਂ ਇਲਾਜ ਬਾਰੇ ਵੱਖਰੇ ਤੌਰ ’ਤੇ ਪੁੱਛੋ।"
+        ]
+      },
+      {
+        "title": "ਸਿਹਤ ਕਾਰਡ ਲਈ ਪਰਿਵਾਰ ਕਿਹੜਾ ਲੌਗਇਨ ਵਰਤੇ?",
+        "body": [
+          "ਪੰਜਾਬ ਰਾਜ ਸਿਹਤ ਏਜੰਸੀ ਦੀ ਵੈੱਬਸਾਈਟ ਉੱਤੇ ਆਪਣੀ ਯੋਜਨਾ ਲਈ ਲਾਭਪਾਤਰੀ ਵਾਲਾ ਵਿਕਲਪ ਲੱਭੋ। ਜੇ ਸਕਰੀਨ ਉੱਤੇ ਸੀਐੱਸਸੀ ਆਪਰੇਟਰ ਜਾਂ ਹਸਪਤਾਲ ਦੀ ਆਈਡੀ ਮੰਗੀ ਜਾਵੇ ਤਾਂ ਪਿੱਛੇ ਮੁੜੋ। ਪਰਿਵਾਰ ਨੂੰ ਮੁਲਾਜ਼ਮ ਦਾ ਪਾਸਵਰਡ ਲੈਣ ਦੀ ਲੋੜ ਨਹੀਂ।",
+          "ਜੇ ਕੇਂਦਰ ਨੇ ਅਰਜ਼ੀ ਭਰੀ ਸੀ ਤਾਂ ਰਸੀਦ ਉੱਥੇ ਲੈ ਜਾਓ। ਪੁੱਛੋ ਕਿ ਮਰੀਜ਼ ਦਾ ਨਾਂ ਪਰਿਵਾਰ ਵਿੱਚ ਦਰਜ ਹੈ ਜਾਂ ਨਹੀਂ, ਪਛਾਣ ਦੀ ਤਸਦੀਕ ਹੋ ਗਈ ਹੈ ਜਾਂ ਨਹੀਂ ਅਤੇ ਕਾਰਡ ਜਾਰੀ ਹੋਇਆ ਹੈ ਜਾਂ ਨਹੀਂ।",
+          "ਜੇ ਕਾਗਜ਼ ਉੱਤੇ ਆਯੁਸ਼ਮਾਨ ਭਾਰਤ PM-JAY ਲਿਖਿਆ ਹੈ ਤਾਂ ਯੋਗਤਾ ਅਤੇ ਈ-ਕੇਵਾਈਸੀ ਲਈ ਕੌਮੀ ਸਿਹਤ ਅਥਾਰਟੀ ਦਾ ਲਾਭਪਾਤਰੀ ਪੋਰਟਲ ਵੇਖੋ। ਪੰਜਾਬ ਦੀ MMSY ਅਰਜ਼ੀ ਲਈ ਪੰਜਾਬ ਵਾਲਾ ਰਿਕਾਰਡ ਵੱਖਰੇ ਤੌਰ ’ਤੇ ਚੈੱਕ ਕਰੋ।"
+        ]
+      },
+      {
+        "title": "ਪਰਿਵਾਰ ਦੇ ਸਹੀ ਜੀਅ ਦਾ ਕਾਰਡ ਕਿਵੇਂ ਡਾਊਨਲੋਡ ਕਰੀਏ?",
+        "body": [
+          "ਜੇ ਫ਼ੋਨ ਵਿੱਚ ਕਈ ਕਾਰਡ ਸੰਭਾਲੇ ਹਨ ਤਾਂ ਨਵੀਂ ਕਾਪੀ ਲੈਣ ਤੋਂ ਪਹਿਲਾਂ ਫਾਈਲ ਖੋਲ੍ਹ ਕੇ ਮਰੀਜ਼ ਦਾ ਵੇਰਵਾ ਮਿਲਾਓ।",
           "ਮਰੀਜ਼ ਦਾ ਨਾਂ ਚੁਣ ਕੇ ਉਮਰ ਅਤੇ ਫੋਟੋ ਮਿਲਾਓ। ਜੇ ਕਾਰਡ ਲਾਹੁਣ ਦੀ ਚੋਣ ਮਿਲਦੀ ਹੈ ਤਾਂ ਦਰਜ ਮੋਬਾਈਲ ਰਾਹੀਂ ਪੁਸ਼ਟੀ ਪੂਰੀ ਕਰੋ। ਫਾਈਲ ਖੋਲ੍ਹ ਕੇ ਵੇਖੋ ਕਿ ਸਹੀ ਜੀਅ ਦਾ ਕਾਰਡ ਆਇਆ ਹੈ। ਸਾਰੇ ਪਰਿਵਾਰ ਦੀ ਸੂਚੀ ਦੀ ਫੋਟੋ ਕਿਸੇ ਨੂੰ ਭੇਜਣ ਨਾਲ ਬਾਕੀ ਜੀਆਂ ਦੀ ਨਿੱਜੀ ਜਾਣਕਾਰੀ ਵੀ ਚਲੀ ਜਾਂਦੀ ਹੈ। ਦੁਕਾਨ ਤੋਂ ਪ੍ਰਿੰਟ ਲੈਣ ਵੇਲੇ ਸਿਰਫ਼ ਲੋੜੀਂਦੇ ਕਾਰਡ ਦੀ ਕਾਪੀ ਦਿਓ ਤੇ ਕੰਮ ਹੋਣ ਮਗਰੋਂ ਫਾਈਲ ਮਿਟਵਾ ਦਿਓ।"
         ]
       },
@@ -110,7 +142,8 @@
         "title": "Ashirwad login or a new application?",
         "body": [
           "Check whether someone has already submitted a claim for this marriage. Families sometimes have a portal registration message, a printed preparation sheet and an application receipt in the same envelope. Only the last one identifies a submitted request. If a centre helped, ask the operator to distinguish an unfinished draft from a submitted application before registering again.",
-          "Open the Punjab Ashirwad portal linked here. For a first claim, follow the public applicant registration or application route currently offered. For a saved case, use the access method associated with the original phone and receipt. If the only visible login requests departmental credentials, stop there and ask the district welfare office for the applicant route. A staff login is not a registration requirement for a bride."
+          "Open the Punjab Ashirwad portal linked here. For a first claim, follow the public applicant registration or application route currently offered. For a saved case, use the access method associated with the original phone and receipt. If the only visible login requests departmental credentials, stop there and ask the district welfare office for the applicant route. A staff login is not a registration requirement for a bride.",
+          "If you cannot sign in, check who submitted the form. For a centre filing, take the receipt back and ask whether a personal applicant account was created. If you applied yourself and no longer have the registered phone, ask the district welfare office how to update it against the existing reference. Keep the original submission date handy, especially if the filing window is closing."
         ]
       },
       {
@@ -121,9 +154,11 @@
         ]
       },
       {
-        "title": "After submission",
+        "title": "How to check Ashirwad application status online",
         "body": [
-          "A saved form can still be missing the final acknowledgement. Open the application history with the original login and note the reference, submitted date and district together. If the marriage took place outside the home district, ask which office has received the file before travelling."
+          "Read the service name on the receipt first. A marriage registration receipt tracks the certificate. A Board receipt for a construction worker’s Shagun claim belongs with BOCW. For the Punjab Ashirwad grant, find the acknowledgement that names the grant itself.",
+          "If the grant receipt carries a DiGi Punjab Application ID, open Track Service above, enter that ID, select Get OTP and enter the code on the portal. Choose Verify and View Status. If you filed directly through Ashirwad, use the applicant details on that acknowledgement to check the original account. A separate portal reference may not work on DiGi Punjab.",
+          "If no record appears, give the district welfare office the grant reference and submission date. Ask which district received the file and whether it is waiting for a document, a decision or payment. If you are asked for a correction, note the deadline and keep the receipt for the corrected document."
         ]
       }
     ],
@@ -132,7 +167,8 @@
         "title": "ਆਸ਼ੀਰਵਾਦ ਪੋਰਟਲ ਉੱਤੇ ਪਹਿਲੀ ਅਰਜ਼ੀ ਜਾਂ ਪੁਰਾਣੀ ਫਾਈਲ",
         "body": [
           "ਪਹਿਲਾਂ ਪਤਾ ਕਰੋ ਕਿ ਇਸ ਵਿਆਹ ਲਈ ਘਰ ਵਿੱਚੋਂ ਕਿਸੇ ਨੇ ਅਰਜ਼ੀ ਪਹਿਲਾਂ ਤਾਂ ਨਹੀਂ ਦਿੱਤੀ। ਇੱਕੋ ਲਿਫ਼ਾਫ਼ੇ ਵਿੱਚ ਪੋਰਟਲ ਉੱਤੇ ਖਾਤਾ ਬਣਨ ਦਾ ਸੁਨੇਹਾ, ਜਾਣਕਾਰੀ ਭਰਨ ਲਈ ਕੱਚਾ ਫਾਰਮ ਅਤੇ ਅਰਜ਼ੀ ਜਮ੍ਹਾਂ ਹੋਣ ਦੀ ਰਸੀਦ ਹੋ ਸਕਦੇ ਹਨ। ਰਸੀਦ ਉੱਤੇ ਅਰਜ਼ੀ ਨੰਬਰ ਲੱਭੋ। ਜੇ ਕੇਂਦਰ ਵਾਲੇ ਨੇ ਕੰਮ ਕੀਤਾ ਸੀ ਤਾਂ ਪੁੱਛੋ ਕਿ ਫਾਰਮ ਸਿਰਫ਼ ਸੰਭਾਲਿਆ ਹੈ ਜਾਂ ਵਿਭਾਗ ਨੂੰ ਭੇਜ ਵੀ ਦਿੱਤਾ ਹੈ।",
-          "ਇੱਥੇ ਦਿੱਤਾ ਪੰਜਾਬ ਸਰਕਾਰ ਦਾ ਆਸ਼ੀਰਵਾਦ ਪੋਰਟਲ ਖੋਲ੍ਹੋ। ਪਹਿਲੀ ਵਾਰ ਅਰਜ਼ੀ ਦੇਣ ਲਈ ਬਿਨੈਕਾਰਾਂ ਵਾਲੀ ਚੋਣ ਵੇਖੋ। ਪਹਿਲਾਂ ਭਰੇ ਫਾਰਮ ਲਈ ਉਹੀ ਨੰਬਰ ਅਤੇ ਰਸੀਦ ਵਰਤੋ ਜੋ ਦਰਜ ਕਰਨ ਵੇਲੇ ਮਿਲੇ ਸਨ। ਜੇ ਸਕਰੀਨ ਉੱਤੇ ਸਿਰਫ਼ ਮਹਿਕਮੇ ਦੇ ਮੁਲਾਜ਼ਮਾਂ ਲਈ ਲਾਗਇਨ ਦਿਸਦਾ ਹੈ ਤਾਂ ਜ਼ਿਲ੍ਹਾ ਭਲਾਈ ਦਫ਼ਤਰ ਤੋਂ ਬਿਨੈਕਾਰਾਂ ਦਾ ਰਸਤਾ ਪੁੱਛੋ। ਲਾੜੀ ਨੂੰ ਕਿਸੇ ਕਰਮਚਾਰੀ ਦਾ ਪਾਸਵਰਡ ਲੈਣ ਦੀ ਲੋੜ ਨਹੀਂ।"
+          "ਇੱਥੇ ਦਿੱਤਾ ਪੰਜਾਬ ਸਰਕਾਰ ਦਾ ਆਸ਼ੀਰਵਾਦ ਪੋਰਟਲ ਖੋਲ੍ਹੋ। ਪਹਿਲੀ ਵਾਰ ਅਰਜ਼ੀ ਦੇਣ ਲਈ ਬਿਨੈਕਾਰਾਂ ਵਾਲੀ ਚੋਣ ਵੇਖੋ। ਪਹਿਲਾਂ ਭਰੇ ਫਾਰਮ ਲਈ ਉਹੀ ਨੰਬਰ ਅਤੇ ਰਸੀਦ ਵਰਤੋ ਜੋ ਦਰਜ ਕਰਨ ਵੇਲੇ ਮਿਲੇ ਸਨ। ਜੇ ਸਕਰੀਨ ਉੱਤੇ ਸਿਰਫ਼ ਮਹਿਕਮੇ ਦੇ ਮੁਲਾਜ਼ਮਾਂ ਲਈ ਲਾਗਇਨ ਦਿਸਦਾ ਹੈ ਤਾਂ ਜ਼ਿਲ੍ਹਾ ਭਲਾਈ ਦਫ਼ਤਰ ਤੋਂ ਬਿਨੈਕਾਰਾਂ ਦਾ ਰਸਤਾ ਪੁੱਛੋ। ਲਾੜੀ ਨੂੰ ਕਿਸੇ ਕਰਮਚਾਰੀ ਦਾ ਪਾਸਵਰਡ ਲੈਣ ਦੀ ਲੋੜ ਨਹੀਂ।",
+          "ਜੇ ਲੌਗਇਨ ਨਹੀਂ ਹੋ ਰਿਹਾ ਤਾਂ ਪਹਿਲਾਂ ਵੇਖੋ ਕਿ ਅਰਜ਼ੀ ਕਿਸ ਨੇ ਭਰੀ ਸੀ। ਜੇ ਕੇਂਦਰ ਨੇ ਭਰੀ ਸੀ ਤਾਂ ਰਸੀਦ ਲੈ ਕੇ ਪੁੱਛੋ ਕਿ ਤੁਹਾਡਾ ਆਪਣਾ ਖਾਤਾ ਬਣਿਆ ਸੀ ਜਾਂ ਨਹੀਂ। ਜੇ ਤੁਸੀਂ ਆਪ ਭਰੀ ਸੀ ਤੇ ਪੁਰਾਣਾ ਫ਼ੋਨ ਨੰਬਰ ਬੰਦ ਹੈ ਤਾਂ ਜ਼ਿਲ੍ਹਾ ਭਲਾਈ ਦਫ਼ਤਰ ਤੋਂ ਪੁੱਛੋ ਕਿ ਉਸੇ ਅਰਜ਼ੀ ਨਾਲ ਨਵਾਂ ਨੰਬਰ ਕਿਵੇਂ ਜੋੜਨਾ ਹੈ। ਅਰਜ਼ੀ ਦੇਣ ਦੀ ਤਾਰੀਖ਼ ਕੋਲ ਰੱਖੋ।"
         ]
       },
       {
@@ -157,6 +193,14 @@
           "ਪੁਰਾਣਾ ਛਪਿਆ ਫਾਰਮ ਘਰ ਵਿੱਚ ਵੇਰਵਾ ਇਕੱਠਾ ਕਰਨ ਲਈ ਵਰਤਿਆ ਜਾ ਸਕਦਾ ਹੈ। ਜੇ ਉਸ ਉੱਤੇ ਲਿਖੀਆਂ ਸ਼ਰਤਾਂ ਪੋਰਟਲ ਤੋਂ ਵੱਖਰੀਆਂ ਹਨ ਤਾਂ ਦਫ਼ਤਰ ਕੋਲੋਂ ਲਾਗੂ ਹੁਕਮ ਦਾ ਨੰਬਰ ਪੁੱਛੋ। ਪੁਰਾਣੇ ਫਾਰਮ ਉੱਤੇ ਲਿਖੀ ਰਕਮ ਦੇ ਆਧਾਰ ਉੱਤੇ ਆਪਣੇ ਵਿਆਹ ਦਾ ਖ਼ਰਚਾ ਤੈਅ ਨਾ ਕਰੋ।",
           "ਮਿਆਦ ਨੇੜੇ ਹੋਵੇ ਤਾਂ ਦਫ਼ਤਰ ਦਾ ਜਵਾਬ ਉਸੇ ਦਿਨ ਲਿਖ ਕੇ ਰੱਖੋ।"
         ]
+      },
+      {
+        "title": "ਆਸ਼ੀਰਵਾਦ ਦੀ ਅਰਜ਼ੀ ਦਾ ਸਟੇਟਸ ਆਨਲਾਈਨ ਕਿਵੇਂ ਵੇਖੀਏ?",
+        "body": [
+          "ਪਹਿਲਾਂ ਰਸੀਦ ਉੱਤੇ ਸੇਵਾ ਦਾ ਨਾਂ ਪੜ੍ਹੋ। ਵਿਆਹ ਦੀ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਵਾਲੀ ਰਸੀਦ ਨਾਲ ਸਰਟੀਫਿਕੇਟ ਦੀ ਜਾਣਕਾਰੀ ਮਿਲਦੀ ਹੈ। ਉਸਾਰੀ ਕਾਮਿਆਂ ਦੇ ਬੋਰਡ ਦੀ ਸ਼ਗਨ ਅਰਜ਼ੀ ਵੀ ਵੱਖਰੀ ਹੈ। ਆਸ਼ੀਰਵਾਦ ਲਈ ਗ੍ਰਾਂਟ ਵਾਲੀ ਰਸੀਦ ਲੱਭੋ।",
+          "ਜੇ ਇਸ ਰਸੀਦ ਉੱਤੇ ਡਿਜੀ ਪੰਜਾਬ ਦੀ Application ID ਹੈ ਤਾਂ Track Service ਵਿੱਚ ਉਹ ਨੰਬਰ ਭਰੋ। Get OTP ਦਬਾਓ, ਕੋਡ ਆਪ ਭਰੋ ਤੇ Verify and View Status ਚੁਣੋ। ਜੇ ਅਰਜ਼ੀ ਸਿੱਧੀ ਆਸ਼ੀਰਵਾਦ ਪੋਰਟਲ ’ਤੇ ਦਿੱਤੀ ਸੀ ਤਾਂ ਉਸੇ ਖਾਤੇ ਵਿੱਚ ਵੇਖੋ।",
+          "ਜੇ ਰਿਕਾਰਡ ਨਾ ਲੱਭੇ ਤਾਂ ਜ਼ਿਲ੍ਹਾ ਭਲਾਈ ਦਫ਼ਤਰ ਨੂੰ ਹਵਾਲਾ ਨੰਬਰ ਤੇ ਤਾਰੀਖ਼ ਦੱਸੋ। ਪੁੱਛੋ ਕਿ ਕਾਗਜ਼ ਬਾਕੀ ਹਨ, ਮਨਜ਼ੂਰੀ ਬਾਕੀ ਹੈ ਜਾਂ ਰਕਮ ਭੇਜਣੀ ਬਾਕੀ ਹੈ। ਸੋਧ ਲਈ ਆਖ਼ਰੀ ਤਾਰੀਖ਼ ਲਿਖ ਲਵੋ।"
+        ]
       }
     ],
     "link": {
@@ -167,6 +211,14 @@
   "construction-worker-scholarship-punjab": {
     "related": "construction-worker-tools-kit-punjab",
     "en": [
+      {
+        "title": "How to check Punjab BOCW scholarship status",
+        "body": [
+          "In Punjab Kirti Sahayak, open the BOCW section for the worker who filed the claim. The NIC Punjab guide shows two status options. Choose “Check Status for Beneficiary Schemes” for the stipend. “Registration Status” checks the worker’s membership.",
+          "Compare the education claim with the receipt for this academic session. For example, a payment for Class 9 last year tells you nothing about the Class 10 claim. If only last year appears, ask the filing centre to trace this year’s submission by its reference before you apply again.",
+          "If the menu has changed, take the stipend receipt to the Board. Ask which office has the claim, whether the school must correct anything and where to submit the correction. If the Board confirms payment was sent, ask for the transfer reference and date."
+        ]
+      },
       {
         "title": "Which academic year is the scholarship for?",
         "body": [
@@ -196,6 +248,14 @@
       }
     ],
     "pa": [
+      {
+        "title": "ਪੰਜਾਬ ਬੀਓਸੀਡਬਲਯੂ ਵਜ਼ੀਫ਼ੇ ਦੀ ਸਥਿਤੀ ਕਿਵੇਂ ਵੇਖੀਏ?",
+        "body": [
+          "ਜਿਸ ਕਾਮੇ ਦੇ ਨਾਂ ’ਤੇ ਵਜ਼ੀਫ਼ੇ ਦੀ ਅਰਜ਼ੀ ਦਿੱਤੀ ਸੀ, ਉਸ ਦੇ ਪੰਜਾਬ ਕਿਰਤੀ ਸਹਾਇਕ ਖਾਤੇ ਵਿੱਚ BOCW ਖੋਲ੍ਹੋ। ਐੱਨਆਈਸੀ ਪੰਜਾਬ ਦੀ ਗਾਈਡ ਅਨੁਸਾਰ ਵਜ਼ੀਫ਼ੇ ਲਈ “Check Status for Beneficiary Schemes” ਚੁਣੋ। “Registration Status” ਵਿੱਚ ਕਾਮੇ ਦੀ ਮੈਂਬਰਸ਼ਿਪ ਦਾ ਵੇਰਵਾ ਮਿਲਦਾ ਹੈ।",
+          "ਜੇ ਬੱਚਾ ਦਸਵੀਂ ਵਿੱਚ ਹੈ ਪਰ ਨੌਵੀਂ ਦਾ ਹੀ ਭੁਗਤਾਨ ਦਿਸਦਾ ਹੈ ਤਾਂ ਇਸ ਸਾਲ ਦੀ ਰਸੀਦ ਲੈ ਕੇ ਅਰਜ਼ੀ ਜਮ੍ਹਾਂ ਕਰਵਾਉਣ ਵਾਲੇ ਕੇਂਦਰ ਜਾਓ। ਦੁਬਾਰਾ ਫਾਰਮ ਭਰਨ ਤੋਂ ਪਹਿਲਾਂ ਇਸ ਸੈਸ਼ਨ ਦਾ ਹਵਾਲਾ ਨੰਬਰ ਚੈੱਕ ਕਰਵਾਓ।",
+          "ਜੇ ਮੀਨੂ ਬਦਲ ਗਿਆ ਹੈ ਤਾਂ ਬੋਰਡ ਨੂੰ ਪੁੱਛੋ ਕਿ ਫਾਈਲ ਕਿਸ ਦਫ਼ਤਰ ਕੋਲ ਹੈ ਤੇ ਸਕੂਲ ਵੱਲੋਂ ਕੋਈ ਸੋਧ ਚਾਹੀਦੀ ਹੈ ਜਾਂ ਨਹੀਂ। ਜੇ ਰਕਮ ਭੇਜੀ ਜਾ ਚੁੱਕੀ ਹੈ ਤਾਂ ਲੈਣ-ਦੇਣ ਦਾ ਨੰਬਰ ਤੇ ਤਾਰੀਖ਼ ਲਵੋ।"
+        ]
+      },
       {
         "title": "ਵਜ਼ੀਫ਼ੇ ਲਈ ਕਿਹੜੇ ਸਾਲ ਦੇ ਕਾਗਜ਼ ਲੱਗਣਗੇ",
         "body": [
@@ -421,6 +481,13 @@
     "related": "national-family-benefit-scheme-punjab",
     "en": [
       {
+        "title": "How to check a widow pension application in Punjab",
+        "body": [
+          "If your widow pension receipt shows a DiGi Punjab Application ID, use Track Service. Enter the ID, request the OTP and verify it privately to see the application status. Check the service name in the result, especially if you also applied for a death certificate at the same visit.",
+          "For a different receipt or an inaccessible phone, take the acknowledgement to the submitting centre. Ask for the date of the last action on the pension file. If pension payments had already started, bring the month of the last credit so the office can trace payments separately."
+        ]
+      },
+      {
         "title": "Which record explains the change in family circumstances?",
         "body": [
           "A widow may have a death certificate in her husband’s full name and a bank account showing only his initials beside her name. Compare the husband’s name on the registered death entry with the relationship details on the family record. If the registrar misspelled a name, ask the registrar about correction. If the certificate is correct but the pension form contains a typing mistake, ask the receiving office to correct the application.",
@@ -451,6 +518,13 @@
       }
     ],
     "pa": [
+      {
+        "title": "ਵਿਧਵਾ ਪੈਨਸ਼ਨ ਦੀ ਅਰਜ਼ੀ ਕਿੱਥੇ ਚੈੱਕ ਕਰੀਏ?",
+        "body": [
+          "ਜੇ ਵਿਧਵਾ ਪੈਨਸ਼ਨ ਦੀ ਰਸੀਦ ਉੱਤੇ ਡਿਜੀ ਪੰਜਾਬ ਦੀ Application ID ਹੈ ਤਾਂ Track Service ਵਿੱਚ ਭਰੋ। ਓਟੀਪੀ ਮੰਗਵਾ ਕੇ ਆਪ ਭਰੋ। ਜੇ ਉਸੇ ਦਿਨ ਮੌਤ ਦੇ ਸਰਟੀਫਿਕੇਟ ਦੀ ਅਰਜ਼ੀ ਵੀ ਦਿੱਤੀ ਸੀ ਤਾਂ ਨਤੀਜੇ ਵਿੱਚ ਸੇਵਾ ਦਾ ਨਾਂ ਜ਼ਰੂਰ ਪੜ੍ਹੋ।",
+          "ਜੇ ਰਸੀਦ ਕਿਸੇ ਹੋਰ ਸੇਵਾ ਕੇਂਦਰ ਦੀ ਹੈ ਜਾਂ ਪੁਰਾਣਾ ਫ਼ੋਨ ਨਹੀਂ ਚੱਲਦਾ ਤਾਂ ਰਸੀਦ ਉਸ ਕੇਂਦਰ ਵਿੱਚ ਲੈ ਜਾਓ ਜਿੱਥੇ ਅਰਜ਼ੀ ਦਿੱਤੀ ਸੀ। ਫਾਈਲ ਉੱਤੇ ਆਖ਼ਰੀ ਕਾਰਵਾਈ ਦੀ ਤਾਰੀਖ਼ ਪੁੱਛੋ। ਜੇ ਪਹਿਲਾਂ ਪੈਨਸ਼ਨ ਆਉਂਦੀ ਸੀ ਤਾਂ ਆਖ਼ਰੀ ਕਿਸ਼ਤ ਦਾ ਮਹੀਨਾ ਵੀ ਦੱਸੋ।"
+        ]
+      },
       {
         "title": "ਪਰਿਵਾਰ ਦੀ ਹਾਲਤ ਵਿੱਚ ਬਦਲਾਅ ਦਾ ਸਬੂਤ ਕਿਹੜਾ ਹੈ",
         "body": [
